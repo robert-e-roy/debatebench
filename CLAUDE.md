@@ -131,6 +131,20 @@ code. See ADR-002 for full scope.
   still be a `Kit`. **Three historical references still say `DebateKit`
   deliberately** — the R0 evidence really was moved from `~/Projects/DebateKit/`
   on 2026-09-11, and rewriting that would make a true sentence false).
+  **`ADR-040`** (the judge fits itself to the window it has, so AFM can judge a
+  prep debate and `DebateStudio` runs on any Apple-Intelligence-capable Mac.
+  Three rungs, highest that fits: `single_call` unchanged; then
+  `single_call_less_prep_notes` — the notes prose is **43% of a prep payload**
+  and dropping it takes ~4,140 tokens to ~2,311, while the passages stay; then
+  `chunked`, split **per dimension × side** because Hard Rule 3 already scores
+  them independently, with the fact-check per turn carrying **both** sides'
+  evidence ids or ADR-034's `contradicted` becomes unreachable. Rung 1 is the
+  instrument behind every existing result, and a large model never leaves it.
+  **A lower rung's scores are deliberately not comparable to rung 1's** — that
+  is accepted rather than filed as open, and `judge_mode` (score schema **3→4**)
+  is what stops the two being compared by accident. Rejected: per-turn numeric
+  aggregation, which ADR-013 §3 owns, and summarise-then-judge, which destroys
+  the verbatim text the fact-check needs).
 - `ADR-038` and `HARDWARE-FLOOR.md` are the newest evidence documents; see also
   `debates/PREP-BUDGET.md` in the run store.
 - `MODEL-COVERAGE.md` — which models have actually been run, at what size, as
