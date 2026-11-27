@@ -1,0 +1,14 @@
+0.00.286.917 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.288.448 W srv  llama_server: -----------------
+0.00.288.450 W srv  llama_server: CORS is set to allow all origins ('*') and no API key is set
+0.00.288.450 W srv  llama_server: this can be a security risk (cross-origin attacks)
+0.00.288.450 W srv  llama_server: more info: https://github.com/ggml-org/llama.cpp/pull/25655
+0.00.288.450 W srv  llama_server: -----------------
+0.00.290.244 I srv    load_model: loading model '~/models/bonsai/Bonsai-27B-Q1_0.gguf'
+0.04.905.563 I cmn          init: llama threadpool init, n_threads = 6
+0.06.025.891 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 16384, kv_unified = 'false'
+0.06.027.462 W srv          init: --cache-idle-slots requires --cache-ram, disabling
+0.06.039.740 I srv          init: chat template supports preserving reasoning, consider enabling it via --reasoning-preserve
+0.06.039.876 I srv  llama_server: model loaded
+0.06.039.883 I srv  llama_server: listening on http://127.0.0.1:8090
+0.30.243.052 I srv    operator(): operator(): cleaning up before exit...

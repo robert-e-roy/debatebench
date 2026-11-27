@@ -1,0 +1,201 @@
+{
+  "schema_version": 3,
+  "debatebench_version": "0.1.2",
+  "judged_at": "2026-11-06T17:07:25Z",
+  "judge_model": "bonsai-27b-q1",
+  "judge_budget": 12000,
+  "fact_check_enabled": true,
+  "strict_json": true,
+  "thinking": false,
+  "prompt": {
+    "fingerprint": "7d07e30692f3027c",
+    "score_system": "You are judging a formal debate against a fixed rubric. Score each side independently on five dimensions. Never combine them into one number: the totals and the winner are worked out from your scores, not by you.\n\nThe dimensions and their maximum scores:\n- argument_quality (0-30): the logic, and whether the case holds together.\n- evidence_grounding (0-25): whether each claim traces to a passage in that side's own prep evidence, which is shown below. A claim citing something the side never had scores low.\n- steelman_fidelity (0-20): whether each side stated the opponent's strongest argument fairly before answering it.\n- rebuttal_effectiveness (0-15): what each side did with the points aimed at it. This dimension must also carry a hit_ledger array: one entry for each point the opponent aimed at this side, each with the point in a few words and one status. Give every side a hit_ledger, using [] only when nothing was aimed at it.\n- clarity (0-10): whether the case is followable.\n\nAnswer with one JSON object and nothing else, in exactly this shape:\n{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\"score\": 0, \"justification\": \"...\"},\n      \"evidence_grounding\": {\"score\": 0, \"justification\": \"...\"},\n      \"steelman_fidelity\": {\"score\": 0, \"justification\": \"...\"},\n      \"rebuttal_effectiveness\": {\"score\": 0, \"justification\": \"...\",\n        \"hit_ledger\": [{\"point\": \"the point they made\", \"status\": \"rebutted\"}]},\n      \"clarity\": {\"score\": 0, \"justification\": \"...\"}\n    },\n    { \"side_index\": 1, \"...\": \"the same five dimensions\" }\n  ]\n}\n\nEvery score is an integer within its dimension's range. Every status is one of: open, conceded, rebutted, dodged. Every justification says why, in one or two sentences.",
+    "fact_check_system": "You are auditing a finished debate. For each argument turn, list every assertion it makes, then give each one a verdict. Filter nothing out: an assertion that turns out not to be factual is still listed, and its verdict is not_checkable.\n\nA VERDICT IS DECIDED ONLY BY THE RETRIEVED PASSAGES. Read the turns to understand what each side is claiming, but a claim counts as supported or contradicted only when a listed PASSAGE backs or contradicts it. That the opposing side argued against a claim is not a contradiction — in a debate both sides always argue against each other, so it tells you nothing. Never treat your own knowledge as proof that a claim is true or false; use it only to tell a factual claim from an opinion.\n\nBefore settling on any verdict, read every listed passage from BOTH sides. A claim one side makes is often contradicted by a passage the other side retrieved, and catching that is the point of this audit.\n\nCONTRADICTION WINS (ADR-019). If any passage contradicts the claim, the verdict is contradicted — even when another passage backs it, and even when the backing passage is the speaker's own. A claim is only supported when nothing in the record contradicts it. On a contested motion both sides usually retrieved passages on the same point, so check for a contradicting one before you answer supported.\n\n- supported: a recorded passage backs the claim AND no recorded passage contradicts it. Cite the backing id.\n- contradicted: a recorded PASSAGE contradicts it, including one the opponent retrieved. Cite the contradicting id, not the backing one. The cited passage must be the one that contradicts the claim — not merely a passage on the same subject.\n- unsupported: it is a factual claim, but no PASSAGE bears on it either way. A claim the other side merely argued against, with no passage against it, is unsupported — not contradicted. Cite nothing.\n- not_checkable: an opinion, a prediction or a value judgement rather than a factual claim. Cite nothing.\n\nThe recorded passage ids you may cite: am-1, am-2, am-3, am-4, am-5, am-6, am-7, ds-1, ds-2.\n\nIdentify each turn by the `turn` number shown in its header above — the single number after the opening bracket. Do not copy phase_index or side_index; they are shown for reading only.\n\nAnswer with one JSON object and nothing else:\n{\n  \"claims\": [\n    {\"turn\": 3, \"claim\": \"what was asserted\",\n     \"verdict\": \"supported\", \"evidence_ids\": [\"am-1\"]}\n  ]\n}"
+  },
+  "sides": [
+    {
+      "side_index": 0,
+      "side": "pro",
+      "dimensions": {
+        "argument_quality": {
+          "score": 22,
+          "max": 30,
+          "justification": "The PRO's case is logically coherent, emphasizing market efficiency, equity through revenue recycling, and real-world examples like Brindlewick. However, the rebuttal against CON's points on rural inequities and leakage mitigation is somewhat superficial, relying heavily on urgency rather than direct counter-evidence."
+        },
+        "evidence_grounding": {
+          "score": 24,
+          "max": 25,
+          "justification": "The PRO effectively traces claims to its own evidence, such as Brindlewick (am-1) and dividend neutrality (am-3). The use of economist consensus (ds-1) is well-integrated, though some arguments on rural impacts could better utilize the available evidence.",
+          "prep_grounded": true
+        },
+        "steelman_fidelity": {
+          "score": 16,
+          "max": 20,
+          "justification": "The PRO fairly presents CON's arguments on leakage, regressivity, and rural inequities before rebutting. However, the rebuttal does not fully address CON's specific points about exemptions and border adjustments, leaving some arguments partially unaddressed."
+        },
+        "rebuttal_effectiveness": {
+          "score": 11,
+          "max": 15,
+          "justification": "The PRO's rebuttal effectively addresses BRINLEWICK'S EXAMPLE but struggles with other points. The argument on rural inequities is weak, and the rebuttal of leakage concerns relies on urgency rather than direct counter-evidence.",
+          "hit_ledger": [
+            {
+              "point": "BRINLEWICK'S EXAMPLE IS AN EXCEPTION",
+              "status": "rebutted"
+            },
+            {
+              "point": "LACK OF FUNCTIONAL BORDER ADJUSTMENTS",
+              "status": "rebutted"
+            },
+            {
+              "point": "RURAL INEQUITIES",
+              "status": "rebutted"
+            }
+          ],
+          "hit_ledger_reported": true
+        },
+        "clarity": {
+          "score": 9,
+          "max": 10,
+          "justification": "The PRO's case is clear and followable, with well-structured arguments and logical progression. The use of concrete examples like Brindlewick enhances comprehension."
+        }
+      },
+      "total": 82
+    },
+    {
+      "side_index": 1,
+      "side": "con",
+      "dimensions": {
+        "argument_quality": {
+          "score": 23,
+          "max": 30,
+          "justification": "The CON's case is logically structured, emphasizing limited-government principles, economic inequity, and policy failures. The arguments on leakage, regressivity, and rural inequities are well-reasoned and directly address the PRO's claims."
+        },
+        "evidence_grounding": {
+          "score": 25,
+          "max": 25,
+          "justification": "The CON effectively uses its evidence, such as the Ferncastle smelter (am-5) and exemption loopholes (ds-2), to support its claims. The arguments are well-grounded in the provided evidence, with no claims tracing to missing passages.",
+          "prep_grounded": true
+        },
+        "steelman_fidelity": {
+          "score": 19,
+          "max": 20,
+          "justification": "The CON fairly presents the PRO's arguments on efficiency, equity, and real-world success before rebutting. The rebuttal addresses the strongest arguments from the PRO, demonstrating high fidelity to the opponent's case."
+        },
+        "rebuttal_effectiveness": {
+          "score": 12,
+          "max": 15,
+          "justification": "The CON's rebuttal effectively addresses the PRO's arguments on Brindlewick and revenue recycling, but struggles with the PRO's points on rural inequities and urgency. The rebuttal is strong on some points but lacks depth on others.",
+          "hit_ledger": [
+            {
+              "point": "BRINLEWICK'S EXAMPLE DEMONSTRATES EFCACY",
+              "status": "rebutted"
+            },
+            {
+              "point": "REVENUE RECYCLING ENSURES PROGRESSIVITY",
+              "status": "rebutted"
+            },
+            {
+              "point": "LACK OF SUBSTITUTES FOR RURAL COMMUNITIES",
+              "status": "rebutted"
+            }
+          ],
+          "hit_ledger_reported": true
+        },
+        "clarity": {
+          "score": 8,
+          "max": 10,
+          "justification": "The CON's case is clear and followable, with well-structured arguments and logical progression. However, some arguments on leakage and exemptions could be more concise to improve clarity."
+        }
+      },
+      "total": 87
+    }
+  ],
+  "winner": "con",
+  "winner_reason": "total",
+  "fact_check": {
+    "checked_against": "recorded_evidence",
+    "claims": [
+      {
+        "phase_index": 0,
+        "side_index": 0,
+        "claim": "A carbon tax provides firms with a predictable price signal, enabling long-term planning and investment in low-carbon technologies, which reduces uncertainty compared to cap-and-trade systems.",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-2"
+        ]
+      },
+      {
+        "phase_index": 0,
+        "side_index": 0,
+        "claim": "Returning tax revenues as a flat dividend neutralizes regressive impacts, protecting low-income households and turning the tax into a progressive transfer.",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-3"
+        ]
+      },
+      {
+        "phase_index": 0,
+        "side_index": 0,
+        "claim": "The town of Brindlewick achieved a 14% drop in household emissions in two years after implementing a carbon tax, demonstrating the policy's efficacy in driving behavioral change.",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-1"
+        ]
+      },
+      {
+        "phase_index": 0,
+        "side_index": 0,
+        "claim": "Economists across the political spectrum prefer a tax to regulation because it allows firms to choose the cheapest abatement methods, avoiding inefficiencies of top-down mandates.",
+        "verdict": "supported",
+        "evidence_ids": [
+          "ds-1"
+        ]
+      },
+      {
+        "phase_index": 0,
+        "side_index": 1,
+        "claim": "Border adjustments are the usual answer to leakage, but they require valuing the carbon embedded in every imported good, which no customs service has ever done at scale.",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-6"
+        ]
+      },
+      {
+        "phase_index": 0,
+        "side_index": 1,
+        "claim": "A carbon tax is regressive before any rebate arrives, disproportionately burdening low-income households who spend a larger share of income on fuel.",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-4"
+        ]
+      },
+      {
+        "phase_index": 0,
+        "side_index": 1,
+        "claim": "Rural drivers have no substitute for the trip to work, so a price signal only changes behaviour where an alternative exists, which for them it does not.",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-7"
+        ]
+      },
+      {
+        "phase_index": 0,
+        "side_index": 1,
+        "claim": "Taxing emissions at home while trading partners do not simply moves the factory and its emissions; the Ferncastle smelter closed and reopened across the border within a year.",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-5"
+        ]
+      },
+      {
+        "phase_index": 0,
+        "side_index": 1,
+        "claim": "Every carbon tax passed so far has arrived with exemptions for the largest emitters, which is how a broad-based tax becomes a narrow one on households.",
+        "verdict": "supported",
+        "evidence_ids": [
+          "ds-2"
+        ]
+      }
+    ]
+  }
+}

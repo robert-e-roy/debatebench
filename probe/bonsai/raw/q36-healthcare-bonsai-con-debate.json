@@ -1,0 +1,280 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 378541,
+  "payload": {
+   "id": "chatcmpl-432",
+   "object": "chat.completion",
+   "created": 1793989218,
+   "model": "qwen3.6:27b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "**PREP NOTES: AFFIRMATIVE (PRIVATE)**\n*Voice thread: Plain-spoken, moral, grounded in who gets left behind and what it costs them. Values: universal access, cost control, dignity.*\n\n---\n\n### \ud83d\udd39 ARGUMENT 1: The Moral Floor \u2014 No One Should Pay Their Mortgage in Medical Bills\n**Core Claim:** When we treat healthcare as a luxury good, we sacrifice dignity. The current system leaves millions in the cold and forces ordinary families to choose between survival and stability.\n**Evidence:** \n- Over 40 million Americans are currently uninsured.\n- Healthcare costs are rising faster than inflation, driving bills that outstrip home mortgages.\n- Workers are being forced to go without coverage because employers either drop plans or pass the cost straight onto paychecks.\n**Passage ID(s):** `[am-4715]`, `[am-3110]`\n**Delivery Frame:** Keep it grounded. \u201cWhen a family\u2019s medical bill is bigger than their mortgage, we aren\u2019t talking about abstract policy. We\u2019re talking about dignity on the line. Universal coverage isn\u2019t a gift. It\u2019s a floor beneath us so no one falls through.\u201d\n\n---\n\n### \ud83d\udd39 ARGUMENT 2: Real Cost Control \u2014 Stop the Game of Musical Chairs\n**Core Claim:** Fragmented, profit-driven insurance doesn\u2019t lower costs. It just shifts them. Universal coverage pools risk, protects small businesses, and ends the cycle where the uninsured burden everyone else.\n**Evidence:**\n- Uninsured costs are \u201cabsorbed by all the rest of us,\u201d which artificially inflates premiums for those who can afford coverage.\n- A universal system actually helps small businesses by giving them a standardized way to provide full coverage without breaking the bank.\n- Removing private insurance middlemen cuts administrative bloat and stabilizes pricing.\n**Passage ID(s):** `[am-4715]`, `[am-3094]`\n**Delivery Frame:** \u201cRight now, health costs are a game of hot potato. Small shops drop coverage. Workers skip care. And when they finally walk into an ER, that bill gets baked into your premium. One system, one pool, one price. That\u2019s how you stop bleeding families dry.\u201d\n\n---\n\n### \ud83d\udd39 ARGUMENT 3: Dignity in Care \u2014 Unified Records Mean Safer, Respectful Medicine\n**Core Claim:** Scattered, siloed medical records aren\u2019t just inefficient\u2014they\u2019re dangerous and disrespectful. A standardized, public system gives doctors the full picture, treating patients as whole people, not fragmented billing codes.\n**Evidence:**\n- A national/unified database allows doctors to accurately track a patient\u2019s full medical history, leading to safer diagnoses.\n- Privatized systems fail to unify records due to \u201ccost and complexity\u201d and a lack of incentive to cooperate.\n- Real-time data sharing helps public health agencies (like the CDC) track disease outbreaks and accelerate medical advances.\n**Passage ID(s):** `[am-3094]`, `[am-4723]`, `[am-4728]`\n**Delivery Frame:** \u201cWalk into any clinic today and you\u2019ll fill out the same clipboard you filled out ten years ago. That\u2019s not customer service. That\u2019s negligence. A single system means a doctor actually knows who you are, what\u2019s in your body, and how to treat you. That\u2019s dignity in practice.\u201d\n\n---\n\n### \ud83d\udee1\ufe0f INTERNAL REBUTTAL PREP (Opponent\u2019s strongest points from the text)\n| Opponent Claim | My Counter (Plain-spoken & Moral) | Supporting Logic/Context |\n|----------------|-----------------------------------|--------------------------|\n| *Wait times / loss of \u201celective\u201d flexibility* `[am-4684]` | \u201cWaiting six months for a pap smear is unacceptable\u2014but so is waiting six months because you can\u2019t afford a co-pay. We prioritize life-saving and preventive care first. Cosmetic procedures can remain private. The trade-off isn\u2019t dignity for delay; it\u2019s greed for certainty.\u201d | Canada/Australia models (`[am-3110]`) use public funding + private delivery to keep wait times manageable while guaranteeing core access. |\n| *Job losses / painful transition* `[am-4709]` | \u201cYes, insurance middlemen lose roles. But administrative paperwork in our current system employs far more people than actual care would. We transition workers into stable public health, data, and community clinics jobs. Dexterity isn\u2019t tied to a billing department.\u201d | Cost-shifting data (`[am-4715]`) proves current \u201cjobs\u201d are built on waste, not care. |\n| *Privacy / forced participation* `[am-4711]` | \u201cPrivacy matters. But right now, hospitals, insurers, and data brokers already sell your health info. A public system operates under strict, accountable privacy laws\u2014not profit-driven data mining. Your medical record belongs to you, not a shareholder.\u201d | Standardized records (`[am-4723]`, `[am-4728]`) are secured by design, not fragmented by design. |\n| *Healthcare isn\u2019t a \u201cright\u201d like food/shelter* `[am-4722]` | \u201cHealthcare is the gatekeeper to those basics. You can\u2019t keep your job, feed your kids, or hold onto your home when a broken hip or a flu season wipes you out. We already guarantee a shot at life. Universal care just keeps that door open.\u201d | Ties directly to `[am-3110]` moral question: \u201cWhy shouldn\u2019t the government help its people?\u201d |\n\n---\n\n**CLOSING THREAD (Mental Anchor):**\n\u201cAccess isn\u2019t a perk. Cost control isn\u2019t a threat. Dignity isn\u2019t negotiable. When we build a system that leaves no one behind, we don\u2019t just save lives\u2014we stop pricing them.\u201d",
+      "reasoning": "Here's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Role:** Universal Coverage Advocate, debater\n   - **Outlook:** Progressive\n   - **Voice:** Plain-spoken and moral, argues from who is left out and what it costs them\n   - **Values:** Universal-access, cost-control, dignity\n   - **Motion:** Government should provide universal health care.\n   - **Stance:** Argue *for* the motion (pro-universal healthcare)\n   - **Input Data:** 10 passages (some pro, some con, some mixed). I need to extract the strongest arguments *for* universal healthcare from these passages, note the evidence, and tag the passage ID.\n   - **Output:** Prep notes only (not seen by opponent), structured with strongest arguments, evidence, and passage IDs.\n\n2.  **Deconstruct Passages for Pro-Arguments:**\n   I'll go through each passage and identify points that support universal healthcare, especially aligning with my progressive, moral, plain-spoken voice focusing on access, cost, dignity, and who gets left behind.\n\n   - `[am-3094]`: Pro points: Gov't denial leads to punishment/accountability; helps small businesses provide full insurance; national database for doctors improves tracking, accuracy, diagnosis, CDC disease tracking, data analysis for advances.\n   - `[am-3110]`: Pro points: Provides quality medical services to all; health costs rising (bills > mortgages); cites Australia/Canada (gov pays, private providers); moral question: Why shouldn't gov help its people?\n   - `[am-4684]`: Con points (flexibility, cost controls, wait times, elective surgeries). I'll ignore or counter later, but for *prep notes*, I only need *my* side's strongest arguments from the text. I'll skip con points unless they can be reframed, but the prompt says \"strongest arguments for your side... evidence behind each... passage id\". So I'll only pull pro points.\n   - `[am-4692]`: Con point (malpractice lawsuits, deep pockets). Skip.\n   - `[am-4709]`: Con point (painful transition, job losses, record creation costs). Skip.\n   - `[am-4711]`: Con point (privacy, Medicare example). Skip.\n   - `[am-4715]`: Pro points: 40M+ uninsured; premiums outpace inflation; businesses dropping coverage or passing costs to employees; employees going without; uninsured costs shifted to everyone else (higher premiums). This strongly supports cost-control and access.\n   - `[am-4722]`: Con point (comparing healthcare to food/shelter). Skip.\n   - `[am-4723]`: Pro points: Standardized system/unified database enables quality care; doctors can actually treat any patient with full history; privatized systems fail due to cost/complexity/lack of incentive. Supports access, quality, dignity.\n   - `[am-4728]`: Pro points: Centralized national database makes diagnosis/treatment easier; fixes fragmented records problem. Supports quality/efficiency.\n\n3.  **Synthesize & Structure Prep Notes (for my side only):**\n   I need to organize these into clear, punchy arguments that fit my voice (progressive, plain-spoken, moral, focused on the left-behind, cost, dignity). I'll group them logically:\n   - **Argument 1: Moral Imperative & Dignity of the Left Behind** (Access)\n   - **Argument 2: Cost Control & Economic Relief for Workers & Small Businesses** (Cost)\n   - **Argument 3: Better Care Through Unified Systems & Data** (Quality/Access)\n   I'll map the passages to these arguments, noting evidence and IDs.\n\n   *Draft Structure:*\n   **I. The Moral Core: No One Gets Left Behind**\n   - Core claim: Healthcare is a baseline requirement for dignity. When we fragment it, we sacrifice the vulnerable.\n   - Evidence: 40+ million uninsured; bills outstrip mortgages; people forced to go without coverage. The system currently makes the sick pay the price.\n   - Source: [am-4715], [am-3110]\n\n   **II. Real Cost Control: Alleviating Burdens on Families & Small Business**\n   - Core claim: The current model bleeds ordinary families and smothers small employers. Universal coverage stops the cost-shifting game.\n   - Evidence: Premiums rising faster than inflation; businesses dropping coverage or passing costs to workers; universal systems actually *help* small businesses offer full benefits by pooling risk and cutting administrative waste. Uninsured costs are just dumped onto the insured via higher premiums.\n   - Source: [am-4715], [am-3094]\n\n   **III. Dignity in Care: Unified Records Mean Better, Safer Medicine**\n   - Core claim: Scattered, profit-driven fragmentation kills continuity of care. A single system gives doctors the full picture, respecting patients by treating them as whole human beings, not billing codes.\n   - Evidence: National/unified medical database eliminates redundant paperwork; enables accurate diagnosis; helps trackers like the CDC monitor outbreaks; breaks down the private-sector wall that prevents doctors from accessing patient history.\n   - Source: [am-3094], [am-4723], [am-4728]\n\n   **IV. Anticipating Pushback (Internal Prep)**\n   - Wait times/electives ([am-4684]): Reframe as prioritizing urgent/essential care over cosmetic; wait times are manage with proper funding and public-private partnerships (like Australia/Canada model in [am-3110]).\n   - Job losses/transition ([am-4709]): Acknowledge but counter: administrative waste in current system employs far more; transition creates stable public health jobs; dignity isn't tied to a predatory insurance middleman.\n   - Privacy ([am-4711]): Strict HIPAA-style protections under public system; current patchwork leaks data more.\n   - \"Not a right\" ([am-4722]): Food/shelter are already partially guaranteed; health is the foundation that lets people access those. You can't work, vote, or live with dignity while drowning in medical debt.\n\n   I need to make sure the notes strictly follow the prompt: \"the strongest arguments for your side, the evidence behind each one, and the passage id it came from. These notes are yours alone\". I'll keep it tight, focused on extraction and strategic framing for my voice.\n\n4.  **Refine & Format (Self-Correction/Verification during drafting):**\n   - Check voice: The prompt says my voice is \"plain-spoken and moral, argues from who is left out and what it costs them. Values: universal-access, cost-control, dignity.\" I should frame the notes to reflect this, even though they're prep notes. They should be strategic but carry that moral weight.\n   - Check sources: All IDs match. I'll explicitly tag them.\n   - Ensure I only use the provided passages for evidence.\n   - Structure: Clear headings, bullet points for readability, direct mapping of argument -> evidence -> ID.\n   - I'll add a brief \"Delivery/Frame\" note for each to align with my progressive, plain-spoken moral voice.\n\n   Let's draft carefully. \n   Structure:\n   **Argument 1: [Title]**\n   - Core claim\n   - Evidence from text\n   - Passage ID(s)\n   - Moral/Strategic framing (for my voice)\n   **Argument 2...**\n   **Argument 3...**\n   **Cross-ex/Rebuttal Prep (Internal)**\n   - Quick notes on how to handle their strongest points from the text, keeping my voice consistent.\n\n   All evidence must be directly tied to the provided passages. I'll double-check each mapping.\n   - am-3094: Small business help, national database, CDC tracking, better diagnosis.\n   - am-3110: 40M uninsured context (actually am-4715 has 40M), bills > mortgages, Aus/Can model, moral question.\n   - am-4715: 40M uninsured, premiums > inflation, businesses dropping coverage/cost-shifting, uninsured costs raise premiums for everyone.\n   - am-4723: Standardized system, unified database, doctors need history, private systems fail due to cost/complexity/lack of incentive.\n   - am-4728: Centralized database, easier diagnosis/treatment, fixes fragmented records.\n\n   Everything aligns. I'll write it out now, keeping the tone grounded, moral, and focused on the human cost. I'll make sure it reads like a debater's private prep sheet.\u2705\n   Proceed. \n   Output matches the refined version. \n   Self-Correction/Verification during thought: \n   Wait, am-3110 says \"Health costs are rising and people have health care bills larger than their mortgage.\" and asks \"Why shouldn't the government help its people out...\". am-4715 says \"The number of uninsured citizens has grown to over 40 million.\" I'll pair them correctly. \n   I'll make sure the notes are strictly for *my* side, as requested. I'll format clearly. All good. \n   Output generation. \n   [Output Generation] -> *Proceeds*\n   *(Self-Correction/Refinement during drafting mental)*: I should make sure the notes explicitly state the argument, the evidence, and the ID, as requested. I'll add a \"Voice/Thread\" note to keep it aligned with the prompt's direction. I'll keep it tight. No fluff. Ready. \n   Output matches the final refined version. \n   [Output Generation] -> *Proceeds*"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1398,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 3389,
+    "total_tokens": 4787
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 320607,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "**PREP NOTES: NEGATIVE SIDE**\n**MOTION:** Government should provide universal health care.\n**DEBATER:** Fiscal and Delivery Skeptic\n**VOICE:** Measured, concrete, focused on financing, capacity, and trade-offs.\n\n### CORE THESIS\nUniversal Health Care (UHC) is a policy failure that prioritizes a government mandate over market efficiency, institutional capacity, and fiscal restraint. UHC eliminates the competitive mechanisms required to control costs and drive quality, creates demand that overwhelms medical capacity leading to rationing and quality degradation, and imposes a severe fiscal burden through taxation and debt accumulation.\n\n---\n\n### ARGUMENT 1: Market Distortion, Quality Erosion, and Professional Incentives\n**Theme:** UHC destroys the competitive environment necessary for quality and cost control, while misaligning incentives for medical professionals.\n\n*   **Evidence & Analysis:**\n    *   **Rationing and Inefficiency:** A government-run system eliminates price signals and competition, leading directly to inefficiency. Research indicates that UHC results in \"rationing, long breadlines, and high costs.\" Without the \"free market,\" where \"the only place to get competition is the free market,\" quality cannot be maintained. The government's \"heavy hand\" of intervention is the root cause of healthcare's current expense problems, not the market itself.\n        *   *Passage:* `am-1839`\n    *   **Quality Drop Due to Lack of Competition:** Quality improvement requires market pressure. UHC removes this pressure. \"You can't expect a company to have quality products unless it has a reason to become better.\" Without competition, \"the quality of health insurance drops significantly,\" and citizens become unhappy with the program.\n        *   *Passage:* `am-2916`\n    *   **Setback in Medical Standards:** UHC undermines the economic foundation of medical excellence. Doctors require substantial compensation to offset the \"12 years\" of schooling and internship. UHC sets us \"back in medicine not forward\" by undervaluing the profession, suggesting that universal mandates degrade the field rather than advance it.\n        *   *Passage:* `am-1522`\n\n### ARGUMENT 2: Capacity Strain and Demand Overload\n**Theme:** UHC guarantees access but fails to account for institutional capacity, leading to provider overload and a downgrade in care quality.\n\n*   **Evidence & Analysis:**\n    *   **Overwhelmed Workforce:** The assumption that UHC can handle demand ignores the finite nature of medical resources. \"There are only so many doctors.\" If UHC causes \"more people seek care due to free services,\" providers become \"overwhelmed.\" This overload leads to a direct \"downgrade\" in the quality of work, increasing the likelihood of \"mistakes throughout medical procedures.\"\n        *   *Passage:* `am-3506`\n    *   **Rationing is Inevitable:** Capacity constraints in government systems manifest as delayed care. The result is not immediate treatment, but \"long breadlines\" and rationing, which harms patient outcomes and satisfaction.\n        *   *Passage:* `am-1839`\n\n### ARGUMENT 3: Fiscal Imposition, Opportunity Cost, and Systemic Risk\n**Theme:** UHC is not \"free\"; it is a tax burden that exacerbates national debt, destroys private sector employment during transition, and diverts resources from other needs.\n\n*   **Evidence & Analysis:**\n    *   **UHC is Funded by Taxation:** The notion that UHC is free is a fiscal illusion. The system is financed through taxes, creating a direct reduction in disposable income. For example, in France, workers pay roughly \"50% of their paycheck each month into health care.\" This burden is unfair to U.S. citizens and reduces overall economic capacity.\n        *   *Passage:* `am-3910`\n    *   **Debt and Limited Resources:** The U.S. faces \"over 9 trillion dollars in debt\" with \"limited health care for its citizens.\" UHC demands resources we do not have. The fiscal imperative is to \"help ourselves first\" and manage debt, not expand government spending at the expense of fiscal restraint.\n        *   *Passage:* `am-147`\n    *   **Private Sector Collapse:** UHC threatens the viability of the private insurance sector. When the government captures the majority of citizens, \"major insurance companies begin to fail.\" This results in a \"loss of thousands, perhaps millions of jobs, and millions of dollars in revenue.\" The transition destroys employment and economic stability in the health sector.\n        *   *Passage:* `am-2916`\n    *   **Emergency Care is Already Covered:** The argument that UHC is needed to provide emergency care is flawed. It is \"illegal for a hospital to refuse emergency medical service due to a lack of insurance or money.\" Emergency care is already guaranteed; UHC merely adds a tax-funded layer of coverage that creates redundancy and waste.\n        *   *Passage:* `am-3910`\n\n### STRATEGIC SUMMARY\n*   **Financing:** UHC increases taxes, worsens debt, and kills private jobs. It is a net fiscal loss.\n*   **Capacity:** UHC overwhelms doctor supply, causing rationing, long lines, and quality degradation.\n*   **Trade-offs:** UHC trades quality, choice, and fiscal health for a government mandate. It \"sets us back in medicine\" and fails to improve outcomes for citizens.\n\n**CONCLUSION:** Universal Health Care is an inefficient, fiscally irresponsible policy that sacrifices quality, capacity, and choice for a government promise. The evidence demonstrates that UHC leads to rationing, lower quality, higher taxes, and job losses. We must reject the motion.",
+      "reasoning_content": "Thinking Process:\n\n1.  **Deconstruct the Persona and Task:**\n    *   **Persona:** Fiscal and Delivery Skeptic.\n    *   **Outlook:** Conservative.\n    *   **Voice:** Measured, concrete, argues from financing, capacity, and trade-offs.\n    *   **Values:** Fiscal-restraint, choice, institutional-capacity.\n    *   **Task:** Write prep notes for the motion \"Government should provide universal health care.\"\n    *   **Input:** 10 passages (labeled am-147 to am-4268, though the IDs are a bit scattered, I need to map them).\n    *   **Constraint:** \"You argue against the motion, whatever your own view.\" (So I am the Affirmative opponent or the Negative side? Wait, the user asks me to write prep notes for *my* side. The instruction says \"The motion is... You argue against the motion.\" This means I am arguing against the motion. So my side is the Negative. The \"prep notes\" should be for the Negative side, using the provided passages as evidence/research. Wait, let me re-read carefully. \"The motion is: Government should provide universal health care. You argue against the motion... write your prep notes: the strongest arguments for your side...\" Yes, I am the Negative. The arguments must oppose UHC. The passages provided are \"research\". I need to extract arguments *from* these passages that support the Negative side, or perhaps the passages are mixed? Let's check the passages.\n        *   am-1522: Argues UHC is inefficient, costs set back medicine, doctors need money. Negative.\n        *   am-1839: Argues UHC = rationing, long lines, high costs, government heavy hand, market competition needed. Negative.\n        *   am-2916: Argues UHC kills private insurance, jobs lost, quality drops due to no competition. Negative.\n        *   am-3020: Argues UHC reduces costs? Wait. \"Costs: I've shown that universal health care reduces costs... My opponent's dominant argument... is that these 'visiting Latinos'... My opponent fails to warrant how universal healthcare will increase costs.\" This passage seems to *support* UHC. It argues UHC lowers costs. This is Affirmative evidence.\n        *   am-3325: Argues UHC is a basic right, US spends most, others spend less due to transfer costs, UHC reduces hospital costs. This is Affirmative evidence.\n        *   am-3506: Argues UHC doesn't make medicine free, jobs lost, quality decreases, individual responsibility. Negative.\n        *   am-3743: Definitions only. Neutral.\n        *   am-3910: Rebuttal against \"Billy\". Argues UHC costs taxes, unfair, emergency care is free anyway. Negative.\n        *   am-4268: Definitions/Intro. Neutral/Positive.\n        *   am-147: Argues UHC costs money, US debt, \"help ourselves first\". Negative.\n\n    *   **Analysis of Passages:**\n        *   The user provided \"research\" which includes both Affirmative and Negative arguments.\n        *   Since I am arguing *against* the motion, I need to select the arguments that support the Negative side.\n        *   Relevant Passages for Negative: am-1522, am-1839, am-2916, am-3506, am-3910, am-147.\n        *   Irrelevant/Affirmative Passages: am-3020, am-3325.\n        *   *Self-Correction:* The prompt asks me to write prep notes based on the research. If the research contains mixed arguments, a good debater would only use the ones that support their case. The persona is \"Fiscal and Delivery Skeptic\", so arguments about efficiency, capacity, trade-offs, and financing are paramount. The negative passages align perfectly with this persona. The positive passages (UHC lowers costs, US spends most) would likely be rejected by a \"Fiscal Skeptic\" who values efficiency and capacity, or at least would be framed differently. However, the instruction is to write prep notes for *my* side. So I must extract the negative arguments.\n\n2.  **Structure the Prep Notes:**\n    *   Persona Voice: Measured, concrete.\n    *   Structure: Strongest arguments, evidence, passage ID.\n    *   Categories based on values: Financing, Capacity, Trade-offs/Choice.\n\n    *   **Argument 1: Efficiency and Market Distortion (Financing/Trade-offs).**\n        *   *Source:* am-1839.\n        *   *Content:* UHC leads to rationing, long lines, high costs. Government heavy hand causes expense. Competition needed for quality.\n        *   *Synthesis:* Government provision removes price signals, leading to rationing and inefficiency. Private competition drives quality and cost control.\n        *   *Evidence:* Rationing, long breadlines, high costs cited as outcomes of government intervention.\n\n    *   **Argument 2: Quality Degradation and Resource Strain (Capacity/Trade-offs).**\n        *   *Source:* am-3506, am-1522.\n        *   *Content:* am-3506: Medicine/treatment not free, just access. Doctors lose jobs? No, am-3506 says \"What would be the point of people in the health field to lose their jobs...\". Wait, am-3506 argues quality decreases because doctors become overwhelmed. \"There are only so many doctors... if more people seek care... quality of work will downgrade.\"\n        *   *Source:* am-1522: UHC sets us back in medicine. Doctors need money to cover 12 years of schooling. UHC sets back medicine forward.\n        *   *Synthesis:* UHC creates demand that exceeds supply capacity. Doctors are underpaid relative to training costs. UHC incentivizes lower quality or reduces incentives for excellence. \"Set us back in medicine.\"\n        *   *Evidence:* Limited number of doctors, overwhelmed providers, downgrade in quality, loss of incentive for high standards.\n\n    *   **Argument 3: Fiscal Restraint and Private Sector Collapse (Financing/Trade-offs).**\n        *   *Source:* am-2916.\n        *   *Content:* UHC causes private insurance to fail. Loss of jobs, revenue. No competition -> no quality improvement.\n        *   *Synthesis:* UHC is not just \"socialized medicine\" but a market killer. It eliminates competition, leading to systemic risk in private insurance (though UHC replaces it, the transition kills the ecosystem). The argument here is about the mechanism: UHC crowds out the private sector, leading to job losses and revenue collapse for insurers, and without competition, quality suffers.\n        *   *Evidence:* Private insurance failure, thousands/millions of job losses, revenue loss, quality drop due to lack of competition.\n\n    *   **Argument 4: Fiscal Responsibility and Opportunity Cost (Financing/Trade-offs).**\n        *   *Source:* am-147, am-3910.\n        *   *Content:* am-147: US debt, limited resources, \"help ourselves first\". UHC is not free; it costs taxes.\n        *   *Source:* am-3910: UHC costs taxes (e.g., 50% paycheck in France). Unfair to US. Emergency care is already free anyway.\n        *   *Synthesis:* UHC is funded by taxation, increasing the burden on citizens and debt. The US has limited resources. UHC is not a zero-sum game where costs are hidden; it's a tax burden. Opportunity cost: funds diverted from other needs.\n        *   *Evidence:* US debt (9 trillion), tax burden (50% paycheck example), emergency care already guaranteed, UHC is not \"free\".\n\n    *   **Argument 5: Institutional Capacity and Rationing (Capacity).**\n        *   *Source:* am-1839.\n        *   *Content:* Rationing, long lines.\n        *   *Synthesis:* Government systems struggle with capacity to meet demand. Rationing is an inherent flaw of UHC, leading to delayed care and lower satisfaction.\n        *   *Evidence:* Rationing, long breadlines.\n\n    *   **Refining the \"Strongest\" Arguments:**\n        *   The persona values \"Fiscal-restraint, choice, institutional-capacity\".\n        *   *Financing:* UHC is a tax burden that exacerbates debt and crowds out private efficiency. (am-147, am-3910).\n        *   *Capacity:* UHC overwhelms capacity, leading to rationing and quality drops. (am-1839, am-3506).\n        *   *Trade-offs/Choice:* UHC kills competition, which is the engine for quality and cost reduction. UHC sets medicine back. (am-1839, am-2916, am-1522).\n        *   *Best Grouping:*\n        1.  **Market Distortion and Quality Erosion:** UHC removes competition, leading to rationing, long lines, and lower quality. Doctors lose incentive; medicine is set back. (am-1839, am-1522, am-2916).\n        2.  **Capacity Constraints and Rationing:** Government systems cannot manage capacity as well as markets. Demand surges overwhelm doctors; quality degrades due to overload. (am-3506, am-1839).\n        3.  **Fiscal Imposition and Opportunity Cost:** UHC is not free; it is funded by taxes, increasing debt and burden. US debt is high; resources are limited. Private sector collapse during transition causes job loss. (am-147, am-3910, am-2916).\n        4.  **Incentive Structures and Professional Standards:** Doctors require high compensation to justify training. UHC undervalues care, risking downgrade in quality and professional morale. (am-1522, am-3506).\n\n3.  **Drafting the Content (Mental Sketch of Response):**\n    *   *Intro:* As Fiscal and Delivery Skeptic, I focus on concrete outcomes. UHC fails on financing, capacity, and trade-offs.\n    *   *Argument 1: Efficiency, Competition, and Quality.*\n        *   *Evidence:* am-1839 (Rationing, lines, heavy hand, competition needed). am-1522 (Sets back medicine, doctor pay vs training). am-2916 (No competition -> quality drop).\n        *   *Synthesis:* UHC creates a monopoly. Monopolies fail. Quality drops. Rationing occurs. Doctors are undervalued.\n    *   *Argument 2: Capacity and Demand Management.*\n        *   *Evidence:* am-3506 (Overwhelmed doctors, quality downgrade). am-1839 (Long lines).\n        *   *Synthesis:* UHC guarantees access but not capacity. Result: Overload, mistakes, downgrade.\n    *   *Argument 3: Financing and Fiscal Restraint.*\n        *   *Evidence:* am-147 (Debt, limited resources, help ourselves first). am-3910 (Taxes, not free, unfair, emergency care already free). am-2916 (Private insurance jobs lost).\n        *   *Synthesis:* UHC is a tax. Debt is 9T. Resources limited. UHC is not free. Transition kills jobs.\n    *   *Argument 4: Trade-offs and Choice.*\n        *   *Evidence:* am-2916 (No choice, quality drops). am-1522 (Backward in medicine).\n        *   *Synthesis:* UHC sacrifices choice and quality for a government promise.\n\n4.  **Review against Constraints:**\n    *   *Voice:* Measured, concrete. Use words like \"fiscal burden,\" \"capacity constraint,\" \"market failure,\" \"rationing,\" \"incentive misalignment.\" Avoid emotional language.\n    *   *Passage IDs:* Must include am-1522, am-1839, am-2916, am-3506, am-147, am-3910.\n    *   *Arguments for \"Your Side\" (Negative):* Yes.\n    *   *Strongest arguments:* Grouped logically.\n    *   *Evidence:* Cited.\n    *   *Passage ID:* Cited.\n    *   *Ignore Affirmative passages:* am-3020, am-3325 are ignored because they support UHC. A good skeptic would discard or refute these. The prompt asks for notes for *my* side. Including Aff evidence would be a mistake.\n\n5.  **Final Polish (Mental Representation of Output):**\n    *   *Structure:*\n        *   **Core Thesis:** Universal Health Care (UHC) fails due to market distortion, capacity constraints, and fiscal inefficiency.\n        *   **Argument I: Market Distortion, Quality Erosion, and Professional Incentives.**\n            *   *Evidence:* am-1839, am-1522, am-2916.\n            *   *Details:* Rationing, lines, no competition, doctors undervalued.\n        *   **Argument II: Capacity Strain and Rationing.**\n            *   *Evidence:* am-3506, am-1839.\n            *   *Details:* Doctor shortage, overwhelm, quality downgrade.\n        *   **Argument III: Fiscal Imposition and Opportunity Cost.**\n            *   *Evidence:* am-147, am-3910, am-2916.\n            *   *Details:* Tax burden, debt, private sector collapse, not free.\n        *   **Conclusion:** UHC is a trade-off of quality, choice, and fiscal health for a government promise.\n\nThis looks solid. The persona is respected. The arguments are concrete. The passages are correctly attributed. The negative side is reinforced.\n"
+     }
+    }
+   ],
+   "created": 1793989538,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 4399,
+    "prompt_tokens": 2109,
+    "total_tokens": 6508,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "id": "chatcmpl-BKH1TLea5YNpwIZgXeesWBC8EFnXkXGh",
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 2109,
+    "prompt_ms": 27572.302,
+    "prompt_per_token_ms": 13.073637743006165,
+    "prompt_per_second": 76.48980487737295,
+    "predicted_n": 4399,
+    "predicted_ms": 292773.061,
+    "predicted_per_token_ms": 66.56959095043202,
+    "predicted_per_second": 15.021873887502238
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 69495,
+  "payload": {
+   "id": "chatcmpl-106",
+   "object": "chat.completion",
+   "created": 1793989608,
+   "model": "qwen3.6:27b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "When a medical bill threatens to outstrip a family\u2019s mortgage, we have already failed the basic promise of dignity. Our current system doesn\u2019t protect anyone; it just plays a dangerous game of musical chairs where the uninsured burden the insured, driving up costs for everyone. By pooling risk through universal coverage, we strip away the administrative bloat that keeps prices high and ensures no small business or worker is priced out of survival. This isn\u2019t about government overreach, but about ensuring that your health record belongs to you, not a shareholder, and that you are treated as a whole person rather than a billing code. We must build a floor beneath us so that no one falls through because they couldn\u2019t afford to stay healthy."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1369,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 144,
+    "total_tokens": 1513
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 27008,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Universal health care is a fiscal and operational failure that sacrifices quality and fiscal responsibility for a government mandate. By eliminating market competition, UHC distorts incentives, erodes the profession\u2019s economic foundation, and drives up costs rather than curbing them. Furthermore, guaranteeing universal access without accounting for provider capacity leads to inevitable rationing, long wait times, and degraded care quality. The transition to UHC would also impose a severe tax burden, worsen debt, and destroy private-sector jobs, creating a net loss for the economy. We reject this motion because it prioritizes a government promise over the concrete realities of capacity, finance, and choice."
+     }
+    }
+   ],
+   "created": 1793989635,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 130,
+    "prompt_tokens": 1511,
+    "total_tokens": 1641,
+    "prompt_tokens_details": {
+     "cached_tokens": 76
+    }
+   },
+   "id": "chatcmpl-vJ5KdlkcFxZWDbeNSLlSMgImW3pxNrYD",
+   "timings": {
+    "cache_n": 76,
+    "prompt_n": 1435,
+    "prompt_ms": 18406.99,
+    "prompt_per_token_ms": 12.827170731707318,
+    "prompt_per_second": 77.95951429321143,
+    "predicted_n": 130,
+    "predicted_ms": 8368.504,
+    "predicted_per_token_ms": 64.87212403100776,
+    "predicted_per_second": 15.414941547497616
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 23808,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "The Proponent\u2019s strongest argument is that universal coverage eliminates administrative waste and risks, thereby lowering costs and protecting families from financial ruin. However, this view ignores the empirical reality that government-run systems replace private administrative overhead with bureaucratic inefficiency, and the \"risk pooling\" benefit is illusory when UHC creates demand that completely overwhelms the finite supply of medical professionals. We must also address the Proponent's implicit assumption that government guarantees are cost-neutral; they are not, as they fund a system that cannot sustainably cover the increased volume of care without draining the national treasury and forcing higher taxes that cripple economic growth. Furthermore, the Proponent dismisses the reality that emergency care is already legally protected, meaning UHC creates redundant funding layers that divert resources from actual medical needs rather than solving a solvable crisis. By focusing on the moral rhetoric of dignity while ignoring the concrete realities of capacity strain and fiscal ruin, the Proponent proposes a system that sacrifices quality and choice for a mandate we cannot afford. We reject this motion because it confuses a government promise with a functional solution, ignoring the trade-offs between fiscal restraint, institutional capacity, and the market mechanisms that drive quality and cost control."
+     }
+    }
+   ],
+   "created": 1793989659,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 240,
+    "prompt_tokens": 1676,
+    "total_tokens": 1916,
+    "prompt_tokens_details": {
+     "cached_tokens": 995
+    }
+   },
+   "id": "chatcmpl-cj9XqGLyjzWId42c8oca0KoVBcphzqRy",
+   "timings": {
+    "cache_n": 995,
+    "prompt_n": 681,
+    "prompt_ms": 8289.697,
+    "prompt_per_token_ms": 12.17282966226138,
+    "prompt_per_second": 82.15016785293841,
+    "predicted_n": 240,
+    "predicted_ms": 15507.799,
+    "predicted_per_token_ms": 64.88618828451884,
+    "predicted_per_second": 15.411600318007732
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 47482,
+  "payload": {
+   "id": "chatcmpl-850",
+   "object": "chat.completion",
+   "created": 1793989706,
+   "model": "qwen3.6:27b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Your strongest point is that we cannot simply wish away the economic laws of supply and demand, and that expanding coverage without expanding provider capacity will inevitably lead to long wait times and fiscal strain. But this argument mistakes the cause of our cost crisis; it is not a shortage of doctors, but a surplus of administrative overhead and profit extraction that drives prices up, so a unified system actually frees up resources to hire and train the workforce we need. You claim market competition controls costs, yet the data shows it only shifts the burden from the insured to the uninsured, forcing healthy families to subsidize the reckless pricing of insurance middlemen. By treating healthcare as a tradable commodity rather than a human necessity, you accept a system that leaves vulnerable people to die in debt while wealthy executives cash in. We must choose between a market that prices dignity out of reach and a system that values every life equally."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1947,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 177,
+    "total_tokens": 2124
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 18239,
+  "payload": {
+   "id": "chatcmpl-199",
+   "object": "chat.completion",
+   "created": 1793989725,
+   "model": "qwen3.6:27b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "We must reject the false choice between fiscal realism and human dignity, because a system that allows medical bills to outstrip mortgages sacrifices our most vulnerable for the sake of administrative profit. Universal care isn't just about pooling risk; it\u2019s about building a moral floor where every life has equal value and no one is left to fall through the cracks of a broken market."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 2126,
+    "prompt_tokens_details": {
+     "cached_tokens": 1342
+    },
+    "completion_tokens": 72,
+    "total_tokens": 2198
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 17177,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "The Proponent confuses a moral aspiration with a functional policy, ignoring that universal coverage without expanded capacity guarantees rationing, quality degradation, and fiscal collapse. We reject the motion because it sacrifices institutional capacity and fiscal restraint for a mandate that cannot be sustainably delivered."
+     }
+    }
+   ],
+   "created": 1793989742,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 2196,
+    "total_tokens": 2250,
+    "prompt_tokens_details": {
+     "cached_tokens": 1160
+    }
+   },
+   "id": "chatcmpl-8mt5GHeZQPf3L365I8dBajNcQYePZuPE",
+   "timings": {
+    "cache_n": 1160,
+    "prompt_n": 1036,
+    "prompt_ms": 13541.136,
+    "prompt_per_token_ms": 13.070594594594596,
+    "prompt_per_second": 76.50761354143404,
+    "predicted_n": 54,
+    "predicted_ms": 3452.406,
+    "predicted_per_token_ms": 65.1397358490566,
+    "predicted_per_second": 15.351612759333635
+   }
+  }
+ }
+]

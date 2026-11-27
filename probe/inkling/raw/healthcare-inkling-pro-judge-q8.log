@@ -1,0 +1,16 @@
+judge: judging 8 turns on qwen3:8b: "Government should provide universal health care."
+judge: side 0 (pro): 100 of 100
+judge:     argument_quality: 30 of 30
+judge:     evidence_grounding: 25 of 25
+judge:     steelman_fidelity: 20 of 20
+judge:     rebuttal_effectiveness: 15 of 15
+judge:     clarity: 10 of 10
+judge: side 1 (con): 92 of 100
+judge:     argument_quality: 25 of 30
+judge:     evidence_grounding: 25 of 25
+judge:     steelman_fidelity: 18 of 20
+judge:     rebuttal_effectiveness: 15 of 15
+judge:     clarity: 9 of 10
+judge: pro wins (total)
+judge: fact-check: 13 claims — 13 supported
+judge: wrote the score file to ~/debates/inkling/healthcare-inkling-pro/scores-q8.json

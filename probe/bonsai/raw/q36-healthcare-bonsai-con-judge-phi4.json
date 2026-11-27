@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 100300,
+  "payload": {
+   "id": "chatcmpl-168",
+   "object": "chat.completion",
+   "created": 1793993893,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 28,\n        \"justification\": \"The Pro side presented a coherent argument with well-structured points on morality, cost efficiency, and patient dignity.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 22,\n        \"justification\": \"Most claims were well-supported by evidence, like health cost comparisons and the need for a unified patient database.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 17,\n        \"justification\": \"The Pro side accurately summarized and addressed the Con's points on market efficiency and capacity strain.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The case was clearly articulated with accessible language and logically structured arguments.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 14,\n        \"justification\": \"Effectively tackled core Con arguments, emphasizing a misunderstanding of cost drivers and systemic inefficiencies.\",\n        \"hit_ledger\": [\n          {\"point\": \"market competition controls costs\", \"status\": \"rebutted\"},\n          {\"point\": \"capacity strain leads to wait times\", \"status\": \"rebutted\"},\n          {\"point\": \"universal coverage is not cost-neutral\", \"status\": \"rebutted\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 26,\n        \"justification\": \"The Con side's argument was logically consistent, focusing on fiscal responsibility and logistical challenges.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 18,\n        \"justification\": \"Many points were grounded in evidence, though some lacked specific citations or detailed examples.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 16,\n        \"justification\": \"The Con side fairly represented the Pro side's stance on moral and cost arguments but occasionally oversimplified them.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"Arguments were clearly stated, but some complex points could have been more accessible.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 11,\n        \"justification\": \"Proactively addressed several core claims from the Pro side, particularly on cost and capacity, but could have better integrated counter-evidence for stronger rebuttal.\",\n        \"hit_ledger\": [\n          {\"point\": \"eliminates administrative waste and risks\", \"status\": \"rebutted\"},\n          {\"point\": \"government guarantees are cost-neutral\", \"status\": \"rebutted\"},\n          {\"point\": \"healthcare is a tradable commodity\", \"status\": \"rebutted\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6990,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 587,
+    "total_tokens": 7577
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 152846,
+  "payload": {
+   "id": "chatcmpl-600",
+   "object": "chat.completion",
+   "created": 1793994046,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 6,\n      \"claim\": \"The claim that a unified system could free up resources to hire and train the workforce needed.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The claim that market competition shifts the burden from insured to uninsured, forcing healthy families to subsidize the insurance middlemen's pricing.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The claim that treating healthcare as a tradable commodity while leaving people to die in debt and executives to profit.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Choosing a market over a system that prices dignity out of reach equals accepting a system that does that.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Government-run systems replace private administrative overhead with bureaucratic inefficiency.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-3094\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"The 'risk pooling' benefit of UHC is illusory, creating demand that overwhelms the finite supply of medical professionals.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-3094\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Universal coverage without accounting for provider capacity leads to rationing, long wait times, and degraded care quality.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-3094\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"UHC creates redundant funding layers that divert resources, not solving a crisis but exacerbating fiscal burden.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-3910\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Emergency care is already legally protected, making UHC's coverage for such scenarios redundant.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3910\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"UHC distorts incentives, erodes the profession\u2019s economic foundation, and drives up costs.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"UHC creates demand that overwhelms the finite supply of medical professionals.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-3094\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"UHC would impose a severe tax burden, worsen debt, and destroy private-sector jobs.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"The transition to UHC results in net economic loss.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Universal coverage can help small businesses provide full insurance by eliminating administrative bloat.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3094\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"A national database in a universal health care system allows doctors to track and diagnose patients better.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3094\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Rationing and long wait times are inherent in government-run universal health care systems.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4684\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"UHC leads to loss of insurance industry jobs and the bureaucratic costs of implementing such a system.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4709\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Under UHC, the loss of patient privacy and doctor-patient confidentiality is a concern.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4711\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"UHC could lead to increased malpractice lawsuit costs due to potential government exposure.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4692\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"A significant number of Americans are currently uninsured, showing a need for systemic change.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Healthcare is not a fundamental precondition like food, shelter, and clothing.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Unified records are essential for dignified medical treatment.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4723\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal healthcare aids small businesses in providing full insurance to its employees.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3094\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal healthcare leads to better patient diagnosis and medical history tracking through a national database.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3094\"]\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7189,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 1275,
+    "total_tokens": 8464
+   }
+  }
+ }
+]

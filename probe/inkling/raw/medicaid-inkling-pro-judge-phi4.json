@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 108702,
+  "payload": {
+   "id": "chatcmpl-571",
+   "object": "chat.completion",
+   "created": 1795733005,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 22,\n        \"justification\": \"The PRO case logically links universal coverage to moral and financial benefits, maintaining coherence by framing healthcare as a state obligation and critiquing partial experiments. However, it could be more robust in addressing specific counterarguments about implementation challenges.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 18,\n        \"justification\": \"The PRO side uses evidence from their prep effectively, particularly am-1587 and am-2376, to support claims about universal healthcare benefits and the failure of small-scale experiments. However, some of the cited evidence is stretched beyond its original context.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"The PRO side fairly presents the CON's primary concerns about fiscal and delivery risks, though it might understate the severity of the fiscal issues raised.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The arguments are clear and structured, although some points might be lost in the broad focus on moral and systemic critiques without detailed examples of implementation.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"The PRO rebuts CON's fiscal concerns by arguing the status quo's costs and the failure of small experiments. However, it doesn't fully address how the proposed system would be fiscally managed.\",\n        \"hit_ledger\": [\n          {\"point\": \"Medicaid for All is fiscally unsustainable and centralized\", \"status\": \"rebutted\"},\n          {\"point\": \"VA scandal as evidence of centralized mismanagement\", \"status\": \"rebutted\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 20,\n        \"justification\": \"The CON case is logically sound, emphasizing fiscal realities, state sovereignty, and centralized risks, effectively connecting these to the drawbacks of Medicaid for All. It could further detail how states would manage healthcare more effectively.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 22,\n        \"justification\": \"The CON side effectively utilizes its prep evidence, especially am-3975 and am-3977, to support arguments about fiscal unsustainability and state sovereignty, although the VA example might be seen as only indirectly related.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 18,\n        \"justification\": \"The CON side fairly represents the PRO's focus on moral and financial benefits of universal coverage, but slightly oversimplifies the moral argument's potential impact.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The case is clear, with a strong focus on fiscal and institutional concerns, though it might benefit from more specific examples of successful state-level programs.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 13,\n        \"justification\": \"The CON side effectively challenges the fiscal feasibility and institutional capacity of Medicaid for All, but could more explicitly address the moral imperative for universal coverage.\",\n        \"hit_ledger\": [\n          {\"point\": \"Universal coverage as a moral obligation\", \"status\": \"rebutted\"},\n          {\"point\": \"Partial experiments failed due to small scale, not concept\", \"status\": \"rebutted\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6869,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 732,
+    "total_tokens": 7601
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 152176,
+  "payload": {
+   "id": "chatcmpl-739",
+   "object": "chat.completion",
+   "created": 1795733157,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 1,\n      \"claim\": \"The United States currently has roughly 2.2 million people incarcerated in jails and prisons, over 50% of which are serving time because of non-violent drug offenses.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2050\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Portugal's decriminalization of all drugs led to a 50% decrease in drug use.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2050\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal healthcare is a system which provides health care and financial protection to all citizens.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1587\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The United States has a 2.3 trillion debt due to health care.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"France has a 9 billion dollar deficit.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Even without universal coverage the U.S. would still trend toward collapse, but universal coverage would avoid going bankrupt so quickly.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Kentucky's attempt at a similar universal health care system failed due to the low number of citizens.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Centralizing public healthcare at the Federal level would be detrimental to overall wellbeing.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"The VA scandal is evidence of operational misconduct and harm to patients by a federally run healthcare agency.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Medicaid expansion forces states to cede fiscal and governing autonomy to the federal government.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3977\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"The US federal spending exceeds revenue, and implementing a Medicare for All system is not possible without cutting spending elsewhere.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2391\", \"am-2392\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"The status quo is turning health care into a financial emergency.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1587\", \"am-2376\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Partial healthcare experiments fail because they are too small, not because universal coverage cannot work.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Medicaid for All risks placing the entire healthcare system under federal control, potentially leading to mismanagement.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Expanding Medicaid without cutting existing programs is fiscally unsustainable.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2391\", \"am-2392\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"The federal deficit is already growing, and expanding Medicaid would require cuts to other critical programs.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2391\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Universal coverage is not the only way to ensure access, as state-level healthcare models have been successful.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Health care is already driving enormous debt in the US.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1587\", \"am-2376\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Kentucky\u2019s attempt at universal health care failed because it was too small.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Medicaid for All treats care as an obligation owed to everyone, rather than a privilege.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"The status quo leaves people excluded, billed, and worse off.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Medicaid for All risks deepening the federal deficit.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2391\", \"am-2392\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Medicaid for All undermines state autonomy.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3977\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Medicaid for All replicates the mismanagement seen in centralized systems like the VA.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7068,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 1299,
+    "total_tokens": 8367
+   }
+  }
+ }
+]

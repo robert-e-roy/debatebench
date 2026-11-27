@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 123103,
+  "payload": {
+   "id": "chatcmpl-557",
+   "object": "chat.completion",
+   "created": 1793981751,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 26,\n        \"justification\": \"The argument is well-structured, focusing on moral imperatives and cost control, logically presenting the necessity of universal coverage for both economic stability and human dignity.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 23,\n        \"justification\": \"Evidence from passages like am-4715 and am-3094 is well-utilized, effectively grounding the claims about the financial burden on uninsured individuals and the positive impact on small businesses.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 18,\n        \"justification\": \"Acknowledges the CON's concerns about government inefficiency, but somewhat misrepresents by arguing that private markets exacerbate disparities rather than focusing solely on fiscal inefficiencies.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"Overall, the argument is very clear and follows a logical flow, though some economic assertions could be explored in greater detail for better understanding.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 13,\n        \"justification\": \"Effectively counters the tax burden and inefficiency arguments by emphasizing administrative waste and the failure of private markets to equitably provide care. However, insufficient evidence against the claim of long wait times.\",\n        \"hit_ledger\": [\n          {\n            \"point\": \"universal healthcare funded by overburdened taxpayers\",\n            \"status\": \"rebutted\"\n          },\n          {\n            \"point\": \"government inefficiency and monopoly\",\n            \"status\": \"rebutted\"\n          }\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 22,\n        \"justification\": \"The argument effectively leverages economic and moral concerns about government inefficiency and fiscal responsibility. It, however, somewhat oversimplifies the benefits of free-market solutions and might disregard some positive aspects of mixed models.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 20,\n        \"justification\": \"Uses evidence effectively, citing points about the inefficiency of government-run systems (passages like am-1839) and the economic burden highlighted in am-3910, but lacks some direct connection to specific data points.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 16,\n        \"justification\": \"Stated the PRO's strongest arguments but somewhat overestimated the scope of universal healthcare's impact on economic ruin, which could be seen as overstating their moral argument.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The case is clear and compelling, though some of the economic predictions are stated with high certainty that could leave room for questions.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 13,\n        \"justification\": \"Successfully critiques the fiscal and logistical issues associated with universal healthcare, but fails to adequately counter the PRO's arguments about administrative waste and moral obligations.\",\n        \"hit_ledger\": [\n          {\n            \"point\": \"ensuring no one is left behind in medical care\",\n            \"status\": \"dodged\"\n          },\n          {\n            \"point\": \"government control preventing debt-driven ruin\",\n            \"status\": \"dodged\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6261,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 720,
+    "total_tokens": 6981
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 128694,
+  "payload": {
+   "id": "chatcmpl-657",
+   "object": "chat.completion",
+   "created": 1793981880,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal coverage stops the cycle of debt, protects vulnerable populations, and puts the true cost under control by policy, not by panic.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"A unified system ensures any physician can see a full medical history, reducing errors and preventing redundant tests.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4684\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal coverage relieves employers of the financial strain of skyrocketing premiums.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4709\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Universal healthcare would be another thing the government messes up and makes less efficient.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"When government runs a large entity like universal healthcare, it leads to a collapse of major insurance companies and job losses.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"If there is no competition, there's no incentive for companies to improve quality.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Universal health care reduces costs via decreased emergency procedures.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-3020\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"The current system lets medical debt crush families, businesses, and communities.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Over forty million Americans face impossible choices between medication and rent.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Universal healthcare would saddle taxpayers with unsustainable costs.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"A government monopoly would stifle competition, reduce quality, and lead to long wait times and rationing.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4684\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Universal healthcare funded by overburdened taxpayers leads to higher taxes and reduced economic growth.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Government cannot manage a complex, high-stakes system without inefficiency, corruption, or degradation in care quality.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-3020\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The current system costs far more than it should due to administrative waste and profit margins.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The government has fiscal tools that effectively control costs.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The private sector\u2019s ability to innovate and deliver care more effectively is overlooked.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-3020\"]\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Universal coverage is the only path to restoring dignity and control over the cost of care.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Universal healthcare risks unsustainable tax burdens, reduced quality of care, and economic instability.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6460,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 936,
+    "total_tokens": 7396
+   }
+  }
+ }
+]

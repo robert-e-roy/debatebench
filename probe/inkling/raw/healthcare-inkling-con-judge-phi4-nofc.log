@@ -1,0 +1,15 @@
+judge: judging 8 turns on phi4:14b: "Government should provide universal health care."
+judge: side 0 (pro): 73 of 100
+judge:     argument_quality: 22 of 30
+judge:     evidence_grounding: 18 of 25
+judge:     steelman_fidelity: 15 of 20
+judge:     rebuttal_effectiveness: 11 of 15
+judge:     clarity: 7 of 10
+judge: side 1 (con): 83 of 100
+judge:     argument_quality: 23 of 30
+judge:     evidence_grounding: 20 of 25
+judge:     steelman_fidelity: 18 of 20
+judge:     rebuttal_effectiveness: 13 of 15
+judge:     clarity: 9 of 10
+judge: con wins (total)
+judge: wrote the score file to ~/debates/inkling/healthcare-inkling-con/scores-nofc.json

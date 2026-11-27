@@ -1,0 +1,89 @@
+[
+  {
+    "check": "budget_cap_20_thinking_off",
+    "pass": true,
+    "status": 200,
+    "seconds": 53.5,
+    "content": "# The Engine of Modernity: A History of the Printing Press\n\nThe invention of the printing press",
+    "reasoning": null,
+    "reasoning_content": null,
+    "finish_reason": "length",
+    "usage": {
+      "prompt_tokens": 24,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens": 20,
+      "total_tokens": 44
+    },
+    "timings": null,
+    "content_chars": 95
+  },
+  {
+    "check": "budget_cap_200_thinking_on",
+    "pass": true,
+    "status": 200,
+    "seconds": 34.3,
+    "content": "",
+    "reasoning": "Here's a thinking thinking sequence\n\n1.  **Deconstruct the user's request:**\n    *   Topic: History of the printing press.\n    *   Format: Long essay.\n    *   Implicit/Explicit needs: Comprehensive coverage, chronological structure, analysis of impact, clear writing style.\n\n2.  **Initial brainstormi",
+    "reasoning_content": null,
+    "finish_reason": "length",
+    "usage": {
+      "prompt_tokens": 22,
+      "prompt_tokens_details": {
+        "cached_tokens": 19
+      },
+      "completion_tokens": 200,
+      "total_tokens": 222
+    },
+    "timings": null,
+    "content_chars": 0,
+    "reasoning_chars": 851
+  },
+  {
+    "check": "thinking_off_accepted",
+    "pass": true,
+    "status": 200,
+    "seconds": 1.7,
+    "content": "391",
+    "reasoning": null,
+    "reasoning_content": null,
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 28,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens": 3,
+      "total_tokens": 31
+    },
+    "timings": null,
+    "content_chars": 3
+  },
+  {
+    "check": "seed_identical",
+    "pass": false,
+    "a": "# The Engine of Modernity: A History of the Printing Press\n\nThe history of the printing press is not merely a chronicle of technological innovation; it is the narrative of the modern world itself. Bef",
+    "b": "# The Gutenberg Revolution: A History of the Printing Press and Its Transformative Impact on Humanity\n\nIn the pantheon of human inventions, few artifacts have exerted as profound a gravitational pull "
+  },
+  {
+    "check": "response_format_honoured",
+    "pass": true,
+    "status": 200,
+    "seconds": 19.5,
+    "content": "{\n  \"verdict\": \"unsupported\",\n  \"ids\": [\n    \"am-4\",\n    \"am-3\",\n    \"am-3\",\n    \"am-4\",\n    \"am-4\"\n  ]\n}",
+    "reasoning": null,
+    "reasoning_content": null,
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 28,
+      "prompt_tokens_details": {
+        "cached_tokens": 2
+      },
+      "completion_tokens": 60,
+      "total_tokens": 88
+    },
+    "timings": null,
+    "content_chars": 105
+  }
+]

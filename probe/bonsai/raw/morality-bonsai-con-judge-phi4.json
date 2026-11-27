@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 115968,
+  "payload": {
+   "id": "chatcmpl-250",
+   "object": "chat.completion",
+   "created": 1793982978,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 26,\n        \"justification\": \"The argument effectively links moral instincts to evolutionary psychology and social constructs, logically arguing for their sufficiency in explaining moral behavior. It connects real-world examples and philosophical frameworks to support its claims, making the case compelling and internally coherent.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 23,\n        \"justification\": \"The arguments are generally well-grounded in the provided evidence, particularly by citing passages that align with secular and scientific perspectives on morality. Some claims, however, might be seen as extending beyond the specific premises of some passages.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 17,\n        \"justification\": \"This side fairly restates the CON's core argument about the necessity of divine grounding for rights. However, it could further elucidate the connection between their points on biology and religion-based morality.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The case is clearly articulated with logical, coherent arguments, but certain philosophical nuances could lead to some ambiguity for lay audiences.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"Successfully addresses the opponent's reliance on moral absolutes by emphasizing the objectivity in secular philosophies and the variability in religious moral interpretation. However, it might not fully dismantle the transcendental arguments.\",\n        \"hit_ledger\": [\n          {\n            \"point\": \"Moral rights come from divine revelation, not human nature\",\n            \"status\": \"rebutted\"\n          }\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 22,\n        \"justification\": \"The argument logically establishes a connection between moral absolutes and a transcendent source, aligning with Moral Realism. However, it occasionally conflates instinctual human reactions to morality with objective moral standards, slightly undermining coherence.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 20,\n        \"justification\": \"Arguments are rooted in passages that emphasize the necessity of divine revelation and moral absolutes, showing a good grounding in the provided context. Some interpretations are broadly inferred, which could be challenged.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 17,\n        \"justification\": \"Correctly presents the main secular argument about morality's natural origins but may miss addressing deeper secular philosophical arguments about moral objectivity beyond human preference.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The case is presented in a clear, direct manner with distinct points about moral absolutism and the role of religion, but some metaphysical assumptions might add complexity for the audience.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 11,\n        \"justification\": \"The rebuttal effectively criticizes secular frameworks for lacking universality, but could benefit from addressing specific secular philosophical systems in more depth.\",\n        \"hit_ledger\": [\n          {\n            \"point\": \"Secular frameworks like utilitarianism provide universal truth\",\n            \"status\": \"rebutted\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7768,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 696,
+    "total_tokens": 8464
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 106811,
+  "payload": {
+   "id": "chatcmpl-654",
+   "object": "chat.completion",
+   "created": 1793983085,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 6,\n      \"claim\": \"The other side argues that morality arises from biological instincts, social cooperation, and secular philosophical systems, which is partially true in describing how humans experience and express morality, but fails to address why certain actions are objectively right or wrong.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-209\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"While empathy and reason guide behavior, they do not establish moral truths\u2014only preferences.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Secular frameworks, such as utilitarianism, are not universal or absolute, as they can be overridden by majority opinion or changing cultural norms.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Religion offers a transcendent foundation that sustains objective moral principles beyond human whims, ensuring consistency and universality in ethical life.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-209\"]\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Morality is rooted in human biology, social cooperation, and secular ethical systems that provide objective, evidence-based frameworks for moral behavior.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-208\"]\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Religious claims to moral exclusivity are undermined by historical, scientific, and philosophical evidence showing that morality can\u2014and has\u2014flourished independently of faith.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-209\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Objective moral truths require a transcendent, divine foundation that only religious tradition can reveal and sustain.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Without this absolute grounding, morality collapses into subjective preference and social contract.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-209\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Without religion, civilization is left without the universal rules necessary for its survival.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-209\"]\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7952,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 549,
+    "total_tokens": 8501
+   }
+  }
+ }
+]

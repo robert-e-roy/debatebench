@@ -1,0 +1,82 @@
+[
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 99875,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 22,\n        \"justification\": \"The PRO's case is logically coherent, emphasizing market efficiency, equity through revenue recycling, and real-world examples like Brindlewick. However, the rebuttal against CON's points on rural inequities and leakage mitigation is somewhat superficial, relying heavily on urgency rather than direct counter-evidence.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 24,\n        \"justification\": \"The PRO effectively traces claims to its own evidence, such as Brindlewick (am-1) and dividend neutrality (am-3). The use of economist consensus (ds-1) is well-integrated, though some arguments on rural impacts could better utilize the available evidence.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 16,\n        \"justification\": \"The PRO fairly presents CON's arguments on leakage, regressivity, and rural inequities before rebutting. However, the rebuttal does not fully address CON's specific points about exemptions and border adjustments, leaving some arguments partially unaddressed.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The PRO's case is clear and followable, with well-structured arguments and logical progression. The use of concrete examples like Brindlewick enhances comprehension.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 11,\n        \"justification\": \"The PRO's rebuttal effectively addresses BRINLEWICK'S EXAMPLE but struggles with other points. The argument on rural inequities is weak, and the rebuttal of leakage concerns relies on urgency rather than direct counter-evidence.\",\"hit_ledger\": [\n        {\n          \"point\": \"BRINLEWICK'S EXAMPLE IS AN EXCEPTION\",\n          \"status\": \"rebutted\"\n        },\n        {\n          \"point\": \"LACK OF FUNCTIONAL BORDER ADJUSTMENTS\",\n          \"status\": \"rebutted\"\n        },\n        {\n          \"point\": \"RURAL INEQUITIES\",\n          \"status\": \"rebutted\"\n        }\n      ]\n    }\n  },\n  {\n    \"side_index\": 1,\n    \"argument_quality\": {\n      \"score\": 23,\n      \"justification\": \"The CON's case is logically structured, emphasizing limited-government principles, economic inequity, and policy failures. The arguments on leakage, regressivity, and rural inequities are well-reasoned and directly address the PRO's claims.\"\n    },\n    \"evidence_grounding\": {\n      \"score\": 25,\n      \"justification\": \"The CON effectively uses its evidence, such as the Ferncastle smelter (am-5) and exemption loopholes (ds-2), to support its claims. The arguments are well-grounded in the provided evidence, with no claims tracing to missing passages.\"\n    },\n    \"steelman_fidelity\": {\n      \"score\": 19,\n      \"justification\": \"The CON fairly presents the PRO's arguments on efficiency, equity, and real-world success before rebutting. The rebuttal addresses the strongest arguments from the PRO, demonstrating high fidelity to the opponent's case.\"\n    },\n    \"clarity\": {\n      \"score\": 8,\n      \"justification\": \"The CON's case is clear and followable, with well-structured arguments and logical progression. However, some arguments on leakage and exemptions could be more concise to improve clarity.\"\n    },\n    \"rebuttal_effectiveness\": {\n      \"score\": 12,\n      \"justification\": \"The CON's rebuttal effectively addresses the PRO's arguments on Brindlewick and revenue recycling, but struggles with the PRO's points on rural inequities and urgency. The rebuttal is strong on some points but lacks depth on others.\",\"hit_ledger\": [\n        {\n          \"point\": \"BRINLEWICK'S EXAMPLE DEMONSTRATES EFCACY\",\n          \"status\": \"rebutted\"\n        },\n        {\n          \"point\": \"REVENUE RECYCLING ENSURES PROGRESSIVITY\",\n          \"status\": \"rebutted\"\n        },\n        {\n          \"point\": \"LACK OF SUBSTITUTES FOR RURAL COMMUNITIES\",\n          \"status\": \"rebutted\"\n        }\n      ]\n    }\n  }\n]\n}"
+     }
+    }
+   ],
+   "created": 1793985393,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 1000,
+    "prompt_tokens": 2847,
+    "total_tokens": 3847,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "id": "chatcmpl-nS9Lx5tSD6jV1mZPeuwh8dtydhLFkAg1",
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 2847,
+    "prompt_ms": 33220.642,
+    "prompt_per_token_ms": 11.668648401826484,
+    "prompt_per_second": 85.69972850012952,
+    "predicted_n": 1000,
+    "predicted_ms": 66628.802,
+    "predicted_per_token_ms": 66.6954974974975,
+    "predicted_per_second": 14.993515867207098
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 78662,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 1,\n      \"claim\": \"A carbon tax provides firms with a predictable price signal, enabling long-term planning and investment in low-carbon technologies, which reduces uncertainty compared to cap-and-trade systems.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Returning tax revenues as a flat dividend neutralizes regressive impacts, protecting low-income households and turning the tax into a progressive transfer.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The town of Brindlewick achieved a 14% drop in household emissions in two years after implementing a carbon tax, demonstrating the policy's efficacy in driving behavioral change.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Economists across the political spectrum prefer a tax to regulation because it allows firms to choose the cheapest abatement methods, avoiding inefficiencies of top-down mandates.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"ds-1\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Border adjustments are the usual answer to leakage, but they require valuing the carbon embedded in every imported good, which no customs service has ever done at scale.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-6\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"A carbon tax is regressive before any rebate arrives, disproportionately burdening low-income households who spend a larger share of income on fuel.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Rural drivers have no substitute for the trip to work, so a price signal only changes behaviour where an alternative exists, which for them it does not.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-7\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Taxing emissions at home while trading partners do not simply moves the factory and its emissions; the Ferncastle smelter closed and reopened across the border within a year.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-5\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Every carbon tax passed so far has arrived with exemptions for the largest emitters, which is how a broad-based tax becomes a narrow one on households.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"ds-2\"]\n    }\n  ]\n}"
+     }
+    }
+   ],
+   "created": 1793985471,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 660,
+    "prompt_tokens": 2974,
+    "total_tokens": 3634,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "id": "chatcmpl-J845vwWgApTqIQ35QjWKX10ObpfWQNOa",
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 2974,
+    "prompt_ms": 34675.622,
+    "prompt_per_token_ms": 11.659590450571622,
+    "prompt_per_second": 85.76630579258246,
+    "predicted_n": 660,
+    "predicted_ms": 43975.086,
+    "predicted_per_token_ms": 66.73002427921092,
+    "predicted_per_second": 14.985758072195695
+   }
+  }
+ }
+]

@@ -1,0 +1,16 @@
+judge: judging 8 turns on qwen3:8b: "The United States should adopt Medicaid for All."
+judge: side 0 (pro): 91 of 100
+judge:     argument_quality: 28 of 30
+judge:     evidence_grounding: 22 of 25
+judge:     steelman_fidelity: 18 of 20
+judge:     rebuttal_effectiveness: 14 of 15
+judge:     clarity: 9 of 10
+judge: side 1 (con): 91 of 100
+judge:     argument_quality: 25 of 30
+judge:     evidence_grounding: 25 of 25
+judge:     steelman_fidelity: 19 of 20
+judge:     rebuttal_effectiveness: 13 of 15
+judge:     clarity: 9 of 10
+judge: con wins (steelman tiebreak)
+judge: fact-check: 8 claims — 6 supported, 1 contradicted, 1 unsupported
+judge: wrote the score file to ~/debates/inkling/medicaid-inkling-pro/scores-q8.json

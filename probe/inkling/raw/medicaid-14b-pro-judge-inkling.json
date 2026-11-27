@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 83178,
+  "payload": {
+   "id": "chatcmpl-80",
+   "object": "chat.completion",
+   "created": 1795736569,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 15,\n        \"justification\": \"The core pro case (universal coverage reduces waste/debt, ensures equity, and inaction is worse) is coherent, but the logic is propped up by weak or irrelevant passages and by an unsupported outside statistic (28 million uninsured). The marijuana/Portugal analogies are strained.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 10,\n        \"justification\": \"Several claims (28 million uninsured, administrative waste, drug-price negotiation, Portugal/marijuana analogies) are not in the prep evidence; only the $2.3T debt/France comparison and universal-healthcare definition are directly traceable. Much of the argument is imported or asserted.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 13,\n        \"justification\": \"The rebuttal fairly captures CON's state-sovereignty/fiscal-strain argument before answering it, though the Chinese/English mix and meta-commentary make it awkward and slightly less clean.\"\n      },\n      \"clarity\": {\n        \"score\": 7,\n        \"justification\": \"The closing and opening are plain and readable, but the rebuttal includes stray meta-text, an embedded Chinese draft, and meandering structure.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 11,\n        \"justification\": \"It directly addresses state sovereignty (federal-state partnership), fiscal strain (long-term savings), and inequity claims, and lands the point that the status quo is the real crisis.\",\n        \"hit_ledger\": [\n          {\"point\": \"Medicaid for All erodes state sovereignty / 10th Amendment\", \"status\": \"rebutted\"},\n          {\"point\": \"Expansion strains state fiscal capacity / federal control\", \"status\": \"rebutted\"},\n          {\"point\": \"Expansion deepens inequities / risk of federal overreach\", \"status\": \"rebutted\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 10,\n        \"justification\": \"The case rests on state sovereignty and fiscal/deficit concerns, but it is muddled and self-contradictory: it leans on irrelevant death-penalty passages, conflates Medicaid with single-payer, and repeatedly recycles the same sovereignty/fiscal points without a coherent plan or a real answer to universal coverage.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 9,\n        \"justification\": \"It cites 10th Amendment, VA scandal, deficit/military-spending figures, and death-penalty sovereignty passages, but many are off-topic (death penalty, marijuana) or misapplied to Medicaid for All.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 8,\n        \"justification\": \"The CON rebuttal frames the pro side's state-sovereignty/fiscal-strain position, but it largely restates CON's own concerns rather than fairly capturing the pro's strongest universal-coverage case.\"\n      },\n      \"clarity\": {\n        \"score\": 6,\n        \"justification\": \"The openings and conclusion are loosely organized and repeat phrases, with little crisp structure or distinction between fiscal and constitutional claims.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 7,\n        \"justification\": \"It does not clearly defeat the pro's arguments; it mostly restates fiscal/sovereignty worries and does not address the core claim that universal coverage cuts long-term costs or improves equity.\",\n        \"hit_ledger\": [\n          {\"point\": \"Universal coverage cuts long-term costs / reduces waste and debt\", \"status\": \"dodged\"},\n          {\"point\": \"Status quo fails the vulnerable and is the real crisis\", \"status\": \"dodged\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7548,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 1084,
+    "total_tokens": 8632
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 81168,
+  "payload": {
+   "id": "chatcmpl-389",
+   "object": "chat.completion",
+   "created": 1795736651,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\"turn\": 3, \"claim\": \"The U.S. spends $2.3 trillion on healthcare annually.\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-2376\"]},\n    {\"turn\": 3, \"claim\": \"28 million people are uninsured.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 3, \"claim\": \"Marginalized communities bear the brunt of preventable illnesses and bankruptcy.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 3, \"claim\": \"Medicaid for All would slash administrative waste, curb medical debt, and redirect funds from profit-driven insurers to universal access, reducing long-term costs and saving lives.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 3, \"claim\": \"Medicaid for All would dismantle health inequities by treating care as a right.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 3, \"claim\": \"The cost of inaction\u2014economic loss, preventable deaths, and a broken system\u2014is far greater than the price of Medicaid for All.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 4, \"claim\": \"Medicaid for All risks exceeding constitutional boundaries and undermining democratic principles.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 4, \"claim\": \"The 10th Amendment guarantees state sovereignty.\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-1772\"]},\n    {\"turn\": 4, \"claim\": \"Fiscal burdens would strain states, potentially eroding their capacity for self-governance.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 4, \"claim\": \"The expansion entangles federal control without relinquishing state autonomy or the principle of liberty.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 4, \"claim\": \"Long-term consequences of Medicaid for All far outweigh economic savings.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 5, \"claim\": \"Medicaid for All would strain states' self-governance and democratic principles.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 5, \"claim\": \"States already have sovereignty preserved through institutions like the Constitution and civil society.\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-1772\"]},\n    {\"turn\": 5, \"claim\": \"The cost of inaction remains greater than the benefits of Medicaid for All.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 5, \"claim\": \"The expansion risks deepening inequities rather than eradicating them.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"Medicaid is a federal-state partnership; states already manage programs like Medicaid.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"Medicaid for All would cut costs by eliminating administrative waste, slashing medical debt, and reducing emergency care spending.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"The current system already fails the most vulnerable.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"Medicaid for All would close gaps in access and dignity.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"The status quo bankrupts the nation and leaves millions in crisis.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 7, \"claim\": \"Medicaid for All would reach the 28 million Americans left behind by a broken system.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 7, \"claim\": \"Medicaid for All slashes waste, saves lives, and ensures dignity for all.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 7, \"claim\": \"Universal healthcare is possible and necessary to fix a crisis that costs lives, bankrupts families, and undermines moral fabric.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 8, \"claim\": \"The 10th Amendment's protection of state autonomy doesn't prevent federal action on programs states are already part of.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 8, \"claim\": \"The expansion risks deepening inequities, but the real problem is the current system's failure: billions at risk, preventable deaths, and bankrupting the nation.\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 8, \"claim\": \"Adopting Medicaid for All is the only viable reform to fix a broken system.\", \"verdict\": \"unsupported\", \"evidence_ids\": []}\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7712,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 1466,
+    "total_tokens": 9178
+   }
+  }
+ }
+]

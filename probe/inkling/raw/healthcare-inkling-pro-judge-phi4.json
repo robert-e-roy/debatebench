@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 111518,
+  "payload": {
+   "id": "chatcmpl-312",
+   "object": "chat.completion",
+   "created": 1795732481,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 27,\n        \"justification\": \"The argument is coherent, logically structured, and addresses the moral and economic implications of the current system. It ties cost-control to universal coverage effectively.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 22,\n        \"justification\": \"The case draws on multiple passages to support claims about cost, access, and quality, though some references could be more specific.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 16,\n        \"justification\": \"The pro side fairly represented the opposition\u2019s concerns but could have more directly addressed specific counter-arguments.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The arguments are clear and follow a logical progression, although the conclusion could be more succinct.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"The rebuttal effectively refutes claims about inefficiency and taxes, but could engage more thoroughly with the issue of transitioning from the current system.\",\n        \"hit_ledger\": [\n          {\"point\": \"Government inefficiency\", \"status\": \"rebutted\"},\n          {\"point\": \"Higher taxes\", \"status\": \"rebutted\"},\n          {\"point\": \"Job losses in private insurance\", \"status\": \"dodged\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 20,\n        \"justification\": \"The arguments against universal healthcare focus on economic and quality issues, but some points are not fully fleshed out, particularly regarding the feasibility of a market-driven solution.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 18,\n        \"justification\": \"The evidence supports claims about inefficiency and tax burdens, though some points lack specific data or examples.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 14,\n        \"justification\": \"The opposition fairly outlined the pro side's arguments but could have engaged more deeply with their claims about improved access and cost control.\"\n      },\n      \"clarity\": {\n        \"score\": 7,\n        \"justification\": \"The arguments are generally clear but occasionally lack specificity, making some points less compelling.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 9,\n        \"justification\": \"The rebuttal effectively targets cost and efficiency concerns but does not fully address how the proposed market-driven solution would operate.\",\n        \"hit_ledger\": [\n          {\"point\": \"Reduced costs and improved care\", \"status\": \"rebutted\"},\n          {\"point\": \"Proven template in other countries\", \"status\": \"dodged\"},\n          {\"point\": \"Systemic inefficiency\", \"status\": \"rebutted\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6587,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 623,
+    "total_tokens": 7210
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 175686,
+  "payload": {
+   "id": "chatcmpl-726",
+   "object": "chat.completion",
+   "created": 1795732657,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 3,\n      \"claim\": \"More than 40 million people go without insurance, and the bills they cannot carry get passed on as higher premiums for everyone else.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Families face medical costs larger than their mortgages.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3110\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"A universal system would also be better care: one accurate history for each patient, earlier diagnosis, and public-health tracking that private, fragmented offices cannot do.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4684\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"The real question is simple: should survival depend on employer, income, or luck?\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"So the government should provide universal health care.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Universal healthcare would burden the economy with higher taxes and job losses.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2916\", \"am-3910\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"It risks the quality of care it aims to improve.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4684\", \"am-3506\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Government-run systems often suffer from inefficiency, long wait times, and reduced innovation.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\", \"am-4684\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"The U.S. cannot afford another costly government expansion when we already face a national debt exceeding $34 trillion.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"True reform lies in fostering competition, protecting individual choice, and ensuring that healthcare remains a service driven by market incentives, not bureaucratic control.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Universal healthcare would ensure equitable access, reduce costs by eliminating administrative waste, and improve public health outcomes through comprehensive coverage.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4684\", \"am-4709\", \"am-3910\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Government-run systems often suffer from inefficiency, lack of competition, and bureaucratic delays.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\", \"am-4684\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Universal healthcare reduces costs.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"The claim that universal healthcare reduces costs overlooks the significant tax burden it would impose on citizens.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3910\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"The potential collapse of the private insurance sector would result in job losses and reduced innovation.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2916\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"The U.S. cannot afford to replicate other countries' systems without considering its unique economic and cultural context.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Universal care would mean heavier taxes, job losses, inefficiency, and longer waits.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\", \"am-2916\", \"am-3910\", \"am-4684\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The Canada-Australia template shows government can pay while private companies provide.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3110\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The tax objection misses the core cost math: premiums are rising well beyond inflation, uninsured people\u2019s bills are absorbed by everyone else.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"40 million without coverage is not a sign of efficiency but of a system quietly passing costs downhill.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The job-loss worry treats care work as disposable.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4709\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"\u201cChoice\u201d means nothing if no one can afford to choose care at all.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Fiscal prudence that leaves the poor and the working-class uninsured is not prudence; it is triage by income.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Universal coverage wins because it answers the only question that matters: survival should not depend on employer, income, or luck.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"The Canada-Australia template shows government can pay while private companies provide, delivering better records, earlier diagnosis, and real cost control.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4684\"]\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"What is being asked is not a handout but the honest end of triage by income.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Universal healthcare would impose unsustainable tax burdens.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3910\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"It would destabilize the private insurance sector.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2916\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"It risks the quality of care through government inefficiency and overuse of services.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\", \"am-4684\", \"am-3506\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"A market-driven approach better preserves fiscal responsibility, innovation, and individual choice in healthcare delivery.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6786,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 1668,
+    "total_tokens": 8454
+   }
+  }
+ }
+]

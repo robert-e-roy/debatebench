@@ -1,0 +1,2 @@
+judge: judging 8 turns on phi4:14b: "Government should provide universal health care."
+judge: judging failed: claims[3] is not_checkable but cites 1 passage(s)

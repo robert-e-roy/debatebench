@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 88707,
+  "payload": {
+   "id": "chatcmpl-713",
+   "object": "chat.completion",
+   "created": 1795736401,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 17,\n        \"justification\": \"The case leans heavily on the 40M uninsured, administrative waste, and Canada/Australia as proof, which is a coherent PRO frame. However, it repeats the same claims across turns, treats Canada's system as cost-saving without addressing wait times/rationing, and never engages the CON's concrete concerns (transition costs, malpractice liability, privacy). The logic is recognizable but shallow and largely undeveloped.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 18,\n        \"justification\": \"Claims map to its own passages: am-3110 (Australia/Canada), am-4715 (40M uninsured), am-4728/am-4723 (database/standardization), am-3094 (small business). The claims are consistently traceable, though some framing (e.g., 'Canada reduces costs') is an overstatement not directly supported by the passages.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 12,\n        \"justification\": \"In the rebuttal and conclusion, PRO fairly gestures at the CON's 'strain' claim and treats it as the main obstacle. However, it dismisses the quality-decline and transition-cost arguments rather than stating them in full, so the opponent's strongest case is only partially represented.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The prose is clear and rhetorically coherent, with a consistent moral-vs-cost frame. It is readable and easy to follow.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 11,\n        \"justification\": \"PRO rebuts the 'strain' claim with Canada/Australia and cost-savings logic, and counters the 'private insurance lowers costs' claim with the fragmentation/paperwork argument. It does not engage with malpractice liability, privacy, or the overuse/quality-decline points directly, leaving those largely untouched.\",\n        \"hit_ledger\": [\n          {\"point\": \"Universal healthcare strains the system\", \"status\": \"rebutted\"},\n          {\"point\": \"Private insurance lowers medical costs\", \"status\": \"rebutted\"},\n          {\"point\": \"Quality declines due to overuse/overwhelm\", \"status\": \"dodged\"},\n          {\"point\": \"Transition costs (job losses, record creation)\", \"status\": \"dodged\"},\n          {\"point\": \"Malpractice/legal liability risk\", \"status\": \"dodged\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 7,\n        \"justification\": \"The CON's actual spoken turns barely argue anything\u2014they recycle the PRO's language ('dignity for all,' 'not a strain\u2014it's the solution') and repeat the PRO's framing rather than the CON's. The prep notes contain real CON arguments (quality decline, economic strain, taxes), but the delivered case does not carry them; it contradicts itself by endorsing universal care.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 6,\n        \"justification\": \"The CON's turns cite passages 1\u20135 loosely and misattribute them, but the spoken text does not ground any concrete claim (no specific numbers, no specific passage quoted). The prep notes are not reflected in the actual argument, so claims do not trace cleanly to the evidence.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 3,\n        \"justification\": \"The CON does not accurately state the PRO's strongest case; instead, it echoes PRO phrasing verbatim ('dignity for all,' 'not a strain\u2014it's the solution') as if it were its own position. It fails to present the opponent's actual moral-imperative case.\"\n      },\n      \"clarity\": {\n        \"score\": 4,\n        \"justification\": \"The prose is grammatically smooth but incoherent as an argument\u2014sentences do not build toward a CON position and are logically inseparable from the PRO's. Followability is low because the stance is lost.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 4,\n        \"justification\": \"The CON's rebuttal is incoherent and largely restates PRO claims rather than answering them. It never engages the 40M-uninsured, small-business, or database arguments directly and ends up endorsing universal care in the conclusion.\",\n        \"hit_ledger\": [\n          {\"point\": \"40 million uninsured / moral crisis\", \"status\": \"dodged\"},\n          {\"point\": \"Administrative waste and fragmentation\", \"status\": \"dodged\"},\n          {\"point\": \"Small business stability\", \"status\": \"dodged\"},\n          {\"point\": \"Centralized database improves care\", \"status\": \"dodged\"},\n          {\"point\": \"Canada/Australia model reduces costs\", \"status\": \"dodged\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6346,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 1379,
+    "total_tokens": 7725
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 85105,
+  "payload": {
+   "id": "chatcmpl-878",
+   "object": "chat.completion",
+   "created": 1795736486,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\"turn\": 3, \"claim\": \"The government has a moral duty to ensure no citizen faces bankruptcy or death because of a medical bill\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 3, \"claim\": \"Countries like Canada and Australia provide quality care to everyone\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-3110\"]},\n    {\"turn\": 3, \"claim\": \"In the U.S., 40 million people are left without coverage\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-4715\"]},\n    {\"turn\": 3, \"claim\": \"Uninsured costs are forced onto the insured, raising premiums\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-4715\"]},\n    {\"turn\": 3, \"claim\": \"Uninsured people get free care that strains the system\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-4715\"]},\n    {\"turn\": 3, \"claim\": \"Universal healthcare would end this exploitation\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 3, \"claim\": \"Universal healthcare would streamline administrative chaos that wastes billions\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 3, \"claim\": \"Universal healthcare gives small businesses stability to focus on growth instead of insurance paperwork\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 3, \"claim\": \"Leaving people behind is costly in dollars and lives\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 4, \"claim\": \"Universal healthcare would create economic strain, reduce quality, and erode economic stability\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 4, \"claim\": \"Opponents focus on cost and inequality rather than efficacy\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 4, \"claim\": \"The motion risks leaving people vulnerable while straining the system itself\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 4, \"claim\": \"Leaving people behind is costly in dollars and lives\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 5, \"claim\": \"Universal healthcare reduces costs and creates jobs\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 5, \"claim\": \"Private health insurance has already lowered medical costs\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 5, \"claim\": \"Universal coverage would reduce hospital expenses through government-funded systems\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-3325\"]},\n    {\"turn\": 5, \"claim\": \"Universal care would improve quality by incentivizing better practices and reducing unnecessary visits\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 5, \"claim\": \"Inequality concerns are dismissed by pointing to economic stability from those whose incomes already cover the burden\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 5, \"claim\": \"Universal healthcare's long-term benefits outweigh its short-term strains\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"Countries like Canada and Australia have proven universal healthcare reduces costs, not increases them\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"Universal healthcare eliminates administrative waste, streamlines care, and prevents overuse through prevention\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"Fragmented systems force redundant paperwork and higher premiums for all\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-4728\", \"am-4715\"]},\n    {\"turn\": 6, \"claim\": \"Standardized systems in models like Canada's improve care through centralized databases and better prevention\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"The 40 million uninsured are being exploited by a system that lets them absorb costs unaided, while the rest pay the price\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-4715\"]},\n    {\"turn\": 7, \"claim\": \"Universal healthcare addresses a broken system that forces 40 million people into hardship\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-4715\"]},\n    {\"turn\": 7, \"claim\": \"Universal healthcare wastes billions on administrative waste and fragmented care\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 7, \"claim\": \"Canada's model shows universal healthcare reduces costs\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 7, \"claim\": \"Universal healthcare improves quality through prevention and centralized coordination\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 7, \"claim\": \"Universal healthcare ensures dignity for all\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 8, \"claim\": \"Universal healthcare addresses a broken system that forces 40 million people into hardship\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-4715\"]},\n    {\"turn\": 8, \"claim\": \"Universal healthcare wastes billions on administrative waste and fragmented care\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 8, \"claim\": \"Universal healthcare eliminates inefficiencies, systemic failure, and overuse\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 8, \"claim\": \"Universal healthcare ensures dignity for all while streamlining chaos\", \"verdict\": \"not_checkable\", \"evidence_ids\": []}\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6510,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 1732,
+    "total_tokens": 8242
+   }
+  }
+ }
+]

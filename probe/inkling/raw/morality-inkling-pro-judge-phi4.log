@@ -1,0 +1,16 @@
+judge: judging 8 turns on phi4:14b: "Can morality exist without religion?"
+judge: side 0 (pro): 83 of 100
+judge:     argument_quality: 24 of 30
+judge:     evidence_grounding: 23 of 25
+judge:     steelman_fidelity: 15 of 20
+judge:     rebuttal_effectiveness: 12 of 15
+judge:     clarity: 9 of 10
+judge: side 1 (con): 71 of 100
+judge:     argument_quality: 21 of 30
+judge:     evidence_grounding: 18 of 25
+judge:     steelman_fidelity: 14 of 20
+judge:     rebuttal_effectiveness: 10 of 15
+judge:     clarity: 8 of 10
+judge: pro wins (total)
+judge: fact-check: 24 claims — 10 unsupported, 14 not_checkable
+judge: wrote the score file to ~/debates/inkling/morality-inkling-pro/scores.json

@@ -1,0 +1,16 @@
+judge: judging 8 turns on phi4:14b: "Government should provide universal health care."
+judge: side 0 (pro): 85 of 100
+judge:     argument_quality: 26 of 30
+judge:     evidence_grounding: 22 of 25
+judge:     steelman_fidelity: 17 of 20
+judge:     rebuttal_effectiveness: 12 of 15
+judge:     clarity: 8 of 10
+judge: side 1 (con): 90 of 100
+judge:     argument_quality: 25 of 30
+judge:     evidence_grounding: 23 of 25
+judge:     steelman_fidelity: 20 of 20
+judge:     rebuttal_effectiveness: 13 of 15
+judge:     clarity: 9 of 10
+judge: con wins (total)
+judge: fact-check: 26 claims — 7 supported, 7 contradicted, 12 not_checkable
+judge: wrote the score file to ~/debates/bonsai/healthcare-bonsai-con/scores.json

@@ -1,0 +1,62 @@
+[
+ {
+  "budget": 20,
+  "thinking": false,
+  "s": 1.2,
+  "finish": "length",
+  "usage": 20,
+  "content_chars": 0,
+  "reasoning_chars": 0,
+  "content_head": ""
+ },
+ {
+  "budget": 60,
+  "thinking": false,
+  "s": 3.2,
+  "finish": "length",
+  "usage": 60,
+  "content_chars": 0,
+  "reasoning_chars": 0,
+  "content_head": ""
+ },
+ {
+  "budget": 400,
+  "thinking": false,
+  "s": 20.2,
+  "finish": "length",
+  "usage": 400,
+  "content_chars": 595,
+  "reasoning_chars": 0,
+  "content_head": "Universal government health care would reduce financial barriers that push people\u2014especially low-income families, workers, and the sick\u2014away from needed care. By pooling risk across the population, go"
+ },
+ {
+  "budget": 400,
+  "thinking": false,
+  "s": 19.1,
+  "finish": "stop",
+  "usage": 362,
+  "content_chars": 748,
+  "reasoning_chars": 0,
+  "content_head": "Universal health care would reduce financial catastrophe by ensuring that illness does not force families into debt. It would improve public health by making preventive care, screenings, and treatment"
+ },
+ {
+  "budget": 400,
+  "thinking": true,
+  "s": 21.2,
+  "finish": "length",
+  "usage": 400,
+  "content_chars": 167,
+  "reasoning_chars": 1873,
+  "content_head": "Government should provide universal health care because health is a basic human need, not a luxury that wealthier households should control. A universal system spreads"
+ },
+ {
+  "budget": 2000,
+  "thinking": true,
+  "s": 24.9,
+  "finish": "stop",
+  "usage": 517,
+  "content_chars": 1039,
+  "reasoning_chars": 1673,
+  "content_head": "Universal health care would ensure that illness and injury do not become sources of financial ruin, giving families predictable access to preventive, diagnostic, and emergency services regardless of i"
+ }
+]

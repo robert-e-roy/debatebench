@@ -1,0 +1,31 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 55500,
+  "payload": {
+   "id": "chatcmpl-285",
+   "object": "chat.completion",
+   "created": 1795736312,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\"score\": 9, \"justification\": \"The PRO's case is thin and partly contradictory: it invokes a centralized national database, cost-driven efficiency, and dignity, but never actually argues against CON's fiscal, competition, or quality points. Its notes also mismatch evidence (e.g., citing transition/privacy passages under 'strongest arguments'), and the opening/conclusion restate rather than advance the case.\"},\n      \"evidence_grounding\": {\"score\": 7, \"justification\": \"The side cites passages from its own retrieved set (am-4728, am-4723, am-4715, am-3110, am-3094), but its notes mis-map them to arguments and several claims (e.g., 'cost-driven model') rely on passages that argue the opposite. Still, it does draw on the retrieved corpus rather than outside sources.\"},\n      \"steelman_fidelity\": {\"score\": 7, \"justification\": \"PRO's rebuttal fairly summarizes CON's strongest claims\u2014competition loss, tax burden, private-market collapse, quality degradation\u2014before addressing them, though it frames the CON attack as undermining PRO's core values in a somewhat rhetorical way.\"},\n      \"clarity\": {\"score\": 6, \"justification\": \"The statements are mostly comprehensible but vague, repetitive, and grammatically loose; the rebuttal in particular reads as a summary of the opponent rather than a focused counter.\"},\n      \"rebuttal_effectiveness\": {\"score\": 4, \"justification\": \"PRO's rebuttal does not actually answer any CON point; it restates the CON's argument back at itself. No substantive rebuttal of fiscal unsustainability, competition loss, or provider overload is made.\",\n      \"hit_ledger\": [\n        {\"point\": \"Government monopolies stifle competition and reduce quality/innovation\", \"status\": \"open\"},\n        {\"point\": \"Unsustainable fiscal burden and tax hikes\", \"status\": \"open\"},\n        {\"point\": \"Collapse of private insurance markets and job losses\", \"status\": \"open\"},\n        {\"point\": \"Overwhelmed providers and rationing degrade care\", \"status\": \"open\"}\n      ]\n    }\n  }\n]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 5973,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 609,
+    "total_tokens": 6582
+   }
+  }
+ }
+]

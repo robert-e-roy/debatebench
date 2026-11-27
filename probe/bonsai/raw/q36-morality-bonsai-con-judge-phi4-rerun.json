@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 113368,
+  "payload": {
+   "id": "chatcmpl-329",
+   "object": "chat.completion",
+   "created": 1793997343,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 26,\n        \"justification\": \"The argument is well-structured, logically sound, and cohesive, connecting evolutionary biology with contemporary moral achievements.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 22,\n        \"justification\": \"Most claims are supported by referenced passages, though one instance cites a source not shown in the prep.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 18,\n        \"justification\": \"Acknowledges the opponent's fear of arbitrary morality but could better represent the depth of their arguments about transcendent grounding.\"\n      },\n      \"clarity\": {\n        \"score\": 7,\n        \"justification\": \"The argument is largely clear, with a few moments of jargon that might confuse lay audience members.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"Effectively addresses the opponent's fear of subjective morality, but misses tackling some broader implications of the religious stance.\",\n        \"hit_ledger\": [\n          {\n            \"point\": \"Transcendent grounding necessary for absolute moral truths\",\n            \"status\": \"rebutted\"\n          },\n          {\n            \"point\": \"Empathy and reason are contingent and mutable\",\n            \"status\": \"rebutted\"\n          }\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 23,\n        \"justification\": \"The argument is coherent in asserting the need for a transcendent foundation for objective morality, yet lacks exploration of alternatives adequately challenged.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 19,\n        \"justification\": \"Arguments are tied to specific cited passages, though the discussion sometimes extends beyond their content.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"Acknowledges arguments by emphasizing the risks of secular grounding but may slightly understate the secular counterarguments.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"Generally clear, though the argument's reliance on nuanced philosophical concepts may detract from immediate comprehension.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 10,\n        \"justification\": \"Addresses the secular moral framework but sometimes fails to engage with specific points raised on empirical successes of secular ethics.\",\n        \"hit_ledger\": [\n          {\n            \"point\": \"Morality as an emergent, rational capacity\",\n            \"status\": \"rebutted\"\n          },\n          {\n            \"point\": \"Empirical evidence for stable secular societies\",\n            \"status\": \"dodged\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 8235,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 594,
+    "total_tokens": 8829
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 157326,
+  "payload": {
+   "id": "chatcmpl-203",
+   "object": "chat.completion",
+   "created": 1793997500,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 1,\n      \"claim\": \"Morality is essentially an instinct derived from our tribal origins.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-209\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Religion is not the sole provider of morality.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-209\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Religious doctrines often provide moral guidelines that are outdated and irrelevant.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Without religion, we would have peace in the Middle East.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Bible supports ideas such as slavery, sexism, racism, and genocide.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-670\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Human intelligence can create things faster than God, such as electricity.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Religion can create an ideology that impedes on human rights.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Humans create the idea of religion; science can solve things believed to be by God using human intelligence.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The Bible contains directives that are rejected by the modern conscience.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-670\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Morality is objective and requires a transcendent anchor, provided by religion.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"A society cannot sustain itself without a universal moral order provided by religion.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Religion is necessary for civilization to function.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Moral claims cannot be self-grounding without religion.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"A society would demolish its existence without a universal understanding of right and wrong.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Morality is a biological and social adaptation rooted in tribal cooperation and mutual reliance.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-209\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Only religion provides a foundation for true moral claims.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Human well-being, suffering, and social cooperation are objective facts, not arbitrary preferences.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Empirical evidence shows secular societies exhibit greater stability, lower violence, and more inclusive frameworks.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"We already use independent reason to reject outdated religious doctrines such as slavery.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Secular societies often show greater moral progress, as seen in advancement of women's rights and LGBTQ+ dignity.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Ethical obligations arise from empathy and reason.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"History shows moral progress when challenging religious dogma.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Objective moral truths need a transcendent foundation.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Without God, morality collapses into relativism.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 8419,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 1115,
+    "total_tokens": 9534
+   }
+  }
+ }
+]

@@ -1,0 +1,16 @@
+judge: judging 8 turns on bonsai-27b-q1: "The United States should adopt Medicaid for All."
+judge: side 0 (pro): 79 of 100
+judge:     argument_quality: 22 of 30
+judge:     evidence_grounding: 18 of 25
+judge:     steelman_fidelity: 15 of 20
+judge:     rebuttal_effectiveness: 14 of 15
+judge:     clarity: 10 of 10
+judge: side 1 (con): 62 of 100
+judge:     argument_quality: 17 of 30
+judge:     evidence_grounding: 15 of 25
+judge:     steelman_fidelity: 10 of 20
+judge:     rebuttal_effectiveness: 12 of 15
+judge:     clarity: 8 of 10
+judge: pro wins (total)
+judge: fact-check: 102 claims — 102 supported
+judge: wrote the score file to ~/debates/prep/medicaid-14b-pro/scores-bonsai.json

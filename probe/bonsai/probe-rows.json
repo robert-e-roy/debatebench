@@ -1,0 +1,129 @@
+[
+  {
+    "check": "budget_cap_20_thinking_off",
+    "pass": true,
+    "status": 200,
+    "seconds": 2.2,
+    "content": "# The Revolution in Ink: A Long History of the Printing Press\n\n## Introduction\n\nBefore the late",
+    "reasoning": null,
+    "reasoning_content": null,
+    "finish_reason": "length",
+    "usage": {
+      "completion_tokens": 20,
+      "prompt_tokens": 24,
+      "total_tokens": 44,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 24,
+      "prompt_ms": 944.119,
+      "prompt_per_token_ms": 39.33829166666667,
+      "prompt_per_second": 25.420524319497858,
+      "predicted_n": 20,
+      "predicted_ms": 1205.503,
+      "predicted_per_token_ms": 63.44752631578947,
+      "predicted_per_second": 15.761055758467627
+    },
+    "content_chars": 95
+  },
+  {
+    "check": "budget_cap_200_thinking_on",
+    "pass": true,
+    "status": 200,
+    "seconds": 13.1,
+    "content": "",
+    "reasoning": null,
+    "reasoning_content": "Here's a thinking thinking sequence\n\n1.  **Deconstruct the user's request:**\n    *   Topic: History of the printing press.\n    *   Format: Long essay.\n\n2.  **Initial brainstorming and outlining (Mental or rough draft structure):**\n    *   *Key concepts:* Gutenberg, movable type, Europe, Middle Ages,",
+    "finish_reason": "length",
+    "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 22,
+      "total_tokens": 222,
+      "prompt_tokens_details": {
+        "cached_tokens": 20
+      }
+    },
+    "timings": {
+      "cache_n": 20,
+      "prompt_n": 2,
+      "prompt_ms": 232.466,
+      "prompt_per_token_ms": 116.233,
+      "prompt_per_second": 8.603408670515257,
+      "predicted_n": 200,
+      "predicted_ms": 12882.871,
+      "predicted_per_token_ms": 64.73804522613065,
+      "predicted_per_second": 15.446867394697968
+    },
+    "content_chars": 0,
+    "reasoning_content_chars": 947
+  },
+  {
+    "check": "thinking_off_accepted",
+    "pass": true,
+    "status": 200,
+    "seconds": 1.0,
+    "content": "391",
+    "reasoning": null,
+    "reasoning_content": null,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 4,
+      "prompt_tokens": 28,
+      "total_tokens": 32,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 28,
+      "prompt_ms": 834.186,
+      "prompt_per_token_ms": 29.792357142857146,
+      "prompt_per_second": 33.56565562116842,
+      "predicted_n": 4,
+      "predicted_ms": 192.289,
+      "predicted_per_token_ms": 64.09633333333333,
+      "predicted_per_second": 15.601516467400632
+    },
+    "content_chars": 3
+  },
+  {
+    "check": "seed_identical",
+    "pass": true,
+    "a": "# The Engine of Enlightenment: A Comprehensive History of the Printing Press\n\n## Introduction\n\nFew inventions in human history have altered the course of civilization as profoundly as the printing pre",
+    "b": "# The Engine of Enlightenment: A Comprehensive History of the Printing Press\n\n## Introduction\n\nFew inventions in human history have altered the course of civilization as profoundly as the printing pre"
+  },
+  {
+    "check": "response_format_honoured",
+    "pass": true,
+    "status": 200,
+    "seconds": 4.3,
+    "content": "{\n  \"verdict\": \"not_checkable\",\n  \"ids\": [\"am-3\", \"am-4\", \"am-3\", \"am-4\", \"am-3\"]\n}",
+    "reasoning": null,
+    "reasoning_content": null,
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 52,
+      "prompt_tokens": 28,
+      "total_tokens": 80,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 28,
+      "prompt_ms": 677.334,
+      "prompt_per_token_ms": 24.190499999999997,
+      "prompt_per_second": 41.33854198962403,
+      "predicted_n": 52,
+      "predicted_ms": 3584.955,
+      "predicted_per_token_ms": 70.29323529411765,
+      "predicted_per_second": 14.22611999313799
+    },
+    "content_chars": 83
+  }
+]

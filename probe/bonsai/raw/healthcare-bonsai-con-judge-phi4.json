@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 113475,
+  "payload": {
+   "id": "chatcmpl-143",
+   "object": "chat.completion",
+   "created": 1793981994,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 26,\n        \"justification\": \"The argument is well-structured, logically flowing from the benefits of global models to improvements in care quality and administration, while addressing potential downsides. However, it lacks depth in addressing the complex nuances of how such systems handle the transition and scale within the U.S.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 22,\n        \"justification\": \"The argument effectively uses the prepared evidence to support key points about global models, centralized databases, and the benefits for small businesses. However, some points about moral superiority and preventing exploitation are less directly grounded in the evidence provided.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 17,\n        \"justification\": \"The side presents a fair summary of the opposition by emphasizing the critique of government inefficiency and fiscal strain but falls short in addressing the quality reduction and market distortion concerns detailed by the opposition.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"Clarity is mostly high as the arguments are articulate and the case is followable, although complex economic and policy details could be clearer to a general audience.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"The rebuttal engages with opposition claims about market competition and waiting times, effectively countering with examples from other countries. Yet, it could better confront fiscal concerns by addressing specifics of taxation and debt.\",\n        \"hit_ledger\": [\n          {\"point\": \"Government efficiency and fiscal constraints\", \"status\": \"rebutted\"},\n          {\"point\": \"Loss of market competition and quality\", \"status\": \"rebutted\"},\n          {\"point\": \"Wait times and capacity issues\", \"status\": \"rebutted\"},\n          {\"point\": \"Fiscal imposition concerns\", \"status\": \"dodged\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 25,\n        \"justification\": \"The argument is coherent and consistent in presenting UHC as fiscally and operationally unworkable, but does not fully engage with the moral arguments related to healthcare as a basic right.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 23,\n        \"justification\": \"Strong grounding in the evidence highlighting the risks of rationing, fiscal burden, and impact on private jobs, though less so on the specific mechanics of demand overload and quality degradation.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 20,\n        \"justification\": \"Adequately outlines the arguments of the pro side regarding human rights and improved outcomes but underestimates the counter-evidence, especially regarding existing models and administrative efficiency.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The arguments are clear and to the point, with a strong emphasis on economic concerns, making the case easily followable despite some reliance on complex economic terminology.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 13,\n        \"justification\": \"The rebuttal is strong in dismantling some claims about UHC\u2019s moral and administrative improvements but lacks a detailed response to the international examples and the potential for administrative waste reduction.\",\n        \"hit_ledger\": [\n          {\"point\": \"UHC as a basic human right\", \"status\": \"rebutted\"},\n          {\"point\": \"Improvement in public health outcomes\", \"status\": \"rebutted\"},\n          {\"point\": \"Administrative waste reduction\", \"status\": \"dodged\"},\n          {\"point\": \"Fiscal benefits via centralized systems\", \"status\": \"rebutted\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6464,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 809,
+    "total_tokens": 7273
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 157433,
+  "payload": {
+   "id": "chatcmpl-842",
+   "object": "chat.completion",
+   "created": 1793982151,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal Healthcare is a system that provides quality medical services to all citizens.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4684\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal health care would have to have a national database available for Physicians, allowing doctors to track individual's past medical history better.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"A centralized system would allow better data analysis that could possibly lead to medical advances.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"In countries such as Australia and Canada, the government pays for healthcare provided by private companies.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3110\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal healthcare helps small businesses to provide full insurances for its employers.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-1839\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The current health insurance industry would become unnecessary under a universal plan, meaning all people employed in the industry would be out of work.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4709\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal health care won\u2019t force individuals to lose the ability to maintain a confidential doctor-patient relationship.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4711\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"A universal plan means the entire health insurance industry would be unnecessary, leading to major transition costs and job losses in the sector.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4709\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Currently many Americans choose to pay privately for health services to maintain their privacy.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Universal healthcare would be inefficient as the government would mess it up.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"To have high quality care, competition is required, which only comes from the free market.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Universal healthcare leads to rationing and long waits.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4684\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"The quality of health insurance drops significantly with universal healthcare due to lack of competition.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Universal healthcare sets medicine back as it undervalues the profession of doctors.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Universal Healthcare does not decrease costs as emergency procedures do not reduce with universal coverage.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"If the U.S. adopted universal healthcare, it would require significant tax increases.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3910\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Universal healthcare leads to job losses in the private insurance sector.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2916\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Emergency care is already available regardless of insurance or ability to pay.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3910\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Universal healthcare has been proven to work in countries like Canada and Australia.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4684\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Universal health care is fiscally reckless and results in lower quality care.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Universal healthcare removes price signals and incentives necessary for quality control, leading to rationing and longer wait times.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-3110\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Universal healthcare imposes heavy taxation and endangers the private sector.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3910\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Universal healthcare reduces administrative waste and lowers long-term costs.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Universal healthcare models in countries like Canada and Australia still maintain high care standards.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-4684\"]\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Universal healthcare proves to be a moral choice by prioritizing people over profit.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Universal health care is fiscally unsustainable and leads to quality degradation.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6663,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 1343,
+    "total_tokens": 8006
+   }
+  }
+ }
+]

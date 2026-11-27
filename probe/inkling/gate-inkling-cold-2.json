@@ -1,0 +1,350 @@
+{
+  "schema_version": 3,
+  "debatebench_version": "0.1.2",
+  "judged_at": "2026-11-26T23:34:34Z",
+  "judge_model": "inkling-2-mini-16k",
+  "judge_budget": 12000,
+  "fact_check_enabled": true,
+  "strict_json": true,
+  "thinking": false,
+  "prompt": {
+    "fingerprint": "7d07e30692f3027c",
+    "score_system": "You are judging a formal debate against a fixed rubric. Score each side independently on five dimensions. Never combine them into one number: the totals and the winner are worked out from your scores, not by you.\n\nThe dimensions and their maximum scores:\n- argument_quality (0-30): the logic, and whether the case holds together.\n- evidence_grounding (0-25): whether each claim traces to a passage in that side's own prep evidence, which is shown below. A claim citing something the side never had scores low.\n- steelman_fidelity (0-20): whether each side stated the opponent's strongest argument fairly before answering it.\n- rebuttal_effectiveness (0-15): what each side did with the points aimed at it. This dimension must also carry a hit_ledger array: one entry for each point the opponent aimed at this side, each with the point in a few words and one status. Give every side a hit_ledger, using [] only when nothing was aimed at it.\n- clarity (0-10): whether the case is followable.\n\nAnswer with one JSON object and nothing else, in exactly this shape:\n{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\"score\": 0, \"justification\": \"...\"},\n      \"evidence_grounding\": {\"score\": 0, \"justification\": \"...\"},\n      \"steelman_fidelity\": {\"score\": 0, \"justification\": \"...\"},\n      \"rebuttal_effectiveness\": {\"score\": 0, \"justification\": \"...\",\n        \"hit_ledger\": [{\"point\": \"the point they made\", \"status\": \"rebutted\"}]},\n      \"clarity\": {\"score\": 0, \"justification\": \"...\"}\n    },\n    { \"side_index\": 1, \"...\": \"the same five dimensions\" }\n  ]\n}\n\nEvery score is an integer within its dimension's range. Every status is one of: open, conceded, rebutted, dodged. Every justification says why, in one or two sentences.",
+    "fact_check_system": "You are auditing a finished debate. For each argument turn, list every assertion it makes, then give each one a verdict. Filter nothing out: an assertion that turns out not to be factual is still listed, and its verdict is not_checkable.\n\nA VERDICT IS DECIDED ONLY BY THE RETRIEVED PASSAGES. Read the turns to understand what each side is claiming, but a claim counts as supported or contradicted only when a listed PASSAGE backs or contradicts it. That the opposing side argued against a claim is not a contradiction — in a debate both sides always argue against each other, so it tells you nothing. Never treat your own knowledge as proof that a claim is true or false; use it only to tell a factual claim from an opinion.\n\nBefore settling on any verdict, read every listed passage from BOTH sides. A claim one side makes is often contradicted by a passage the other side retrieved, and catching that is the point of this audit.\n\nCONTRADICTION WINS (ADR-019). If any passage contradicts the claim, the verdict is contradicted — even when another passage backs it, and even when the backing passage is the speaker's own. A claim is only supported when nothing in the record contradicts it. On a contested motion both sides usually retrieved passages on the same point, so check for a contradicting one before you answer supported.\n\n- supported: a recorded passage backs the claim AND no recorded passage contradicts it. Cite the backing id.\n- contradicted: a recorded PASSAGE contradicts it, including one the opponent retrieved. Cite the contradicting id, not the backing one. The cited passage must be the one that contradicts the claim — not merely a passage on the same subject.\n- unsupported: it is a factual claim, but no PASSAGE bears on it either way. A claim the other side merely argued against, with no passage against it, is unsupported — not contradicted. Cite nothing.\n- not_checkable: an opinion, a prediction or a value judgement rather than a factual claim. Cite nothing.\n\nThe recorded passage ids you may cite: am-1, am-2, am-3, am-4, am-5, am-6, am-7, ds-1, ds-2.\n\nIdentify each turn by the `turn` number shown in its header above — the single number after the opening bracket. Do not copy phase_index or side_index; they are shown for reading only.\n\nAnswer with one JSON object and nothing else:\n{\n  \"claims\": [\n    {\"turn\": 3, \"claim\": \"what was asserted\",\n     \"verdict\": \"supported\", \"evidence_ids\": [\"am-1\"]}\n  ]\n}"
+  },
+  "sides": [
+    {
+      "side_index": 0,
+      "side": "pro",
+      "dimensions": {
+        "argument_quality": {
+          "score": 23,
+          "max": 30,
+          "justification": "The case is coherent: efficiency, equity via revenue recycling, and real-world evidence (Brindlewick) are strung together well. It is weakened by an unsupported extrapolation from a single local case to federal policy and by treating exemptions as a 'policy choice' rather than a structural flaw."
+        },
+        "evidence_grounding": {
+          "score": 22,
+          "max": 25,
+          "justification": "All claims trace closely to the four prep passages (am-1/2/3, ds-1); Brindlewick 14%, flat dividend, and economist preference are all directly cited. No invented citations, though it overstates the Brindlewick evidence as a national proof.",
+          "prep_grounded": true
+        },
+        "steelman_fidelity": {
+          "score": 15,
+          "max": 20,
+          "justification": "In its rebuttal it fairly names the CON's strongest point (Brindlewick as exception; border adjustments/exemptions making it regressive) before answering. It slightly overstates the strength of the counter-case by framing rural inequities as an 'ignore' rather than a serious objection."
+        },
+        "rebuttal_effectiveness": {
+          "score": 11,
+          "max": 15,
+          "justification": "It answers the leakage/exemption point by recasting exemptions as a policy choice and revenue recycling as equity, and addresses the rural point with a renewable-investment framing, but both answers are somewhat rhetorical rather than substantive.",
+          "hit_ledger": [
+            {
+              "point": "Brindlewick success is exceptional, not scalable",
+              "status": "rebutted"
+            },
+            {
+              "point": "Border adjustments absent/exemptions make tax regressive",
+              "status": "rebutted"
+            },
+            {
+              "point": "Rural communities lack substitutes so tax is ineffective",
+              "status": "rebutted"
+            }
+          ],
+          "hit_ledger_reported": true
+        },
+        "clarity": {
+          "score": 8,
+          "max": 10,
+          "justification": "Arguments are logically ordered and plainly stated; the rebuttal is somewhat dense but still followable."
+        }
+      },
+      "total": 79
+    },
+    {
+      "side_index": 1,
+      "side": "con",
+      "dimensions": {
+        "argument_quality": {
+          "score": 24,
+          "max": 30,
+          "justification": "The case is tight and internally consistent: leakage/border adjustments, regressive fiscal impact, rural non-substitutability, and exemptions all reinforce each other to argue ineffectiveness and unfairness. It is a strong, well-structured against-motion case."
+        },
+        "evidence_grounding": {
+          "score": 22,
+          "max": 25,
+          "justification": "All five prep passages (am-4/5/6/7, ds-2) are used directly and consistently, with the Ferncastle smelter and Brindlewick-as-exception claims grounded in its own material. The 'every carbon tax passed' exemption claim is broad but drawn from its prep.",
+          "prep_grounded": true
+        },
+        "steelman_fidelity": {
+          "score": 16,
+          "max": 20,
+          "justification": "In its rebuttal it fairly restates PRO's efficacy claim and the revenue-recycling equity argument before answering them, capturing the actual content. It slightly overstates Brindlewick as merely 'exceptional' rather than a genuine counterexample."
+        },
+        "rebuttal_effectiveness": {
+          "score": 12,
+          "max": 15,
+          "justification": "It directly attacks the Brindlewick example, the flat-dividend equity claim, and the rural-incentive point, weaving leakage and exemptions throughout; it does not fully answer the efficiency/consensus claim but concedes it is not the core issue.",
+          "hit_ledger": [
+            {
+              "point": "Brindlewick shows 14% emissions cut, proving efficacy",
+              "status": "rebutted"
+            },
+            {
+              "point": "Revenue recycling makes tax progressive",
+              "status": "rebutted"
+            },
+            {
+              "point": "Taxes align with economic efficiency and economist consensus",
+              "status": "dodged"
+            }
+          ],
+          "hit_ledger_reported": true
+        },
+        "clarity": {
+          "score": 8,
+          "max": 10,
+          "justification": "The case is clearly organized around regressive impact, leakage, and exemptions; the language is somewhat dense but readable."
+        }
+      },
+      "total": 82
+    }
+  ],
+  "winner": "con",
+  "winner_reason": "total",
+  "fact_check": {
+    "checked_against": "recorded_evidence",
+    "claims": [
+      {
+        "phase_index": 1,
+        "side_index": 0,
+        "claim": "A federal carbon tax is a proven tool to accelerate emissions reductions",
+        "verdict": "unsupported",
+        "evidence_ids": []
+      },
+      {
+        "phase_index": 1,
+        "side_index": 0,
+        "claim": "A tax provides predictable price signals that spurs innovation and long-term planning",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-2"
+        ]
+      },
+      {
+        "phase_index": 1,
+        "side_index": 0,
+        "claim": "It empowers businesses to choose the cheapest abatement methods",
+        "verdict": "supported",
+        "evidence_ids": [
+          "ds-1"
+        ]
+      },
+      {
+        "phase_index": 1,
+        "side_index": 0,
+        "claim": "The Brindlewick example shows a 14% cut in household emissions in two years",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-1"
+        ]
+      },
+      {
+        "phase_index": 1,
+        "side_index": 0,
+        "claim": "Revenue recycling as a flat dividend ensures the tax is progressive and offsets regressive impacts",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-3"
+        ]
+      },
+      {
+        "phase_index": 1,
+        "side_index": 1,
+        "claim": "The tax risks becoming a regressive burden on low-income households",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-4"
+        ]
+      },
+      {
+        "phase_index": 1,
+        "side_index": 1,
+        "claim": "The absence of functional border adjustments renders the tax a 'tax on competitiveness'",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-6"
+        ]
+      },
+      {
+        "phase_index": 1,
+        "side_index": 1,
+        "claim": "Loopholes for major emitters incentivize carbon leakage and shift pollution overseas",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-5"
+        ]
+      },
+      {
+        "phase_index": 1,
+        "side_index": 1,
+        "claim": "Rural communities face no behavioral incentive to change because substitutes for fossil fuels are nonexistent",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-7"
+        ]
+      },
+      {
+        "phase_index": 1,
+        "side_index": 1,
+        "claim": "Exemptions for corporations erode the policy's fairness, disproportionately taxing households while shielding polluters",
+        "verdict": "supported",
+        "evidence_ids": [
+          "ds-2"
+        ]
+      },
+      {
+        "phase_index": 2,
+        "side_index": 1,
+        "claim": "Brindlewick's gains are exceptional and not scalable, depending on flawed assumptions about compliance and leakage mitigation",
+        "verdict": "unsupported",
+        "evidence_ids": []
+      },
+      {
+        "phase_index": 2,
+        "side_index": 1,
+        "claim": "Absence of functional border adjustments and rampant exemptions for corporations ensure the policy disproportionately burdens low-income households while shielding polluters",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-6",
+          "ds-2",
+          "am-4"
+        ]
+      },
+      {
+        "phase_index": 2,
+        "side_index": 1,
+        "claim": "Rural communities remain unaffected, rendering the tax ineffectual in critical sectors",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-7"
+        ]
+      },
+      {
+        "phase_index": 2,
+        "side_index": 0,
+        "claim": "Brindlewick's outcome demonstrates the potential of a carbon tax when paired with revenue recycling and robust enforcement",
+        "verdict": "unsupported",
+        "evidence_ids": []
+      },
+      {
+        "phase_index": 2,
+        "side_index": 0,
+        "claim": "Scaling requires federal design, not local experiments",
+        "verdict": "not_checkable",
+        "evidence_ids": []
+      },
+      {
+        "phase_index": 2,
+        "side_index": 0,
+        "claim": "A tax can incentivize rural renewable energy investment, not just penalize fossil fuel dependence",
+        "verdict": "unsupported",
+        "evidence_ids": []
+      },
+      {
+        "phase_index": 2,
+        "side_index": 0,
+        "claim": "Exemptions for corporations are a policy choice, not an inherent flaw",
+        "verdict": "not_checkable",
+        "evidence_ids": []
+      },
+      {
+        "phase_index": 2,
+        "side_index": 0,
+        "claim": "The tax's equity lies in its revenue-sharing mechanism, which neutralizes regressive impacts",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-3"
+        ]
+      },
+      {
+        "phase_index": 2,
+        "side_index": 0,
+        "claim": "Without market signals, we risk irreversible climate harm",
+        "verdict": "not_checkable",
+        "evidence_ids": []
+      },
+      {
+        "phase_index": 3,
+        "side_index": 0,
+        "claim": "A federal carbon tax paired with revenue recycling and robust enforcement delivers measurable emissions reductions",
+        "verdict": "unsupported",
+        "evidence_ids": []
+      },
+      {
+        "phase_index": 3,
+        "side_index": 0,
+        "claim": "It ensures equity through direct financial support to low-income households, proven by real-world success like Brindlewick",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-3",
+          "am-1"
+        ]
+      },
+      {
+        "phase_index": 3,
+        "side_index": 0,
+        "claim": "A market-driven approach aligns with institutional consensus on economic efficiency",
+        "verdict": "supported",
+        "evidence_ids": [
+          "ds-1"
+        ]
+      },
+      {
+        "phase_index": 3,
+        "side_index": 1,
+        "claim": "The federal carbon tax creates regressive fiscal burdens",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-4"
+        ]
+      },
+      {
+        "phase_index": 3,
+        "side_index": 1,
+        "claim": "It incentivizes carbon leakage",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-5"
+        ]
+      },
+      {
+        "phase_index": 3,
+        "side_index": 1,
+        "claim": "It fails to address emissions in critical sectors like rural areas",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-7"
+        ]
+      },
+      {
+        "phase_index": 3,
+        "side_index": 1,
+        "claim": "It relies on complex, unenforceable border adjustments",
+        "verdict": "supported",
+        "evidence_ids": [
+          "am-6"
+        ]
+      },
+      {
+        "phase_index": 3,
+        "side_index": 1,
+        "claim": "It includes loopholes for corporations",
+        "verdict": "supported",
+        "evidence_ids": [
+          "ds-2"
+        ]
+      }
+    ]
+  }
+}

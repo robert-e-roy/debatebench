@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 121538,
+  "payload": {
+   "id": "chatcmpl-251",
+   "object": "chat.completion",
+   "created": 1793993695,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 26,\n        \"justification\": \"The argument is well-structured, logically linking universal coverage to economic stability and human dignity. It addresses multiple fronts like debt, business viability, and care continuity effectively.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 22,\n        \"justification\": \"The arguments are grounded in evidence, notably the financial burdens on small businesses and national health system successes, though some claims could be tied more explicitly to their prep evidence.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"The pro side acknowledges the fiscal concerns raised by the con side regarding taxation but focuses on countering rather than fully engaging the strongest points raised.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The message is clear and accessible, explaining complex issues in understandable language, though some points could benefit from further simplification.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 13,\n        \"justification\": \"The rebuttal effectively addresses concerns about medical delays and employer impacts, but could better handle the points on taxation and economic stability.\",\n        \"hit_ledger\": [\n          {\"point\": \"confiscatory taxes\", \"status\": \"dodged\"},\n          {\"point\": \"bureaucratic stagnation\", \"status\": \"rebutted\"},\n          {\"point\": \"rationed care\", \"status\": \"rebutted\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 23,\n        \"justification\": \"The argument effectively outlines fiscal and institutional challenges but sometimes hinges on hypothetical drawbacks without addressing all facets of the pro's economic and moral claims.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 20,\n        \"justification\": \"Sound preparation of evidence related to economic data and comparisons, although some claims could connect more explicitly to their foundational arguments.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"The con side accurately represents the pros of universal healthcare but could more robustly integrate the full ethical spectrum of the pro's arguments.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The side maintains overall clarity but occasionally introduces complex economic concepts that could be made more digestible.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"Effectively targets cost concerns of the pro side but underestimates how universal systems could integrate efficiencies that might mitigate these concerns.\",\n        \"hit_ledger\": [\n          {\"point\": \"financial stabilization for businesses\", \"status\": \"rebutted\"},\n          {\"point\": \"streamlined access\", \"status\": \"rebutted\"},\n          {\"point\": \"protection from medical debt\", \"status\": \"dodged\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7232,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 650,
+    "total_tokens": 7882
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 96868,
+  "payload": {
+   "id": "chatcmpl-277",
+   "object": "chat.completion",
+   "created": 1793993792,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal Healthcare would help small businesses provide full insurances for its employees.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"A national database would allow doctors to better track an individual's past medical history.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The centralized system would allow better data analysis that could possibly lead to medical advances.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The current system punishes the uninsured and shifts costs to the poor.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Unified system ensures any physician can see a patient's full history, reducing errors and improving treatment.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Small businesses are struggling with healthcare costs and would benefit from universal coverage.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"A government-funded system funds prevention, disease tracking, and research for everyone.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"The government would make healthcare less efficient if they were in charge.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Universal healthcare would set us back in medicine, leading to inefficiency.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"In a universal healthcare system, quality of insurance would drop significantly.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-1839\"] }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7431,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 488,
+    "total_tokens": 7919
+   }
+  }
+ }
+]

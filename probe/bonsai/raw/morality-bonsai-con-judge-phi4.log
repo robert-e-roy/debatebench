@@ -1,0 +1,16 @@
+judge: judging 8 turns on phi4:14b: "Can morality exist without religion?"
+judge: side 0 (pro): 87 of 100
+judge:     argument_quality: 26 of 30
+judge:     evidence_grounding: 23 of 25
+judge:     steelman_fidelity: 17 of 20
+judge:     rebuttal_effectiveness: 12 of 15
+judge:     clarity: 9 of 10
+judge: side 1 (con): 78 of 100
+judge:     argument_quality: 22 of 30
+judge:     evidence_grounding: 20 of 25
+judge:     steelman_fidelity: 17 of 20
+judge:     rebuttal_effectiveness: 11 of 15
+judge:     clarity: 8 of 10
+judge: pro wins (total)
+judge: fact-check: 9 claims — 2 supported, 4 contradicted, 3 not_checkable
+judge: wrote the score file to ~/debates/bonsai/morality-bonsai-con/scores.json

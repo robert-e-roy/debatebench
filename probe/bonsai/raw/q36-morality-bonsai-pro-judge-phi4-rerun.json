@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 127886,
+  "payload": {
+   "id": "chatcmpl-93",
+   "object": "chat.completion",
+   "created": 1793997093,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 26,\n        \"justification\": \"The argument effectively links evolutionary biology and social structures to morality, presenting a coherent case without contradictions. It integrates reasoning well with evidence.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 23,\n        \"justification\": \"Most claims are well traced back to the provided passages, though some connections might be seen as interpretive rather than explicit.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 18,\n        \"justification\": \"The side fairly represented the opponent's argument regarding the necessity for a transcendental anchor for morality but could have addressed additional nuances.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The case is clearly outlined and easy to follow, making the argument accessible to a broad audience.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"The arguments were partially effective in countering claims about the necessity of religion as a moral foundation. Key points were addressed without fully dismissing the opponent's core argument.\",\n        \"hit_ledger\": [\n          {\n            \"point\": \"morality devolves from objective duty into arbitrary social preference\",\n            \"status\": \"rebutted\"\n          },\n          {\n            \"point\": \"secular frameworks lack binding authority\",\n            \"status\": \"rebutted\"\n          }\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 22,\n        \"justification\": \"While consistent and well-articulated, the argument's heavy reliance on the necessity of a transcendent source for objective morality could be seen as assuming rather than logically deriving.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 20,\n        \"justification\": \"Most claims are well-supported by the provided evidence, though a bit vague in explicitly linking every piece of evidence to their arguments.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 17,\n        \"justification\": \"Fairly stated the opponent's view on secular moral reasoning. However, it somewhat dismissed the secular argument's potential without examining it in detail.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The arguments were clear and structured, though at times complicated by dense philosophical reasoning.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 11,\n        \"justification\": \"Effectively challenged the opposing view by highlighting the potential instability of a morality not tied to religion, but failed to fully invalidate the empirical successes of secular systems.\",\n        \"hit_ledger\": [\n          {\n            \"point\": \"secular societies function well on empathy and reason\",\n            \"status\": \"rebutted\"\n          },\n          {\n            \"point\": \"religion often impedes human rights\",\n            \"status\": \"dodged\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7853,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 647,
+    "total_tokens": 8500
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 136279,
+  "payload": {
+   "id": "chatcmpl-610",
+   "object": "chat.completion",
+   "created": 1793997229,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 6,\n      \"claim\": \"Your strongest point is that without a transcendent anchor, morality devolves from objective duty into arbitrary social preference, dissolving the universal structure of rights.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-209\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"While you argue that secular frameworks lack binding authority, we see that secular societies thrive on reason, empathy, and social contracts that actively reduce suffering and promote human flourishing.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-209\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Religion, by contrast, often upholds oppressive doctrines that contradict fundamental human rights and impede moral progress.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-207\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Morality is a natural, evolutionary adaptation for cooperative human survival, not a divine gift.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-209\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"The capacity for empathy, altruism, and justice is universally observed across all cultures, regardless of theological belief.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-209\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Empirical evidence shows that secular societies thrive on reason, compassion, and social contracts that actively reduce suffering and promote human flourishing.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Relying on religion is unnecessary and often harmful, as it frequently entrenches outdated, oppressive doctrines that contradict fundamental human rights.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-207\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"The capacity for empathy with the objective reality of moral truth.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"As argued in passage [am-473], morality cannot be subjective or social without collapsing into non-existence; therefore, rights and duties must be anchored in an absolute, transcendent morality.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": [\"am-473\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Morality requires 'True Knowledge' of an objective reality, which can only be accessed through the divine framework that religion preserves.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": [\"am-714\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Explaining the biological origin of a feeling is not the same as grounding the objective truth of a duty.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Without the transcendent anchor provided by religion, the 'universal order' described in [am-245] becomes an arbitrary social construct, lacking the binding authority necessary to prevent societal collapse.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": [\"am-245\", \"am-250\"]\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Morality is an empirical reality rooted in our shared human capacity for reason, empathy, and the reduction of suffering.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Religion is not the source of morality but often a hindrance to human flourishing.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-207\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Morality cannot exist without religion because, without the divine anchor of True Knowledge provided by religion, secular frameworks offer only arbitrary social contracts that lack the binding authority required to sustain genuine moral truth.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-209\"]\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 8037,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 930,
+    "total_tokens": 8967
+   }
+  }
+ }
+]

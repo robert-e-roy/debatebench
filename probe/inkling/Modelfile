@@ -1,0 +1,2 @@
+FROM inkling-2-mini:latest
+PARAMETER num_ctx 16384

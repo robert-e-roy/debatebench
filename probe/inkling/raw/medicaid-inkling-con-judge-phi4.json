@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 112345,
+  "payload": {
+   "id": "chatcmpl-730",
+   "object": "chat.completion",
+   "created": 1795733269,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 20,\n        \"justification\": \"The argument is coherent, linking economic benefits to moral imperatives, and uses examples from Kentucky and other countries. However, it sometimes fails to directly address counterarguments.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 20,\n        \"justification\": \"The argument effectively uses passages to support claims about economic benefits and moral imperatives. However, the evidence could be more directly tied to specific claims about Medicaid for All.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 12,\n        \"justification\": \"The side fairly represents the opponent's concerns about federal capacity and debt but doesn't fully engage with all aspects of their critique.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The case is clear and understandable, though it occasionally mixes various points without clear transitions.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 10,\n        \"justification\": \"The rebuttal addresses the capacity argument but does not fully neutralize the financial concerns. The VA issue is addressed but not completely refuted.\",\n        \"hit_ledger\": [\n          {\"point\": \"federal government lacks capacity\", \"status\": \"rebutted\"},\n          {\"point\": \"Medicaid for All increases deficit\", \"status\": \"dodged\"},\n          {\"point\": \"VA failures show risks\", \"status\": \"rebutted\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 18,\n        \"justification\": \"The argument is logically structured, focusing on fiscal and institutional capacity issues. However, it doesn't fully consider the moral and social dimensions of the argument for Medicaid for All.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 18,\n        \"justification\": \"Evidence effectively supports claims about fiscal constraints and institutional failures. However, it could provide more direct comparisons to the U.S. context.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"The side fairly summarizes the pro side's arguments but sometimes does not fully address their full implications or strengths.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The argument is clear and easy to follow, but it occasionally assumes prior knowledge of fiscal issues.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"The rebuttal effectively addresses some points, like the financial feasibility and capacity issues, but doesn't fully engage with the moral arguments.\",\n        \"hit_ledger\": [\n          {\"point\": \"Medicaid for All reduces debt\", \"status\": \"rebutted\"},\n          {\"point\": \"universal coverage is morally necessary\", \"status\": \"dodged\"},\n          {\"point\": \"Kentucky model shows feasibility\", \"status\": \"rebutted\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7784,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 654,
+    "total_tokens": 8438
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 150749,
+  "payload": {
+   "id": "chatcmpl-109",
+   "object": "chat.completion",
+   "created": 1795733420,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 1,\n      \"claim\": \"The United States currently has roughly 2.2 million people incarcerated in jails and prisons. Over 50% of this 2.2 Million are serving time because of non-violent drug offenses.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2050\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The legalization of Marijuana in the United States would promote a strong economy.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-1392\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"There are an average of 0 Marijuana related deaths in the United States every year.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-1761\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The Marijuana industry would employ at least 200,000 Americans.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-1761\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"The U.S. federal government should not legalize all drugs.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Centralizing public healthcare at the Federal level would be detrimental to overall wellbeing.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Medicaid expansion forces states to irreversibly secede a large portion of their fiscal and governing autonomy to an appointed federal agency.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3977\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Medicaid for All would reduce the national debt and prevent bankruptcy.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Universal healthcare improves access and health outcomes for all Americans.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-1587\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Models like Kentucky\u2019s expansion and systems in countries like Canada and France show that universal coverage is both feasible and effective.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Medicaid for All would cut bankruptcy, reduce preventable suffering, and improve outcomes.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-2391\", \"am-2392\", \"am-3975\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"A single federal U.S. system can deliver comparable care at comparable cost.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-2392\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Universal coverage reduces the debt.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-2391\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"The U.S. already has a national healthcare system in Medicaid, which covers millions.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3318\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Universal systems reduce long-term costs by preventing bankruptcy, lowering administrative waste, and improving health outcomes.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Medicaid for All is economically sound, reducing long-term costs and preventing bankruptcy.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-2391\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Universal coverage is the only way to ensure dignity and access for all.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Models like Kentucky\u2019s expansion and systems in other countries prove that universal coverage is both feasible and effective.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Medicaid for All asks Washington to solve, in one stroke, a financing problem it has not solved.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2391\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"The motion cannot pay for itself without taxes, cuts, or borrowing.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2391\", \"am-2392\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"The motion rests on an untested premise that everyone needs one universal system.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3443\"]\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7983,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 1146,
+    "total_tokens": 9129
+   }
+  }
+ }
+]

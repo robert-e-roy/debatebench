@@ -46,10 +46,29 @@ Every 24B+ candidate has been tried and each failed differently:
 | `deepseek-r1:32b-16k` | answers at **7.4 tok/s**, ~1 hour per judged transcript, thinking cannot be switched off |
 | `Mistral-Small-24B-4bit` | **never produced a token** — aborted at load (B0) |
 
-**No large model has produced a usable ledger or a single debate turn here.**
+**Until 2026-11-06, no large model had produced a usable ledger or a single debate turn here.**
 That is a statement about this 34 GB machine and these four models, not about
 large models in general — but it is the state of the evidence, and the intended
-8B-against-24B pairing that motivated this tool has still never run.
+8B-against-24B pairing that motivated this tool had still never run.
+
+**2026-11-06: two 24B+ models now debate here** (`probe/bonsai/README.md`).
+The picks above are unchanged: neither has earned one yet.
+
+- **`Bonsai-27B` (1-bit) on `llama-server`.** It produced all 48 turns across
+  12 debates (6 against `qwen3:14b-16k`, 6 against its parent) in ~5 GB.
+- **`qwen3.6:27b-16k` (NVFP4) on Ollama.** It produced all 24 of its turns in
+  20–23 GB, beside Bonsai, 100% GPU. Its seed is ignored (MLX runner).
+
+As a judge, Bonsai is the **first 24B+ model to return a parseable score
+sheet**: winners agree with phi4:14b and qwen3:8b on 3 of 3 prep transcripts,
+and it is byte-stable across load state. **Its fact-check audits the evidence
+passages instead of the turns.** Every claim is filed at prep, so it fails
+ADR-031's "claims map to real turns". That is the `phi4-mini` pattern.
+`qwen3.6:27b` has not been tried as a judge.
+
+**phi4:14b's ~1-in-3 failure rate held.** It refused 2 of 6 round-3
+transcripts on citation-rule violations (`not_checkable` citing a passage;
+`supported` citing none). Both were reproducible byte-for-byte.
 
 ### Three operational rules that matter more than the pick
 
@@ -99,6 +118,8 @@ would each need their own 631-speech run.
 | large | **qwen3:32b-16k** | 3 | 32B | 20 GB | ❌ never | ❌ **unparseable ×4** | fits at 24 GB, 100% GPU; cannot emit the format |
 | large | **Mistral-Small-24B-4bit** | — | 24B | ~13 GB | ❌ **never ran** | ❌ never ran | aborted at load (B0) |
 | large | **deepseek-r1:32b** | — | 32B | *removed* | ❌ never | ❌ never | 7.4 tok/s; thinking not disableable |
+| large | **Bonsai-27B Q1_0** (llama-server) | **3.6** | 26.9B | 3.8 GB | ✅ 12 debates | ⚠️ scores, audit breaks | ~5 GB RSS; fact-check audits passages, not turns (2026-11-06) |
+| large | **qwen3.6:27b-16k** (NVFP4) | **3.6** | 27.8B | 18 GB | ✅ 6 debates | untried | 20–23 GB resident; seed ignored (2026-11-06) |
 
 **The large class has produced exactly two tokens' worth of evidence, and it
 arrived today.** `deepseek-r1:32b` at Ollama's default 131,072-token context
@@ -108,8 +129,9 @@ fits in 23 GB at 100% GPU and answers — at **7.4 tok/s**, about a fifth of
 `qwen3:8b`, with thinking that cannot be switched off. Mistral-Small-24B still
 has never run at all.
 
-So every *quality* finding in this repo still comes from models between roughly
-3B and 12B. What changed is that a large-model reading is now possible rather
+So every *quality* finding in this repo still came from models between roughly
+3B and 12B as of 2026-09-15 (superseded 2026-11-06 by the Bonsai and Qwen3.6
+runs, see "Why there is no large-model pick"). What changed is that a large-model reading is now possible rather
 than blocked — at roughly an hour per judged transcript.
 
 ## What each size class actually does here
@@ -173,7 +195,7 @@ control. What is measured about it:
 **What the class tells you:** it works, it is affordable, and one model in it has
 a validated ordering. Everything else about judge quality is still open.
 
-### Large (24B+) — two attempts, zero tokens
+### Large (24B+) — two attempts, zero tokens (as of 2026-09-15; see 2026-11-06 above)
 
 #### `deepseek-r1:32b` — measured 2026-09-15, and it does not fit
 
@@ -288,6 +310,7 @@ Written down so they can be checked rather than assumed later:
 | **`mlx_lm.server`** | Qwen3-8B-4bit | reads `seed` and `max_completion_tokens`; reports thinking separately; honours `response_format` in neither mode |
 | **`vllm-mlx`** | Qwen3-8B-4bit | fastest decode; refuses a second concurrent request with 503; leaves thinking inside `content` |
 | **AFM** via `fm serve` | the system model | ~4,096-token session ceiling |
+| **`llama-server`** (llama.cpp, build 10566) | Bonsai-27B Q1_0 | honours both budget fields, `seed` and `response_format`; returns thinking as **`reasoning_content`**, which the adapter does not read (`probe/bonsai/`) |
 | **LM Studio** | **none** | named in ADR-002 as a target; never run against |
 
 ## What the ladder established, 2026-09-15

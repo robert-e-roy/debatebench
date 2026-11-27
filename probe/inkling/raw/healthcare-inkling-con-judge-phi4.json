@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 103331,
+  "payload": {
+   "id": "chatcmpl-166",
+   "object": "chat.completion",
+   "created": 1795732760,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 22,\n        \"justification\": \"The argument is logically structured, presenting a case for universal health care based on equity, efficiency, and international models. It connects points consistently, though it could better address counterarguments.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 18,\n        \"justification\": \"Most claims are well-grounded in the provided passages, especially around the benefits of centralized records and international models. Some claims could be better tied to specific evidence.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"The side fairly represents the opponent's strongest arguments about efficiency and supply concerns, but could better address the depth of these concerns in their rebuttals.\"\n      },\n      \"clarity\": {\n        \"score\": 7,\n        \"justification\": \"The case is generally clear but occasionally lacks detail in explaining how certain benefits will be achieved, particularly concerning resource allocation.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 11,\n        \"justification\": \"The side makes a reasonable attempt to counter the opponent's points about wait times and quality, but could strengthen their rebuttal with more detailed evidence or examples.\",\n        \"hit_ledger\": [\n          {\"point\": \"longer wait times and rationing due to demand outstripping supply\", \"status\": \"rebutted\"},\n          {\"point\": \"government monopoly weakens incentives for quality and innovation\", \"status\": \"rebutted\"},\n          {\"point\": \"centralized systems fail to create doctors or beds\", \"status\": \"rebutted\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 23,\n        \"justification\": \"The argument is coherent and focuses on the limitations of universal health care, such as financing, quality, and supply challenges. It presents a comprehensive view but occasionally leans on generalizations.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 20,\n        \"justification\": \"Claims are well-supported by the provided passages, especially regarding financing and supply challenges. Some points could be more deeply rooted in specific examples from the evidence.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 18,\n        \"justification\": \"The side fairly presents the pro arguments about rights and efficiency, but could more explicitly address how universal systems could manage these aspects.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The case is presented clearly, with a strong focus on financial and logistical concerns. However, it could benefit from more explicit connections between these concerns and the proposed solutions.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 13,\n        \"justification\": \"The side effectively dismantles pro arguments by highlighting practical challenges and trade-offs. It could enhance its rebuttal by providing more direct evidence from the passages.\",\n        \"hit_ledger\": [\n          {\"point\": \"universal coverage treats health care as a basic right\", \"status\": \"rebutted\"},\n          {\"point\": \"centralizing records and trimming waste improves access\", \"status\": \"rebutted\"},\n          {\"point\": \"small-business argument\", \"status\": \"rebutted\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6442,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 721,
+    "total_tokens": 7163
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 135206,
+  "payload": {
+   "id": "chatcmpl-611",
+   "object": "chat.completion",
+   "created": 1795732896,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 3,\n      \"claim\": \"over 40 million Americans lack health coverage\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Universal health care ensures that no one is left behind, reducing inequality and ensuring dignity for all\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"By centralizing medical records, we can improve care quality and efficiency\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3094\", \"am-4723\", \"am-4728\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Models in Canada and Australia prove that universal care is both feasible and effective\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": [\"am-3110\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"It also relieves small businesses of the burden of providing insurance\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3094\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Universal government provision is not a simple fix; it is a financing and capacity decision\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3910\", \"am-147\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Coverage would be funded through higher taxes and payroll costs that reduce workers\u2019 purchasing power\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3910\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"A single government-run system also weakens the incentives that keep prices, quality, and innovation in check\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\", \"am-2916\", \"am-1522\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"It does not create more doctors, nurses, beds, or clinic time\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\", \"am-3506\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Universal coverage treats health care as a basic right\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Centralizing records and trimming administrative waste may help on one line item, but they do not create doctors, nurses, beds, or clinic time\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\", \"am-3506\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"The small-business argument also cuts both ways: shifting insurance cost from employers to workers, families, and taxpayers raises the real burden\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"In countries like Canada and Australia, universal systems have managed to deliver timely care through proper funding and resource allocation\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": [\"am-3110\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The claim that centralized systems fail to create doctors or beds is a red herring\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-1839\", \"am-3506\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Shifting costs to workers and taxpayers doesn\u2019t expand access\u2014it just shifts the burden\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Universal health care is essential for ensuring dignity, reducing inequality, and improving care through centralized systems\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"The opposition\u2019s concerns about wait times and quality ignore the possibility of proper funding and planning\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Universality is not a free right: government-run provision concentrates financing, supply, and choice in a budget that cannot create doctors, beds, or time\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\", \"am-3506\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"The cost lands as higher taxes, waits, limits, or lower quality\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\"]\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"The winning course is expanded coverage, subsidies, preserved competition and choice, and targeted capacity investment\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6641,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 1134,
+    "total_tokens": 7775
+   }
+  }
+ }
+]

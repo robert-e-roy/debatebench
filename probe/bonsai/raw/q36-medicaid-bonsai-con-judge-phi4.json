@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 108721,
+  "payload": {
+   "id": "chatcmpl-336",
+   "object": "chat.completion",
+   "created": 1793994388,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 26,\n        \"justification\": \"The argument is well-structured with a coherent case for Medicaid for All, emphasizing systemic flaws and the moral aspect. It connects financial data to the moral argument effectively, though it could be strengthened with more data.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 20,\n        \"justification\": \"Claims are generally grounded in the preparatory evidence but could be more explicitly tied to the specific passages, with some arguments lacking direct citation.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 10,\n        \"justification\": \"The pro side addresses some points from the opposition; however, they do not always address the strongest aspects, such as explicitly tackling the budget concerns raised.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The argument is easy to follow with clear links between points, though some connections between evidence and claims could be more detailed.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 7,\n        \"justification\": \"The rebuttal effectively highlights federal inefficiencies using the VA scandal but fails to adequately address the fiscal impossibility argument. It could be more comprehensive in addressing budget concerns.\",\n        \"hit_ledger\": [\n          {\"point\": \"Deficit growth and budget constraints\", \"status\": \"dodged\"},\n          {\"point\": \"State autonomy and democratic principles\", \"status\": \"dodged\"},\n          {\"point\": \"Catastrophic operational failure of federal systems\", \"status\": \"rebutted\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 24,\n        \"justification\": \"The arguments are logically sound and structured around fiscal constraints, state autonomy, and federal inefficiencies but occasionally lack specifics to strengthen the case.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 19,\n        \"justification\": \"Most claims are based on the preparation evidence, yet some points lack direct citations or could be better grounded in the passages.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"Fits the opponent's arguments fairly well, though it could more directly address the moral arguments presented by the PRO side.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"Arguments are generally clear but could benefit from more explicit connections and a more straightforward presentation of complex financial data.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 10,\n        \"justification\": \"Effectively targets the fiscal arguments and federal inefficiencies but does not fully engage with the moral dimension or solutions to administrative waste.\",\n        \"hit_ledger\": [\n          {\"point\": \"Systemic flaws and moral arguments\", \"status\": \"rebutted\"},\n          {\"point\": \"Administrative waste and inefficiency\", \"status\": \"rebutted\"},\n          {\"point\": \"VA scandal as evidence\", \"status\": \"rebutted\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7147,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 674,
+    "total_tokens": 7821
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 126168,
+  "payload": {
+   "id": "chatcmpl-839",
+   "object": "chat.completion",
+   "created": 1793994514,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 6,\n      \"claim\": \"The administration of a unified system 'stops the financial bleed of administrative waste and gives us the leverage to control prices, saving billions rather than draining them.'\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"We are already paying for healthcare 'through broken bills, emergency room visits, and preventable bankruptcies.'\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"'The United States is carrying a $2.3 trillion healthcare-related debt burden, while comparable universal systems like France\u2019s run a $9 billion deficit.'\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Cost-control isn't about cutting services; it's about 'stopping the drain so every dollar goes to actual care.'\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The Veterans Administration is 'not a model of efficiency, but a warning that we must build a new, clean system focused on patient dignity.'\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"The federal budget is maximized with fifty percent dedicated to defense and fifty percent to Medicare and Social Security.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"'The VA scandal proves that centralized, federal delivery invites catastrophic operational failure and institutional misconduct, causing serious harm to patients.'\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"'The federal deficit is growing daily, and the budget is already maximized.'\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Medicaid expansion 'functions as a coercive federal mandate that severs the relationship between elected state officials and their constituents'.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"'The VA scandal demonstrates that a federally run, budgetarily constrained agency has caused serious harm and death to patients due to operational misconduct.'\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Medicaid for All reduces the U.S. healthcare debt burden and prevents bankruptcy, compared to systems like France's.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Currently, 'universal healthcare models replace fragmented, profit-driven insurance markets with a single guaranteed-access pool, funded transparently and administered at scale.'\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7346,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 726,
+    "total_tokens": 8072
+   }
+  }
+ }
+]

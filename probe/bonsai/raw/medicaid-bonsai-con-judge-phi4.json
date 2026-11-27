@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 103476,
+  "payload": {
+   "id": "chatcmpl-697",
+   "object": "chat.completion",
+   "created": 1793982509,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 20,\n        \"justification\": \"The argument presents a logical case for Medicaid for All, connecting cost reduction and equity goals with universal healthcare. Some arguments rely on general ideas without strong specific evidence.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 15,\n        \"justification\": \"While the argument references passages about healthcare debt and universal coverage definitions, some claims lack a direct and solid evidence base from the provided passages, especially regarding economic projections.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"The PRO side addresses key arguments of the CON side, such as fiscal constraint and operational failure, but may understate the complexities and specifics of fiscal data.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The arguments are clear and comprehensible, though some claims were broad and could benefit from additional specifics.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 9,\n        \"justification\": \"The rebuttal contests the fiscal and operational concerns raised by CON by redirecting the focus to administrative waste, but lacks a detailed refutation of specific fiscal constraints.\",\n        \"hit_ledger\": [\n          {\"point\": \"Medicaid for All is fiscally unsustainable\", \"status\": \"rebutted\"},\n          {\"point\": \"Delivery failures in federally run systems\", \"status\": \"rebutted\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 24,\n        \"justification\": \"The CON side offers a coherent argument against Medicaid for All, emphasizing fiscal limitations and risks of federal overreach, which builds a strong case for fiscal and institutional caution.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 21,\n        \"justification\": \"The case relies on multiple passage grounds, effectively linking current deficits and fiscal structure issues to the proposed universal healthcare expansion.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 18,\n        \"justification\": \"The CON side accurately presents and opposes the PRO side\u2019s core arguments but could have further elaborated on how state models work effectively.\"\n      },\n      \"clarity\": {\n        \"score\": 10,\n        \"justification\": \"The case is articulated clearly and effectively against the proposal, outlining potential risks and fiscal constraints.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"The rebuttal effectively addresses cost control and local control challenges posed by the PRO side, though lacks detailed refutation on the efficacy of state-level healthcare models.\",\n        \"hit_ledger\": [\n          {\"point\": \"reduces costs and protects the poor\", \"status\": \"rebutted\"},\n          {\"point\": \"Medicaid expansion as beneficial\", \"status\": \"rebutted\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6909,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 639,
+    "total_tokens": 7548
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 151214,
+  "payload": {
+   "id": "chatcmpl-195",
+   "object": "chat.completion",
+   "created": 1793982660,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 1,\n      \"claim\": \"The U.S. has a healthcare debt of $2.3 trillion, while France has a $9 billion deficit.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal healthcare ensures 'improved access to health services' and 'financial risk protection.'\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1587\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Industries like marijuana legalization create jobs and drive economic growth.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Portugal\u2019s decriminalization of drugs with reform in fund allocation reduced drug use by 50%.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2050\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The US is doomed without universal healthcare reform.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Scalability issues were encountered in a small-scale universal healthcare attempt in Kentucky due to the low number of citizens.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2376\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Gaps in the current system cause systemic inequities, similar to healthcare and warrant system issues.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2961\", \"am-2962\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Centralizing public healthcare at the federal level would harm wellbeing, as evidenced by the VA scandal.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Medicaid expansion violates state sovereignty by forcing states to cede fiscal autonomy without service quality guarantees.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3977\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"The US federal deficit is increasing by the millions every day without reform.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Military spending in the US makes up nearly half of the budget, impeding funding for national healthcare.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Medicare and Social Security already use nearly half the federal budget.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"We cannot afford a medicare for all system with an already bloated federal deficit.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"The necessity of universal coverage is unproven.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"The U.S. spends more on healthcare than any other country and has millions uninsured or underinsured.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Medicaid for All would eliminate profit-driven inefficiencies in the current system.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"The federal deficit grows by millions daily with a budget split 50/50 between military and social obligations.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Federally run healthcare agencies like the VA face operational failures.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Centralizing healthcare violates democratic local control.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3977\"]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Medicaid for All disregards delivery failures visible in federations like the VA.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The U.S. spends over $1 trillion annually on administrative waste and profit margins in private insurance.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Medicaid for All could be modelled on successful state-level expansions.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 7,\n      \"claim\": \"Medicaid for All would control costs and protect the vulnerable.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Universal mandate funding would require sacrificing national security or existing safety nets.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Centralizing healthcare invites federal delivery failures similar to the VA scandal.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7108,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 1278,
+    "total_tokens": 8386
+   }
+  }
+ }
+]

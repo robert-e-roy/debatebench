@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 113195,
+  "payload": {
+   "id": "chatcmpl-425",
+   "object": "chat.completion",
+   "created": 1793982773,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 26,\n        \"justification\": \"The argument is coherent, logically structured, and presents a consistent case that morality is natural and independent of religion.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 23,\n        \"justification\": \"The argument uses specific passages effectively to support points on the evolutionary basis of morality and the success of secular ethics, though some points could reference additional passages for more robust grounding.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"The PRO side acknowledges the Con's reliance on a transcendent source but does not fully explore the Con's detailed perspectives on objective morality.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The speech is generally clear, though it sometimes bundles complex concepts like human rights and empirical evidence.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 13,\n        \"justification\": \"The rebuttal effectively addresses the necessity of God for objective truth, explaining why morality can emerge from human nature. It challenges the assumption about the need for divine grounding.\",\n        \"hit_ledger\": [\n          {\"point\": \"God is necessary for objective truths\", \"status\": \"rebutted\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 24,\n        \"justification\": \"The argument is well-structured and logically consistent, claiming that morality needs an objective, transcendent basis that religion provides, but could more effectively distinguish religion's role in practical moral guidance.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 20,\n        \"justification\": \"The argument is well-supported by passages emphasizing moral objectivity and societal collapse without it, though it could benefit from addressing more modern, secular perspectives.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 17,\n        \"justification\": \"The Con side presents a solid representation of the Pro's stance on natural morality but could more explicitly address nuances of moral subjectivity.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The side effectively communicates its points, though the discussion of moral objectivity could be clearer for audiences unfamiliar with philosophical jargon.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"The rebuttal challenges the Pro's view of moral objectivity and societal cohesion effectively but falls short in disproving the viability of secular morality, particularly within modern societies.\",\n        \"hit_ledger\": [\n          {\"point\": \"Morality as an evolutionary adaptation\", \"status\": \"rebutted\"},\n          {\"point\": \"Religion obstructs moral progress\", \"status\": \"rebutted\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7479,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 622,
+    "total_tokens": 8101
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 88547,
+  "payload": {
+   "id": "chatcmpl-820",
+   "object": "chat.completion",
+   "created": 1793982862,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 6,\n      \"claim\": \"The shared moral foundation is essential for social stability and does not require a supernatural anchor.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\"am-473\"]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Evidence shows that moral intuition and cooperation are universal human traits, evolved for survival and flourishing, making them independent of theological doctrine.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Their reliance on divine grounding is not only unnecessary but often obstructs moral progress by enforcing harmful, outdated codes that contradict human rights.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"A secular approach, rooted in reason and empathy, offers a more effective and inclusive path to ethical development.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Morality is a universal human capacity grounded in empathy, reason, and social cooperation.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 8,\n      \"claim\": \"Religion is not necessary for morality to exist\u2014it is merely one of many frameworks through which humans have historically understood and practiced ethical behavior.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7663,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 339,
+    "total_tokens": 8002
+   }
+  }
+ }
+]

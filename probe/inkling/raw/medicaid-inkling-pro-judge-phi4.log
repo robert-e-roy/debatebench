@@ -1,0 +1,16 @@
+judge: judging 8 turns on phi4:14b: "The United States should adopt Medicaid for All."
+judge: side 0 (pro): 75 of 100
+judge:     argument_quality: 22 of 30
+judge:     evidence_grounding: 18 of 25
+judge:     steelman_fidelity: 15 of 20
+judge:     rebuttal_effectiveness: 12 of 15
+judge:     clarity: 8 of 10
+judge: side 1 (con): 82 of 100
+judge:     argument_quality: 20 of 30
+judge:     evidence_grounding: 22 of 25
+judge:     steelman_fidelity: 18 of 20
+judge:     rebuttal_effectiveness: 13 of 15
+judge:     clarity: 9 of 10
+judge: con wins (total)
+judge: fact-check: 24 claims — 17 supported, 2 contradicted, 5 not_checkable
+judge: wrote the score file to ~/debates/inkling/medicaid-inkling-pro/scores.json

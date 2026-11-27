@@ -1,0 +1,3 @@
+think=false eval_count 460 content_chars 892 thinking_chars 0
+think="none" eval_count 471 content_chars 840 thinking_chars 0
+think="low" eval_count 395 content_chars 858 thinking_chars 1238

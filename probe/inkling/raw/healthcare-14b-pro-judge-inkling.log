@@ -1,0 +1,16 @@
+judge: judging 8 turns on inkling-2-mini-16k: "Government should provide universal health care."
+judge: side 0 (pro): 66 of 100
+judge:     argument_quality: 17 of 30
+judge:     evidence_grounding: 18 of 25
+judge:     steelman_fidelity: 12 of 20
+judge:     rebuttal_effectiveness: 11 of 15
+judge:     clarity: 8 of 10
+judge: side 1 (con): 24 of 100
+judge:     argument_quality: 7 of 30
+judge:     evidence_grounding: 6 of 25
+judge:     steelman_fidelity: 3 of 20
+judge:     rebuttal_effectiveness: 4 of 15
+judge:     clarity: 4 of 10
+judge: pro wins (total)
+judge: fact-check: 33 claims — 9 supported, 11 unsupported, 13 not_checkable
+judge: wrote the score file to ~/debates/prep/healthcare-14b-pro/scores-inkling.json

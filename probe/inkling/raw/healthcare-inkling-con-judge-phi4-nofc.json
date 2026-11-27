@@ -1,0 +1,31 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 114806,
+  "payload": {
+   "id": "chatcmpl-222",
+   "object": "chat.completion",
+   "created": 1795736794,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 22,\n        \"justification\": \"The argument is logically structured, presenting a case for universal health care based on equity, efficiency, and international models. It connects points consistently, though it could better address counterarguments.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 18,\n        \"justification\": \"Most claims are well-grounded in the provided passages, especially around the benefits of centralized records and international models. Some claims could be better tied to specific evidence.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"The side fairly represents the opponent's strongest arguments about efficiency and supply concerns, but could better address the depth of these concerns in their rebuttals.\"\n      },\n      \"clarity\": {\n        \"score\": 7,\n        \"justification\": \"The case is generally clear but occasionally lacks detail in explaining how certain benefits will be achieved, particularly concerning resource allocation.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 11,\n        \"justification\": \"The side makes a reasonable attempt to counter the opponent's points about wait times and quality, but could strengthen their rebuttal with more detailed evidence or examples.\",\n        \"hit_ledger\": [\n          {\"point\": \"longer wait times and rationing due to demand outstripping supply\", \"status\": \"rebutted\"},\n          {\"point\": \"government monopoly weakens incentives for quality and innovation\", \"status\": \"rebutted\"},\n          {\"point\": \"centralized systems fail to create doctors or beds\", \"status\": \"rebutted\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 23,\n        \"justification\": \"The argument is coherent and focuses on the limitations of universal health care, such as financing, quality, and supply challenges. It presents a comprehensive view but occasionally leans on generalizations.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 20,\n        \"justification\": \"Claims are well-supported by the provided passages, especially regarding financing and supply challenges. Some points could be more deeply rooted in specific examples from the evidence.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 18,\n        \"justification\": \"The side fairly presents the pro arguments about rights and efficiency, but could more explicitly address how universal systems could manage these aspects.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The case is presented clearly, with a strong focus on financial and logistical concerns. However, it could benefit from more explicit connections between these concerns and the proposed solutions.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 13,\n        \"justification\": \"The side effectively dismantles pro arguments by highlighting practical challenges and trade-offs. It could enhance its rebuttal by providing more direct evidence from the passages.\",\n        \"hit_ledger\": [\n          {\"point\": \"universal coverage treats health care as a basic right\", \"status\": \"rebutted\"},\n          {\"point\": \"centralizing records and trimming waste improves access\", \"status\": \"rebutted\"},\n          {\"point\": \"small-business argument\", \"status\": \"rebutted\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6442,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 721,
+    "total_tokens": 7163
+   }
+  }
+ }
+]

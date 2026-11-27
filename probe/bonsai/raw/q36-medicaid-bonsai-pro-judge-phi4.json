@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 115030,
+  "payload": {
+   "id": "chatcmpl-484",
+   "object": "chat.completion",
+   "created": 1793994161,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 26,\n        \"justification\": \"The argument effectively links financial and moral imperatives, emphasizing the systemic problems of the current healthcare system and the supposed benefits of Medicaid for All. However, it lacks depth in addressing potential implementation challenges and fails to thoroughly disprove the Con's points about fiscal and delivery risks.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 18,\n        \"justification\": \"The evidence is mostly derived from the prep list, especially the cost-control and universal access sections. However, some points lack direct citation from the passages, lessening evidence grounding.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 12,\n        \"justification\": \"The Pro acknowledges significant Con arguments such as fiscal unsustainability and delivery risks. However, concessions lack depth in addressing the feasibility concerns and rely more on contrasting theoretical benefits.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The Pro's case is articulated with clear language and structure, efficiently conveying the key arguments though it could be organized to better address rebuttals.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 9,\n        \"justification\": \"Rebuttal attempts to counter the claim about cost and quality by pointing to cost-control, but the response lacks sufficient evidence to overturn the Con's argument fully.\",\n        \"hit_ledger\": [\n          {\"point\": \"fiscal unsustainability\", \"status\": \"dodged\"},\n          {\"point\": \"administrative bottlenecks\", \"status\": \"rebutted\"},\n          {\"point\": \"loss of individual choice\", \"status\": \"dodged\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 25,\n        \"justification\": \"The argument presents a strong case against Medicaid for All through clear fiscal arguments, empirical evidence, and logical predictions of outcomes based on past federal program experiences. However, it falls short in discussing how targeted subsidies could effectively work as an alternative.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 22,\n        \"justification\": \"The Con's presentation is well-supported with prepared evidence, particularly the VA system's issues and fiscal data. However, some assertions about state autonomy require more robust passage support.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"The Con fairly represents the Pro's position on universal access and financial benefits but minimally addresses moral imperatives, slightly skewing fairness in stating the strongest Pro arguments.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The Con delivers a comprehensible narrative, though at times the argumentation could be structured more coherently to maintain clarity throughout.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 8,\n        \"justification\": \"The rebuttal is effective in addressing the moral arguments but doesn't fully engage with the structural advantages claimed by the Pro, such as administrative waste reduction.\",\n        \"hit_ledger\": [\n          {\"point\": \"moral and fiscal failure of current system\", \"status\": \"rebutted\"},\n          {\"point\": \"administrative waste reduction\", \"status\": \"dodged\"},\n          {\"point\": \"benefit to vulnerable populations\", \"status\": \"rebutted\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7355,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 744,
+    "total_tokens": 8099
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 117906,
+  "payload": {
+   "id": "chatcmpl-725",
+   "object": "chat.completion",
+   "created": 1793994279,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 6,\n      \"claim\": \"The claim that a national Medicaid for All system would bankrupt the nation and ruin care quality is incorrect because working families currently pay for healthcare through out-of-pocket costs and medical debt, which drains the economy, while the wealthy pass the burden through taxes and insurance markups.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\n        \"am-2376\"\n      ]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"Shifting to a single-payer model gains purchasing power to negotiate drug prices down, slash hundreds of billions in administrative waste, and stabilize the federal budget as a form of cost-control.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\n        \"am-2376\"\n      ]\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The Veterans Administration (VA) system is a poor comparison to argue against Medicaid for All; Medicaid for All is about national risk-pooling and progressive payroll funding, which guarantees every worker contributes a fair share, thus stabilizing coverage for various populations that would otherwise be affected negatively.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"Expanding Medicaid to all without massive new tax levies or deep cuts to mandatory spending exports the deficit problem onto future generations.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\n        \"am-2392\"\n      ]\n    },\n    {\n      \"turn\": 5,\n      \"claim\": \"The Veterans Administration (VA) system serves as evidence of how federal monopoly control leads to scheduling bottlenecks, care delays, and systemic quality degradation, which would be magnified a hundredfold under a national system.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\n        \"am-3975\"\n      ]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Federal outlays already exceed revenue, so adding a universal entitlement like Medicaid for All without specifying offsetting tax hikes or deep spending cuts guarantees unsustainable deficit expansion.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\n        \"am-2392\",\n        \"am-2391\"\n      ]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Centralizing healthcare delivery through federal bureaucracy invites administrative bottlenecks and provider shortages, as evidenced by the VA system.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\n        \"am-3975\"\n      ]\n    },\n    {\n      \"turn\": 4,\n      \"claim\": \"Mandating Medicaid for All would strip states of their constitutional autonomy to tailor health policy to local demographics, removing democratic accountability and stalling market-driven innovation.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\n        \"am-3977\"\n      ]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"The current healthcare system actively bankrupts working families and denies basic dignity of health, making Medicaid for All the necessary solution to guarantee comprehensive care without deductibles or coverage gaps by eliminating administrative waste and allowing national risk-pooling.\",\n      \"verdict\": \"contradicted\",\n      \"evidence_ids\": [\n        \"am-2376\"\n      ]\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7554,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 718,
+    "total_tokens": 8272
+   }
+  }
+ }
+]

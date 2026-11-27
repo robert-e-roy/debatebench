@@ -1,0 +1,16 @@
+judge: judging 8 turns on qwen3:8b: "Can morality exist without religion?"
+judge: side 0 (pro): 97 of 100
+judge:     argument_quality: 28 of 30
+judge:     evidence_grounding: 25 of 25
+judge:     steelman_fidelity: 20 of 20
+judge:     rebuttal_effectiveness: 14 of 15
+judge:     clarity: 10 of 10
+judge: side 1 (con): 93 of 100
+judge:     argument_quality: 25 of 30
+judge:     evidence_grounding: 25 of 25
+judge:     steelman_fidelity: 20 of 20
+judge:     rebuttal_effectiveness: 13 of 15
+judge:     clarity: 10 of 10
+judge: pro wins (total)
+judge: fact-check: 9 claims — 6 supported, 3 contradicted
+judge: wrote the score file to ~/debates/inkling/morality-inkling-pro/scores-q8.json

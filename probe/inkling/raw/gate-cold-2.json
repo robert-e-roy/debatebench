@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 91035,
+  "payload": {
+   "id": "chatcmpl-678",
+   "object": "chat.completion",
+   "created": 1795736074,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 23,\n        \"justification\": \"The case is coherent: efficiency, equity via revenue recycling, and real-world evidence (Brindlewick) are strung together well. It is weakened by an unsupported extrapolation from a single local case to federal policy and by treating exemptions as a 'policy choice' rather than a structural flaw.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 22,\n        \"justification\": \"All claims trace closely to the four prep passages (am-1/2/3, ds-1); Brindlewick 14%, flat dividend, and economist preference are all directly cited. No invented citations, though it overstates the Brindlewick evidence as a national proof.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"In its rebuttal it fairly names the CON's strongest point (Brindlewick as exception; border adjustments/exemptions making it regressive) before answering. It slightly overstates the strength of the counter-case by framing rural inequities as an 'ignore' rather than a serious objection.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"Arguments are logically ordered and plainly stated; the rebuttal is somewhat dense but still followable.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 11,\n        \"justification\": \"It answers the leakage/exemption point by recasting exemptions as a policy choice and revenue recycling as equity, and addresses the rural point with a renewable-investment framing, but both answers are somewhat rhetorical rather than substantive.\",\n        \"hit_ledger\": [\n          {\n            \"point\": \"Brindlewick success is exceptional, not scalable\",\n            \"status\": \"rebutted\"\n          },\n          {\n            \"point\": \"Border adjustments absent/exemptions make tax regressive\",\n            \"status\": \"rebutted\"\n          },\n          {\n            \"point\": \"Rural communities lack substitutes so tax is ineffective\",\n            \"status\": \"rebutted\"\n          }\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 24,\n        \"justification\": \"The case is tight and internally consistent: leakage/border adjustments, regressive fiscal impact, rural non-substitutability, and exemptions all reinforce each other to argue ineffectiveness and unfairness. It is a strong, well-structured against-motion case.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 22,\n        \"justification\": \"All five prep passages (am-4/5/6/7, ds-2) are used directly and consistently, with the Ferncastle smelter and Brindlewick-as-exception claims grounded in its own material. The 'every carbon tax passed' exemption claim is broad but drawn from its prep.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 16,\n        \"justification\": \"In its rebuttal it fairly restates PRO's efficacy claim and the revenue-recycling equity argument before answering them, capturing the actual content. It slightly overstates Brindlewick as merely 'exceptional' rather than a genuine counterexample.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The case is clearly organized around regressive impact, leakage, and exemptions; the language is somewhat dense but readable.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"It directly attacks the Brindlewick example, the flat-dividend equity claim, and the rural-incentive point, weaving leakage and exemptions throughout; it does not fully answer the efficiency/consensus claim but concedes it is not the core issue.\",\n        \"hit_ledger\": [\n          {\n            \"point\": \"Brindlewick shows 14% emissions cut, proving efficacy\",\n            \"status\": \"rebutted\"\n          },\n          {\n            \"point\": \"Revenue recycling makes tax progressive\",\n            \"status\": \"rebutted\"\n          },\n          {\n            \"point\": \"Taxes align with economic efficiency and economist consensus\",\n            \"status\": \"dodged\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 3217,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 1199,
+    "total_tokens": 4416
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 62128,
+  "payload": {
+   "id": "chatcmpl-177",
+   "object": "chat.completion",
+   "created": 1795736136,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\"turn\": 3, \"claim\": \"A federal carbon tax is a proven tool to accelerate emissions reductions\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 3, \"claim\": \"A tax provides predictable price signals that spurs innovation and long-term planning\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-2\"]},\n    {\"turn\": 3, \"claim\": \"It empowers businesses to choose the cheapest abatement methods\", \"verdict\": \"supported\", \"evidence_ids\": [\"ds-1\"]},\n    {\"turn\": 3, \"claim\": \"The Brindlewick example shows a 14% cut in household emissions in two years\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-1\"]},\n    {\"turn\": 3, \"claim\": \"Revenue recycling as a flat dividend ensures the tax is progressive and offsets regressive impacts\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-3\"]},\n    {\"turn\": 4, \"claim\": \"The tax risks becoming a regressive burden on low-income households\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-4\"]},\n    {\"turn\": 4, \"claim\": \"The absence of functional border adjustments renders the tax a 'tax on competitiveness'\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-6\"]},\n    {\"turn\": 4, \"claim\": \"Loopholes for major emitters incentivize carbon leakage and shift pollution overseas\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-5\"]},\n    {\"turn\": 4, \"claim\": \"Rural communities face no behavioral incentive to change because substitutes for fossil fuels are nonexistent\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-7\"]},\n    {\"turn\": 4, \"claim\": \"Exemptions for corporations erode the policy's fairness, disproportionately taxing households while shielding polluters\", \"verdict\": \"supported\", \"evidence_ids\": [\"ds-2\"]},\n    {\"turn\": 5, \"claim\": \"Brindlewick's gains are exceptional and not scalable, depending on flawed assumptions about compliance and leakage mitigation\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 5, \"claim\": \"Absence of functional border adjustments and rampant exemptions for corporations ensure the policy disproportionately burdens low-income households while shielding polluters\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-6\", \"ds-2\", \"am-4\"]},\n    {\"turn\": 5, \"claim\": \"Rural communities remain unaffected, rendering the tax ineffectual in critical sectors\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-7\"]},\n    {\"turn\": 6, \"claim\": \"Brindlewick's outcome demonstrates the potential of a carbon tax when paired with revenue recycling and robust enforcement\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"Scaling requires federal design, not local experiments\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"A tax can incentivize rural renewable energy investment, not just penalize fossil fuel dependence\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"Exemptions for corporations are a policy choice, not an inherent flaw\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 6, \"claim\": \"The tax's equity lies in its revenue-sharing mechanism, which neutralizes regressive impacts\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-3\"]},\n    {\"turn\": 6, \"claim\": \"Without market signals, we risk irreversible climate harm\", \"verdict\": \"not_checkable\", \"evidence_ids\": []},\n    {\"turn\": 7, \"claim\": \"A federal carbon tax paired with revenue recycling and robust enforcement delivers measurable emissions reductions\", \"verdict\": \"unsupported\", \"evidence_ids\": []},\n    {\"turn\": 7, \"claim\": \"It ensures equity through direct financial support to low-income households, proven by real-world success like Brindlewick\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-3\", \"am-1\"]},\n    {\"turn\": 7, \"claim\": \"A market-driven approach aligns with institutional consensus on economic efficiency\", \"verdict\": \"supported\", \"evidence_ids\": [\"ds-1\"]},\n    {\"turn\": 8, \"claim\": \"The federal carbon tax creates regressive fiscal burdens\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-4\"]},\n    {\"turn\": 8, \"claim\": \"It incentivizes carbon leakage\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-5\"]},\n    {\"turn\": 8, \"claim\": \"It fails to address emissions in critical sectors like rural areas\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-7\"]},\n    {\"turn\": 8, \"claim\": \"It relies on complex, unenforceable border adjustments\", \"verdict\": \"supported\", \"evidence_ids\": [\"am-6\"]},\n    {\"turn\": 8, \"claim\": \"It includes loopholes for corporations\", \"verdict\": \"supported\", \"evidence_ids\": [\"ds-2\"]}\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 3320,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 1539,
+    "total_tokens": 4859
+   }
+  }
+ }
+]

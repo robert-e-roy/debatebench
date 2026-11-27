@@ -1,0 +1,89 @@
+[
+  {
+    "check": "budget_cap_20_thinking_off",
+    "pass": true,
+    "status": 200,
+    "seconds": 33.3,
+    "content": "",
+    "reasoning": null,
+    "reasoning_content": null,
+    "finish_reason": "length",
+    "usage": {
+      "prompt_tokens": 25,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens": 20,
+      "total_tokens": 45
+    },
+    "timings": null,
+    "content_chars": 0
+  },
+  {
+    "check": "budget_cap_200_thinking_on",
+    "pass": true,
+    "status": 200,
+    "seconds": 11.8,
+    "content": "",
+    "reasoning": "The user wants a long essay on the history of the printing press. I need to write a comprehensive, well-organized essay covering the origins, development, impact, and legacy of the printing press. Let me plan the structure:\n\n1. Introduction - context of pre-printing era\n2. Early precursors (China, K",
+    "reasoning_content": null,
+    "finish_reason": "length",
+    "usage": {
+      "prompt_tokens": 27,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens": 200,
+      "total_tokens": 227
+    },
+    "timings": null,
+    "content_chars": 0,
+    "reasoning_chars": 814
+  },
+  {
+    "check": "thinking_off_accepted",
+    "pass": true,
+    "status": 200,
+    "seconds": 2.7,
+    "content": "391",
+    "reasoning": null,
+    "reasoning_content": null,
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 27,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens": 43,
+      "total_tokens": 70
+    },
+    "timings": null,
+    "content_chars": 3
+  },
+  {
+    "check": "seed_identical",
+    "pass": false,
+    "a": "",
+    "b": "The printing press is one of"
+  },
+  {
+    "check": "response_format_honoured",
+    "pass": true,
+    "status": 200,
+    "seconds": 2.9,
+    "content": "{\"verdict\":\"not_checkable\",\"ids\":[\"am-4\",\"am-4\"]}",
+    "reasoning": null,
+    "reasoning_content": null,
+    "finish_reason": "stop",
+    "usage": {
+      "prompt_tokens": 29,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens": 37,
+      "total_tokens": 66
+    },
+    "timings": null,
+    "content_chars": 49
+  }
+]

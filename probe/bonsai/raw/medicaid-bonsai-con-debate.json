@@ -1,0 +1,280 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 128524,
+  "payload": {
+   "id": "chatcmpl-122",
+   "object": "chat.completion",
+   "created": 1793979765,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "**Prep Notes: Universal Coverage Advocate (For \"The United States should adopt Medicaid for All\")**  \n\n---\n\n### **1. Cost-Control and Debt Reduction**  \n**Evidence:** Passage [am-2376] highlights that the U.S. has a $2.3 trillion healthcare debt, while France has a $9 billion deficit.  \n**Argument:** Universal healthcare (modeled after systems like France\u2019s) reduces long-term costs by eliminating administrative waste, negotiating bulk drug prices, and preventing medical bankruptcy. Medicaid for All would address the U.S. debt crisis by making healthcare a public good, not a profit center.  \n**Relevance:** Even though the passage references France, the principle of cost-control applies to Medicaid for All, which would eliminate private insurance overhead and curb preventable spending on emergency care.  \n\n---\n\n### **2. Health Equity and Dignity**  \n**Evidence:** Passage [am-1587] defines universal healthcare as a system that ensures \"improved access to health services\" and \"financial risk protection.\"  \n**Argument:** Medicaid for All would ensure no one is denied care due to poverty, reducing health disparities. The U.S. currently has ~28 million uninsured (per outside data), with marginalized groups disproportionately affected. Universal coverage protects dignity by treating healthcare as a right, not a privilege.  \n**Relevance:** The definition emphasizes equity, which aligns with Medicaid for All\u2019s mission to close gaps in access.  \n\n---\n\n### **3. Economic Benefits of Systemic Reform**  \n**Evidence:** Passage [am-1761/am-1392] argues that industries like marijuana legalization create jobs and economic growth.  \n**Argument:** While not directly about healthcare, this suggests that systemic reforms (like Medicaid for All) can stimulate the economy. A universal program would create jobs in healthcare infrastructure, reduce employer costs for insurance, and free up consumer spending.  \n**Note:** This is a weaker connection, but it underscores that large-scale public investments can drive economic growth.  \n\n---\n\n### **4. Model for Success: Portugal\u2019s Drug Decriminalization**  \n**Evidence:** Passage [am-2050] states Portugal\u2019s decriminalization of drugs reduced drug use by 50% by redirecting funds to treatment and employment.  \n**Argument:** Similarly, Medicaid for All would shift money from profit-driven insurance to public health. Redirecting funds to preventive care, mental health, and social services would reduce long-term costs (e.g., hospitalizations, incarceration) and improve outcomes.  \n**Relevance:** Portugal\u2019s success shows that rethinking \"criminogenic\" systems (like profit-driven healthcare) can yield better public health and economic results.  \n\n---\n\n### **5. Moral Imperative: No One Left Behind**  \n**Evidence:** Passage [am-2376] argues that even with universal healthcare, the U.S. would go bankrupt *without* reform.  \n**Argument:** The status quo already fails. Medicaid for All would ensure no one is left behind, especially in rural areas, low-income communities, and marginalized groups. The cost of inaction\u2014preventable deaths, economic loss from untreated illnesses\u2014is far greater than the cost of universal coverage.  \n**Relevance:** The passage\u2019s admission that the U.S. is doomed under current systems reinforces the urgency of adopting a model that prioritizes people over profits.  \n\n---\n\n### **6. Scalability and Feasibility**  \n**Evidence:** Passage [am-2376] mentions Kentucky\u2019s failed small-scale universal healthcare attempt due to \"low number of citizens.\"  \n**Argument:** Medicaid for All would address scalability by expanding coverage to all, avoiding \"siloed\" pilot programs. With proper federal funding (via payroll taxes or reallocation of military/defense spending), the U.S. could replicate models like Canada\u2019s (as referenced in [am-3318]).  \n**Relevance:** The passage\u2019s critique of limited pilots highlights the need for a nationwide, publicly funded system.  \n\n---\n\n### **7. The \"Inherency\" of Inequality**  \n**Evidence:** Passage [am-2961/am-2962] mentions gaps in the current system (e.g., surveillance, warrants) exploited by institutions.  \n**Argument:** Similarly, the U.S. healthcare system has \"gaps\" in coverage, leading to avoidable suffering. Medicaid for All would close these gaps by guaranteeing care for all, ensuring no one is \"left behind\" in a system that currently prioritizes profit over people.  \n**Relevance:** The passage\u2019s critique of systemic inequities (in surveillance) mirrors the healthcare system\u2019s inequities in access.  \n\n---\n\n**Key Conclusion:**  \nThe strongest arguments leverage [am-2376] (cost-control/debt), [am-1587] (equity/definition), and [am-2050] (systemic reform). While some evidence is tangential, the core message is that Medicaid for All would reduce costs, save lives, and uphold dignity\u2014proving that the U.S. cannot afford to leave anyone without care.",
+      "reasoning": "Okay, let's see. The user wants me to act as a Universal Coverage Advocate, arguing for Medicaid for All. They've provided 10 passages that are mostly about legalizing marijuana and some other topics like healthcare and prisons. But the motion is about Medicaid for All, not the passages they've shared. Hmm, maybe the user made a mistake in the passage selection.\n\nWait, the user mentioned that the motion is \"The United States should adopt Medicaid for All.\" But the passages provided are about different topics: legalization of marijuana, prison systems, universal healthcare (but in French model), etc. There's one passage (am-1587) that defines universal healthcare, which might be relevant but not about Medicaid specifically. Another passage (am-2376) talks about universal health care modeled after France, which is a similar concept but not Medicaid. \n\nThe user might have mixed up the arguments. Since there are no specific passages about Medicaid for All, the challenge here is to use the limited related information. The user likely intended to provide passages related to healthcare but mistakenly included others. \n\nEven so, I need to proceed. The strongest arguments for Medicaid for All would include points about cost-control, accessibility, reducing the burden on the healthcare system, and improving health outcomes. The passage that mentions France's healthcare system with a lower deficit compared to the US (am-2376) is useful, even though it's about a different model. The passage about the US debt related to healthcare (am-2376) can be used to argue that Medicaid for All could reduce costs. \n\nAlso, the passage about Portugal decriminalizing drugs and reducing drug use (am-2050) is not directly relevant but shows a government's ability to reform policies with positive outcomes, which could be a metaphor for policy change in healthcare. \n\nThe other passages about economic benefits of legalizing marijuana (am-1761, am-1392) are unrelated, but they might be used to argue that legalizing/adopting a universal healthcare system could similarly boost the economy. However, that's a stretch. \n\nThe main evidence that can be pulled from the given passages is the one about France's healthcare model leading to a lower deficit, and the mention of US debt from healthcare. That could be a strong point. Also, the passage defining universal healthcare (am-1587) can be used to clarify the motion's terms. \n\nHowever, the lack of direct evidence about Medicaid for All (like cost savings, coverage numbers, etc.) is a problem. Since the user might have intended to provide different passages, but didn't, I have to work with what's here. The best approach is to highlight the French model as a successful example, even though it's not Medicaid, and use the debt statistics to argue for cost-control. \n\nAlso, the passage about universal healthcare's benefits (access, financial protection) from am-1587 can be used to support the motion. Even if it's not Medicaid, the principles align. The argument that universal healthcare reduces debt and improves health outcomes, as per am-2376, can be used. \n\nSo the strongest arguments would be based on the French model, the debt reduction potential, and the defined benefits of universal healthcare, even though they are not directly about Medicaid for All. It's a bit of a challenge, but with the given passages, those are the points to focus on.\n"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 2185,
+    "prompt_tokens_details": {
+     "cached_tokens": 5
+    },
+    "completion_tokens": 1773,
+    "total_tokens": 3958
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 270391,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "**PREP NOTES: FISCAL AND DELIVERY SKEPTIC**\n**MOTION:** The United States should adopt Medicaid for All.\n**POSITION:** AGAINST.\n\n**GUIDING PRINCIPLES:**\n*   **Fiscal Restraint:** No spending without revenue; prioritize existing obligations.\n*   **Institutional Capacity:** Decentralization allows for better management; federal centralization invites failure.\n*   **Choice:** Democratic accountability requires local control; universal mandates coerce.\n\n---\n\n### ARGUMENT 1: FISCAL IMPOSSIBILITY AND BUDGETARY INSOLVENCY\n**Core Claim:** Medicaid for All is mathematically impossible under current fiscal constraints. It requires revenue that does not exist and mandates spending that exceeds the deficit trajectory, forcing the sacrifice of critical national priorities.\n\n**Evidence:**\n*   The federal deficit is increasing by millions daily; revenue is already insufficient for current obligations.\n*   The federal budget is already maximed, with approximately 50% allocated to military spending and 50% to Medicare and Social Security.\n*   Adding a universal coverage layer requires cutting military spending or core social safety nets to find funds, which is fiscally irresponsible.\n\n**Passage IDs:** `[am-2391]`, `[am-2392]`\n\n---\n\n### ARGUMENT 2: EROSION OF STATE SOVEREIGNTY AND DEMOCRATIC AUTONY\n**Core Claim:** Medicaid expansion functions as a coercive federal mandate that severs the relationship between elected state officials and their constituents. It violates democratic principles by allowing governors to accept federal promises against the wishes of their electorate.\n\n**Evidence:**\n*   Expansion forces states to irreversibly secede a large portion of their fiscal and governing autonomy to a federal agency.\n*   This constitutes a betrayal of the voting public, as states lose the capacity to design policies aligned with local needs and voter preferences.\n\n**Passage ID:** `[am-3977]`\n\n---\n\n### ARGUMENT 3: FEDERAL DELIVERY RISKS AND OPERATIONAL INCOMPETENCE\n**Core Claim:** Centralizing healthcare at the federal level increases the risk of poor outcomes and operational failure. Evidence shows that federally run health agencies suffer from budget constraints, misconduct, and harmful inefficiencies, whereas state-run systems maintain greater confidence and capacity.\n\n**Evidence:**\n*   The VA scandal demonstrates that a federally run, budgetarily constrained agency has caused serious harm and death to patients due to operational misconduct.\n*   Citizens should reject federal healthcare promises in favor of state-run systems where they have greater confidence in institutional capacity and service quality.\n\n**Passage ID:** `[am-3975]`\n\n---\n\n### ARGUMENT 4: UNPROVEN NECESSITY AND OVERREACH\n**Core Claim:** The premise that \"everyone\" requires coverage under a single universal system is unproven and unjustifies blanket mandates. Universal coverage ignores individual choice and places undue fiscal burdens on those who do not require government intervention.\n\n**Evidence:**\n*   The necessity of universal coverage is challenged: Why does every citizen need to be under one universal system? This question must be answered before imposing fiscal and administrative costs on the entire population.\n\n**Passage ID:** `[am-3443]`\n\n---\n\n**NOTE TO DEBATER:**\n*   *Focus on the concrete:* When arguing fiscal impossibility, emphasize the daily deficit and the 50/50 budget split. There is no room for \"Medicaid for All\" without cutting the sword or the social safety net.\n*   *Highlight Institutional Risk:* Use the VA scandal to attack the \"Delivery\" side of the motion. Federal agencies fail; states are better equipped to manage healthcare capacity.\n*   *Defend Choice:* Frame the motion as a democratic betrayal. Governors and voters have the right to choose their system. Federal imposition is the enemy of liberty.\n*   *Ignore Noise:* Discard arguments regarding drug bans, death penalty, or minimum wage. They are irrelevant to the resolution and distract from the core fiscal and capacity issues.\n*   *Challenge the Premise:* If the opponent claims \"everyone needs it,\" ask \"why?\" Use the challenge from passage 3443 to force them to justify a blanket mandate rather than a targeted solution.\n\n**END OF PREP NOTES.**",
+      "reasoning_content": "Thinking Process:\n\n1.  **Deconstruct the Request:**\n    *   **Role:** Fiscal and Delivery Skeptic, a debater. Conservative outlook. Measured and concrete voice. Values: fiscal-restraint, choice, institutional-capacity.\n    *   **Motion:** The United States should adopt Medicaid for All.\n    *   **Task:** Write prep notes based on 10 provided passages.\n    *   **Content:** Strongest arguments for the side (Against), evidence behind each, and passage ID.\n    *   **Constraint:** The user provided 10 passages, but they seem to be a mix of arguments from different topics (Death Penalty, Minimum Wage, Drug Ban, Medicare for All, etc.). I need to filter these to find the ones relevant to \"Medicaid for All\" or arguments that align with the persona's values (fiscal restraint, capacity, choice, state sovereignty, cost) even if the specific passage topic is slightly off, or I need to find the ones that directly address healthcare expansion.\n\n2.  **Analyze the Passages against the Motion and Persona:**\n    *   *Motion:* Medicaid for All (implies expanding Medicaid to cover all, likely federalizing or heavily mandating state adoption, often associated with the ACA expansion or a move toward a single-payer/universal system).\n    *   *Persona:* Conservative, Fiscal Restraint, Choice, Institutional Capacity.\n    *   *Passage Analysis:*\n        *   `[am-1198]`: Drug ban. Irrelevant to Medicaid for All. Skip.\n        *   `[am-3975]`: Centralizing public healthcare at federal level detrimental. VA scandal reference. Opting out of federal promise vs. state confidence. *Relevant.* Aligns with \"Institutional Capacity\" (federal agency inefficiency) and \"Choice\" (citizens deciding).\n        *   `[am-3977]`: Medicaid expansion forces states to secede fiscal/governing autonomy. Breach of democratic principles. Betrayal of voters. *Relevant.* Aligns with \"Institutional Capacity\" (state capacity vs. federal imposition) and \"Choice\" (democratic principles).\n        *   `[am-1772]`: Death penalty. Irrelevant. Skip.\n        *   `[am-1774]`: Death penalty. Irrelevant. Skip.\n        *   `[am-2148]`: Defines \"Universal Healthcare\" and asks opponent about personal actions. This is a \"Challenge Premise\" or \"Challenge Evidence\" style argument. It defines the scope but doesn't provide the core \"Against\" evidence itself; it's a rhetorical setup. However, it defines \"Medicare for All\" as government-funded for all. This might be useful for framing, but the prompt asks for arguments *against*. The passage itself is neutral/challenging. I might skip this as a primary argument source because it's a challenge, not a substantive argument, or I could note it as a framing device. *Decision:* Skip for core arguments, or note as a definition check.\n        *   `[am-2209]`: Minimum wage. Irrelevant. Skip.\n        *   `[am-2391]`: \"We're not here to argue the validity of a national healthcare... US deficit is increasing... reform spending... cut military spending... agreed with me...\" *Relevant.* Addresses \"Fiscal Restraint.\" Argues that without cutting spending, Medicaid for All is impossible. Highlights the deficit. Aligns with fiscal restraint.\n        *   `[am-2392]`: \"Can't have medicare for all when federal spending exceeds revenue... budget split military/medicare/social security... reduce military spending... no way to pay.\" *Relevant.* Similar to 2391. \"Fiscal Restraint,\" \"Cost,\" \"Deficit.\"\n        *   `[am-3443]`: \"Challenge Premise: Everyone needs to be under one universal healthcare... Why does everyone need to be covered...?\" *Relevant.* This is a challenge to the necessity/premise of the motion. It questions the need for universal coverage. Aligns with \"Choice\" and \"Fiscal Restraint\" (implied questioning of necessity).\n\n3.  **Synthesize Arguments based on Persona and Passages:**\n    *   *Argument 1: Fiscal Impossibility and Deficit.*\n        *   *Source:* `[am-2391]`, `[am-2392]`.\n        *   *Evidence:* Deficit is increasing daily. Federal spending exceeds revenue. Budget is already split heavily between military, Medicare, Social Security.\n        *   *Persona Alignment:* Fiscal Restraint. \"Fiscal and Delivery Skeptic\" implies skepticism about delivery and fiscal viability. The argument is concrete: you can't pay for it.\n        *   *Refinement:* \"Medicaid for All is fiscally impossible without sacrificing other critical spending (military, social security) or incurring debt that exceeds revenue. The budget is already constrained; adding universal coverage requires impossible reallocations.\"\n\n    *   *Argument 2: Erosion of State Sovereignty and Democratic Autonomy.*\n        *   *Source:* `[am-3977]`.\n        *   *Evidence:* Medicaid expansion forces states to irreversibly secede fiscal/governing autonomy. Breach of democratic principles. Betrayal of the electorate. Governors shouldn't accept federal mandates against voter desires.\n        *   *Persona Alignment:* Institutional Capacity (states have capacity to run systems), Choice (voting public's rights). Conservative value of states' rights.\n        *   *Refinement:* \"Federal imposition undermines state capacity and democratic accountability. States are being coerced into ceding fiscal autonomy. This betrays the voting public who elect governors to serve their needs, not a federal mandate.\"\n\n    *   *Argument 3: Federalization vs. State Capacity (Institutional Risk).*\n        *   *Source:* `[am-3975]`.\n        *   *Evidence:* Centralizing healthcare is detrimental to wellbeing. Reference VA scandal (federally run, budget-constrained agency caused harm/death due to operational misconduct). Citizens can opt out of federal promises in favor of state-run systems with greater confidence.\n        *   *Persona Alignment:* Institutional Capacity. Federal agencies can be inefficient/unsafe. States may have better confidence. \"Measured and concrete\" voice supports citing specific operational failures.\n        *   *Refinement:* \"Federalizing healthcare risks operational failure and poor outcomes. Evidence from the VA shows federal agencies, even with mandates, suffer from budget constraints and misconduct leading to harm. Decentralization allows for better institutional capacity and consumer confidence.\"\n\n    *   *Argument 4: Questioning the Necessity (Challenge Premise).*\n        *   *Source:* `[am-3443]`.\n        *   *Evidence:* Challenges why everyone needs to be under one universal system.\n        *   *Persona Alignment:* Choice. Fiscal Restraint. Implies that universal coverage might be overreach or unnecessary for everyone.\n        *   *Refinement:* \"The premise of universal coverage is unproven. Why does every citizen require government-funded care? This challenges the moral and fiscal obligation of 'Medicaid for All' and allows for policy choices based on individual need rather than blanket mandates.\"\n\n4.  **Structure the Prep Notes:**\n    *   The user asked for \"prep notes: the strongest arguments for your side, the evidence behind each one, and the passage id it came from.\"\n    *   Format: Argument -> Evidence -> Passage ID.\n    *   Tone of Notes: Since these are *my* notes, they should reflect the persona's voice. Measured, concrete, focused on the three pillars.\n    *   *Drafting the content:*\n        *   *Argument 1: Fiscal Infeasibility.*\n        *   *Note:* Medicaid for All is a fiscal black hole. Deficit is rising. Revenue < Spending. Budget is already maxed out on Military/Medicare/SSA. You can't add this without cutting the sword or the safety net.\n        *   *Evidence:* Deficit increasing by millions daily. Budget split: ~50% Military, ~50% Medicare/SSA.\n        *   *ID:* 2391, 2392.\n\n        *   *Argument 2: State Sovereignty Violation.*\n        *   *Note:* Expansion is coercion. States give up fiscal autonomy. Governors become puppets. Voters lose choice. Breach of democratic principles.\n        *   *Evidence:* States secede fiscal/governing autonomy. Betrayal of electorate.\n        *   *ID:* 3977.\n\n        *   *Argument 3: Federal Delivery Failure.*\n        *   *Note:* Centralization is dangerous. Federal agencies fail. VA example proves federal promise doesn't equal quality. States have capacity.\n        *   *Evidence:* VA scandal: federally run, budget-constrained, operational misconduct, harm/death. Citizens should prefer state-run confidence.\n        *   *ID:* 3975.\n\n        *   *Argument 4: Premise Challenge.*\n        *   *Note:* Why universal? Not everyone needs it. Imposes on all.\n        *   *Evidence:* Challenge: Why must everyone be under one system?\n        *   *ID:* 3443.\n\n5.  **Review and Refine (Self-Correction/Simulation):**\n    *   *Critique:* Did I include the drug ban? No. Good.\n    *   *Critique:* Did I include Death Penalty? No. Good.\n    *   *Critique:* Did I include Minimum Wage? No. Good.\n    *   *Critique:* Did I include the definition challenge from 2148? It defines \"Universal Healthcare\" as \"Government funded healthcare for all citizens.\" This is useful context, but the argument *against* is that we shouldn't do it. The notes should focus on the arguments. 2148 is a definition, not an argument against. I'll leave it out or use it to define the scope if needed, but the prompt asks for arguments. 3443 is a better argument source because it challenges the *need*.\n    *   *Critique:* Is the voice right? The notes should sound like \"Fiscal and Delivery Skeptic\".\n        *   *Adjustment:* Use phrases like \"Fiscal Reality,\" \"Institutional Risk,\" \"Democratic Deficit.\" Keep it concrete. No fluff.\n        *   *Example:* Instead of \"It's bad for states,\" use \"State Fiscal Autonomy is Irrevocably Ceded.\"\n    *   *Critique:* Did I capture the \"Delivery\" aspect? Yes, via VA scandal (3975). \"Delivery\" means how it's done. Federal delivery is flawed.\n    *   *Critique:* Did I capture \"Choice\"? Yes, via State Sovereignty (3977) and Premise Challenge (3443).\n    *   *Critique:* Did I capture \"Fiscal Restraint\"? Yes, via Deficit/Budget (2391, 2392).\n\n6.  **Final Polish (Mental Outline of Output):**\n    *   *Introduction:* Prep Notes for \"Fiscal and Delivery Skeptic\". Motion: Against Medicaid for All.\n    *   *Argument 1: Fiscal Impossibility and Budgetary Insolvency.*\n        *   *Core:* Deficit > Revenue. No room for expansion.\n        *   *Evidence:* Deficit rising daily. 50/50 split Military/Medicare-SSA.\n        *   *ID:* 2391, 2392.\n    *   *Argument 2: Erosion of State Institutional Capacity and Sovereignty.*\n        *   *Core:* Federal mandate destroys state autonomy. States have capacity to run systems.\n        *   *Evidence:* Irreversible secession of fiscal autonomy. Breach of democratic principles.\n        *   *ID:* 3977.\n    *   *Argument 3: Federal Delivery Risks and Operational Incompetence.*\n        *   *Core:* Centralization leads to poor outcomes. Federal agencies fail.\n        *   *Evidence:* VA scandal. Budget constraints. Operational misconduct. Harm/Death.\n        *   *ID:* 3975.\n    *   *Argument 4: Unproven Necessity and Overreach.*\n        *   *Core:* Universal mandate is unjustified.\n        *   *Evidence:* Challenge: Why everyone needs one system?\n        *   *ID:* 3443.\n    *   *Closing:* Notes are private. Ready for debate.\n\nThis structure covers all relevant passages, filters out noise, aligns with the persona, and provides concrete evidence and IDs.\n"
+     }
+    }
+   ],
+   "created": 1793980035,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 3702,
+    "prompt_tokens": 1812,
+    "total_tokens": 5514,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "id": "chatcmpl-DT4vmLJnTbffamPxe3PLYtDKdw4wn3hA",
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 1812,
+    "prompt_ms": 21416.622,
+    "prompt_per_token_ms": 11.819327814569537,
+    "prompt_per_second": 84.6071803480493,
+    "predicted_n": 3702,
+    "predicted_ms": 248944.557,
+    "predicted_per_token_ms": 67.26413320724129,
+    "predicted_per_second": 14.866764088358838
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 17140,
+  "payload": {
+   "id": "chatcmpl-735",
+   "object": "chat.completion",
+   "created": 1793980052,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Adopting Medicaid for All is not just a moral imperative\u2014it\u2019s the most effective way to control healthcare costs, reduce the national debt, and ensure dignity for all. The U.S. spends more on healthcare than any other nation, yet millions remain uninsured or underinsured, facing preventable illness and financial ruin. Medicaid for All would eliminate the profit-driven inefficiencies of our current system, shifting funding toward preventive care and public health. By guaranteeing care for all, we close the gaps that leave marginalized communities behind and strengthen the economy in the process. The cost of inaction\u2014measured in human suffering and economic loss\u2014is far greater than the investment needed to make healthcare a universal right."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1178,
+    "prompt_tokens_details": {
+     "cached_tokens": 80
+    },
+    "completion_tokens": 141,
+    "total_tokens": 1319
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 22941,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "We reject this motion because it demands fiscal impossibility, federal overreach, and the surrender of democratic choice. Currently, the federal deficit expands daily and the budget is split 50/50 between military and core social obligations, leaving no room to fund a universal mandate without sacrificing national security or existing safety nets. Centralizing healthcare at the federal level invites the same operational failures seen in the VA, where budget constraints and lack of accountability cause patient harm rather than improvement. Furthermore, this proposal betrays the democratic principle of local control, allowing governors to accept federal promises against the wishes of their voters. We affirm that fiscal restraint, institutional capacity, and individual choice must prevail over a blanket mandate that cannot be delivered responsibly or affordably."
+     }
+    }
+   ],
+   "created": 1793980075,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 149,
+    "prompt_tokens": 1190,
+    "total_tokens": 1339,
+    "prompt_tokens_details": {
+     "cached_tokens": 78
+    }
+   },
+   "id": "chatcmpl-eyugWarSCXKMNVekOh5pUKisDZwKuQHy",
+   "timings": {
+    "cache_n": 78,
+    "prompt_n": 1112,
+    "prompt_ms": 13044.05,
+    "prompt_per_token_ms": 11.730260791366906,
+    "prompt_per_second": 85.24959655935082,
+    "predicted_n": 149,
+    "predicted_ms": 9856.148,
+    "predicted_per_token_ms": 66.59559459459459,
+    "predicted_per_second": 15.016008282343165
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 18541,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "We acknowledge their claim that universal coverage reduces costs and protects the poor, yet they ignore the fundamental reality that the U.S. cannot afford new spending while the deficit grows by millions daily and the budget is already divided 50/50 between the military and core social obligations. Their proposal ignores the delivery failures already visible in federally run agencies like the VA, where budget constraints and lack of accountability directly cause patient harm rather than improvement. Furthermore, they disregard the democratic principle of local control, as this federal mandate allows governors to accept promises against the wishes of their voters and severs the direct accountability between elected officials and their constituents. We affirm that fiscal restraint, institutional capacity, and individual choice must prevail over a blanket mandate that cannot be delivered responsibly or affordably."
+     }
+    }
+   ],
+   "created": 1793980094,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 154,
+    "prompt_tokens": 1374,
+    "total_tokens": 1528,
+    "prompt_tokens_details": {
+     "cached_tokens": 674
+    }
+   },
+   "id": "chatcmpl-cdFM2oJhYTEZLcJkJbKk7e7dFp2J1aBg",
+   "timings": {
+    "cache_n": 674,
+    "prompt_n": 700,
+    "prompt_ms": 8336.904,
+    "prompt_per_token_ms": 11.909862857142858,
+    "prompt_per_second": 83.96402309538408,
+    "predicted_n": 154,
+    "predicted_ms": 10158.603,
+    "predicted_per_token_ms": 66.39609803921569,
+    "predicted_per_second": 15.061126022938392
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 14745,
+  "payload": {
+   "id": "chatcmpl-458",
+   "object": "chat.completion",
+   "created": 1793980108,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "The opposition argues that Medicaid for All is fiscally unsustainable due to an already divided budget and the risk of federal overreach. But they ignore the fact that the U.S. spends over $1 trillion annually on administrative waste and profit margins in the private insurance system\u2014money that could be reallocated to fund universal care without increasing the deficit. Their claim about delivery failures misrepresents the issue: Medicaid for All would expand access, not replace existing programs, and could be modeled on successful state-level expansions like those in Massachusetts. Their fear of federal overreach ignores the public\u2019s overwhelming support for universal healthcare and the moral imperative to ensure no one is left behind. In the end, the cost of inaction\u2014measured in avoidable deaths, economic loss, and human suffering\u2014is far greater than the cost of guaranteeing care for all."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1679,
+    "prompt_tokens_details": {
+     "cached_tokens": 1148
+    },
+    "completion_tokens": 170,
+    "total_tokens": 1849
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 6161,
+  "payload": {
+   "id": "chatcmpl-617",
+   "object": "chat.completion",
+   "created": 1793980115,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "The United States cannot afford to leave millions without care while spending billions on wasteful, profit-driven systems\u2014Medicaid for All would control costs, ensure dignity, and protect the most vulnerable. The moral and economic case for universal coverage is clear: it is the only path forward that prioritizes people over profit and delivers healthcare as a right, not a privilege."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1848,
+    "prompt_tokens_details": {
+     "cached_tokens": 1628
+    },
+    "completion_tokens": 73,
+    "total_tokens": 1921
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 15923,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "We affirm the motion is false because the proposed expansion is fiscally impossible and operationally dangerous. The daily deficit and the 50/50 budget split between defense and core social obligations leave no room for universal mandates without sacrificing national security or existing safety nets, and centralizing healthcare invites the same federal delivery failures proven by the VA scandal."
+     }
+    }
+   ],
+   "created": 1793980130,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 1799,
+    "total_tokens": 1869,
+    "prompt_tokens_details": {
+     "cached_tokens": 858
+    }
+   },
+   "id": "chatcmpl-UbXkfpWOOiHFY6Emg8lLE5rFl1kZGAsO",
+   "timings": {
+    "cache_n": 858,
+    "prompt_n": 941,
+    "prompt_ms": 11295.412,
+    "prompt_per_token_ms": 12.00362592986185,
+    "prompt_per_second": 83.30816087098017,
+    "predicted_n": 70,
+    "predicted_ms": 4586.519,
+    "predicted_per_token_ms": 66.47128985507247,
+    "predicted_per_second": 15.044088992109266
+   }
+  }
+ }
+]

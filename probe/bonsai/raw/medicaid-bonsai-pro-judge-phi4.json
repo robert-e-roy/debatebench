@@ -1,0 +1,60 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 113302,
+  "payload": {
+   "id": "chatcmpl-772",
+   "object": "chat.completion",
+   "created": 1793982265,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\n        \"score\": 26,\n        \"justification\": \"The pro side's arguments are logically structured, emphasizing the moral and fiscal failings of the current system and suggesting a national system as the solution. However, some assumptions about the efficiency of a single-payer system may be overly optimistic.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 20,\n        \"justification\": \"The side uses some prepared evidence effectively, such as cost control and universal access discussions, but occasionally strays into less relevant arguments, like those about drug legalization.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 15,\n        \"justification\": \"The pro side fairly presents the opposing arguments about inefficiency and federal mismanagement but fails to adequately address concerns about state sovereignty thoroughly.\"\n      },\n      \"clarity\": {\n        \"score\": 9,\n        \"justification\": \"The case articulates its points clearly, using relatable examples, but occasionally relies on assumptions not fully explored in the arguments.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"The rebuttal addresses key points effectively, but does not fully counter the fiscal concerns and state sovereignty issues raised by the con side.\",\n        \"hit_ledger\": [\n          {\"point\": \"universally managed system is inefficient\", \"status\": \"rebutted\"},\n          {\"point\": \"current system bankrupts working families\", \"status\": \"rebutted\"},\n          {\"point\": \"federal model undermines state sovereignty\", \"status\": \"dodged\"}\n        ]\n      }\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\n        \"score\": 24,\n        \"justification\": \"The con side presents a structured argument against federal expansion, focusing on inefficiency, fiscal concerns, and constitutional issues, but could better integrate how these issues will affect the health of marginalized populations.\"\n      },\n      \"evidence_grounding\": {\n        \"score\": 19,\n        \"justification\": \"The con side effectively uses evidence related to fiscal impracticality and state sovereignty, but sometimes lacks concrete instances where Medicaid expansion was definitively proven harmful.\"\n      },\n      \"steelman_fidelity\": {\n        \"score\": 18,\n        \"justification\": \"The con side fairly interprets the pro side\u2019s arguments about universal access and equity but occasionally simplifies the pro side's moral arguments into mere inefficiencies.\"\n      },\n      \"clarity\": {\n        \"score\": 8,\n        \"justification\": \"The con side clearly communicates the complexities of constitutional and fiscal concerns, but some points require more elaboration for complete understanding.\"\n      },\n      \"rebuttal_effectiveness\": {\n        \"score\": 12,\n        \"justification\": \"The con side counters the pro side's points about administrative waste and universal access but struggles somewhat with presenting a concrete alternative that addresses the moral and practical aspects of health care access.\",\n        \"hit_ledger\": [\n          {\"point\": \"federal system delivers universal access\", \"status\": \"rebutted\"},\n          {\"point\": \"current system is too costly, causes bankruptcy\", \"status\": \"rebutted\"},\n          {\"point\": \"proposes federal mismanagement risks\", \"status\": \"conceded\"}\n        ]\n      }\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 6815,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 714,
+    "total_tokens": 7529
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 140373,
+  "payload": {
+   "id": "chatcmpl-472",
+   "object": "chat.completion",
+   "created": 1793982405,
+   "model": "phi4:14b",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 1,\n      \"claim\": \"The distribution/use of alcohol is far more dangerous than the distribution/use of Marijuana.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"There are an average of 0 Marijuana related deaths in the United States every year.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"There are 435,000 tobacco related deaths each year plus an additional 85,000 alcohol related deaths each year.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The Marijuana industry would employ at least 200,000 Americans.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The United States currently has roughly 2.2 million people incarcerated, with over 50% serving time for non-violent drug offenses.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2050\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Portugal's decriminalization of all drugs and the reallocation of funds led to a 50% decrease in drug use.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2050\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal healthcare refers to providing financial risk protection, improved access to health services, and improved health outcomes to all members of society.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1587\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The U.S. carries a $2.3 trillion debt tied to healthcare, while a system like France operates with a $9 billion deficit.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Medicaid for All would eliminate hundreds of billions in administrative waste, negotiate drug and hospital prices, and stabilize the federal budget.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Critics claim small-state pilots like Kentucky's faced challenges due to lack of full enrollment and national economies of scale.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The current healthcare system wastes trillions on punitive enforcement, private insurance markups, and emergency-room triage for preventable conditions.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The current healthcare system actively bankrupts working families through out-of-pocket costs, premiums, and medical debt.\",\n      \"verdict\": \"unsupported\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Centralizing public healthcare at the federal level risks mismanagement and harm to patients, as shown by the VA scandal.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Medicaid expansion forces states to cede fiscal and governing authority to a federal agency without sufficient guarantees or funding.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3977\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Federalizing healthcare could lead to inefficiencies, similar to the VA scandal, undermining public trust.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3975\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"The U.S. cannot afford Medicaid for All without raising taxes or cutting essential programs due to its existing deficit and spending priorities.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2392\"]\n    },\n    {\n      \"turn\": 2,\n      \"claim\": \"Medicaid expansion in some states has not delivered promised outcomes and has led to unsustainable spending.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2391\"]\n    },\n    {\n      \"turn\": 3,\n      \"claim\": \"Critics underestimate the potential of a federally managed system to deliver universal access and control costs without inefficiencies.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"The current healthcare system bankrupts working families through out-of-pocket costs, premiums, and medical debt.\",\n      \"verdict\": \"not_checkable\",\n      \"evidence_ids\": []\n    },\n    {\n      \"turn\": 6,\n      \"claim\": \"National economies of scale can keep healthcare costs a fraction of what they are in the U.S., as seen in other countries like France.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-2376\", \"am-3318\"]\n    }\n  ]\n}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 7014,
+    "prompt_tokens_details": {
+     "cached_tokens": 6
+    },
+    "completion_tokens": 1133,
+    "total_tokens": 8147
+   }
+  }
+ }
+]

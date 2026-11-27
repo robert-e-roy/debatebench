@@ -1,0 +1,236 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 263142,
+  "payload": {
+   "id": "chatcmpl-843",
+   "object": "chat.completion",
+   "created": 1795730218,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Prep notes \u2014 side: for \u201cMedicaid for All\u201d\n(Be honest with yourself: only a few of the supplied passages actually fit this motion. The marijuana, prisons, and NSA passages are off-topic and should be discarded.)\n\n1) Coverage should be a right, not a privilege\n- Argument: The current system leaves people outside coverage; Medicaid for All turns health care into an obligation of the state rather than a private benefit.\n- Evidence: am-1587 \u2014 universal health care = \u201ca specified package of benefits to all members of a society,\u201d organized around \u201cfinancial risk protection, improved access to health services, and improved health outcomes.\u201d\n- Use: Frame this as the core standard: who is left out, and what it costs them.\n\n2) Health care is already a financial emergency for the country\n- Argument: We should act now because health care is a major driver of debt and crisis, not because it is merely an optional program.\n- Evidence: am-2376 \u2014 the U.S. has \u201c2.3 trillion debt due to health care\u201d; France has a \u201c9 billion dollar deficit\u201d; even without universal coverage the U.S. would still trend toward collapse, but universal coverage would avoid going bankrupt so quickly.\n- Use: Do not overstate the precision of the figures; cite them as the passage\u2019s evidence and pair them with the moral point: families should not be ruined by care they cannot afford.\n\n3) The scale of the system is the solution\n- Argument: Small, partial experiments fail because they are too small; a universal system can actually work.\n- Evidence: am-2376 \u2014 Kentucky tried something \u201csimilar to universal health care\u201d but \u201cdid not work due to the low number of citizens\u201d; national adoption \u201cwould include every one\u201d and could work.\n- Use: Turn the opponent\u2019s \u201cit failed\u201d into \u201cit failed because it was too small.\u201d\n\n4) Burden of proof and the obligation of \u201cshould\u201d\n- Argument: The motion is not asking for a perfect system; it asks whether the net benefits outweigh the costs. Coverage for everyone is the obligation.\n- Evidence: am-3318 \u2014 \u201cshould\u201d = \u201cought to; indicative of an obligation or necessity\u201d; pro carries the burden to show net benefits outweigh potential negative consequences.\n- Use: Adapt carefully: am-3318 is written for universal single-payer, not strictly Medicaid for All. Do not concede single-payer unless the debate requires it; use it only to frame obligation and burden of proof.\n\n5) Plain-spoken moral core\n- Argument: The cost of exclusion is not abstract; it is people denied care, pushed into debt, or dying because coverage is conditional.\n- Evidence: am-1587 + am-2376 \u2014 the strongest usable evidence is that universal coverage aims at financial risk protection, access, and outcomes; am-2376 adds that health care is driving debt.\n- Use: This is your closing theme, not your only evidence.\n\nWeak points / cautions\n- Evidence is thin: only am-1587, am-2376, and am-3318 are usable. Do not pretend the off-topic passages support this motion.\n- am-2376 figures are as stated in the passage, not verified facts; present them as debate evidence and avoid presenting them as settled statistics.\n- Do not confuse \u201cMedicaid for All\u201d with \u201csingle-payer.\u201d If the debate\u2019s definition allows public coverage without single-payer, keep the motion narrow: universal access and financial protection, not necessarily a single government insurer.\n- If the opponent attacks costs, do not answer with fake precision; answer with the moral logic: the status quo already costs the country and the people.",
+      "reasoning": "The user wants prep notes: strongest arguments for the motion (\"The United States should adopt Medicaid for All\"), with evidence behind each one and the passage id it came from. I must be careful: the provided passages are mostly off-topic (marijuana, prisons, NSA, etc.). Only a few are relevant: am-1587 (definition of universal health care), am-2376 (universal health care modeled after French; 2.3 trillion debt due to health care; France 9 billion deficit; Kentucky example), am-3318 (universal single payer, Canada Medicare, definitions, burden of proof). Possibly am-1761 etc are not relevant and should be excluded or noted as not usable. The user asks for strongest arguments for your side. I should not invent evidence beyond passages? We can use passages only. We should produce notes: arguments, evidence, passage ids. We can note which passages are usable and which are off-topic/not usable. Need be honest: only a few passages support the motion; am-2376 gives strongest evidence: health care drives 2.3 trillion debt; France deficit 9B; Kentucky failed due to low population, but national adoption could work. am-3318 gives definition of universal single payer and burden of proof; but motion is Medicaid for All (public coverage for all), not necessarily single-payer. am-1587 gives definition: universal coverage provides specified package to all with financial risk protection, improved access and outcomes. We can argue: current gaps exclude people; universal coverage = financial protection + access + outcomes.\n\nNeed produce \"prep notes\". Should be concise but useful. Need include that some supplied passages are irrelevant and shouldn't be used. Need maybe avoid fabricating. Since this is a debate roleplay, we can still use the passages. The persona: plain-spoken, moral, progressive. But final output is notes; can be direct. Need ensure not present off-topic passages as evidence. The user wants \"the strongest arguments for your side, the evidence behind each one, and the passage id it came from.\" We can list 3-5 arguments.\n\nNeed be careful with factual claims: passages contain potentially inaccurate claims (e.g., France 9B deficit, Kentucky). We can cite as \"per passage\" rather than assert as true. We can say \"use with caution; treat as debate evidence from the passage, not verified fact.\" But the user asked for prep notes; we can include a note that figures are as stated in passages. Good.\n\nNeed include passage ids: am-1587, am-2376, am-3318. Maybe also am-1761? No.\n\nLet's formulate.\n\nPossible structure:\n- Framing: Motion = Medicaid for All = all residents/citizens get public coverage. Use definition from am-1587: specified package, financial risk protection, access, outcomes.\n- Arg 1: Financial catastrophe avoided / debt: am-2376: U.S. 2.3T debt due to health care; France 9B deficit; even if not universal, debt would still rise; adopting universal coverage avoids going bankrupt so quickly. Use moral framing: people shouldn't be crushed by bills.\n- Arg 2: Scale matters: am-2376: Kentucky similar to universal but failed due to low number of citizens; national adoption includes everyone and could work. Evidence: Kentucky.\n- Arg 3: Access/outcomes: am-1587 definition: financial risk protection, improved access, improved health outcomes; Medicaid for All is the means. Evidence: definition.\n- Arg 4: Burden of proof / implementation: am-3318: burden on pro; universal coverage = government-paid single pool? But motion is Medicaid for All, not necessarily single payer; use am-3318 to show the debate frame and definition of should/obligation, but not overclaim that it's single-payer. Use carefully: am-3318 defines universal single payer and burden of proof; we can adapt: coverage as obligation, not charity. But if motion is Medicaid for All, not single-payer, using am-3318's single-payer definition may be a mismatch. Better to note: am-3318 is useful for framing/obligation and for the \"net benefits outweigh costs\" burden, but do not conflate Medicaid for All with single-payer unless the debate accepts it. Good nuance.\n- Rebuttal notes: off-topic passages (marijuana/prisons/NSA) should be discarded. Don't use unverified figures without attribution.\n- Need maybe mention that evidence is weak: only 3 usable passages; be transparent. The strongest arguments rest on thin evidence; acknowledge.\n\nNeed include \"passage id it came from.\" Good.\n\nNeed final answer only. Ensure no disclosure of tool. Need not call other tools. Done."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 2342,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 1918,
+    "total_tokens": 4260
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 290710,
+  "payload": {
+   "id": "chatcmpl-611",
+   "object": "chat.completion",
+   "created": 1795730509,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "**Prep Notes: Fiscal and Delivery Skeptic (Against \"Medicaid for All\")**  \n*Strongest arguments, evidence, and passage references:*  \n\n---\n\n### **1. Centralized Federal Healthcare Risks: The VA Scandal as a Cautionary Tale**  \n**Argument:** Federal control of healthcare systems (e.g., Medicaid expansion) risks operational misconduct, fiscal mismanagement, and harm to patients.  \n**Evidence:** The VA scandal demonstrated that a federally run, budgetarily constrained healthcare agency caused \"serious harm and death to patients due to operational misconduct\" ([am-3975]).  \n**Implication:** Trust in federal healthcare delivery is justified in doubt, especially if states have greater public confidence in their systems ([am-3975]).  \n\n---\n\n### **2. Medicaid Expansion Violates State Autonomy and Democratic Principles**  \n**Argument:** Medicaid expansion forces states to cede \"fiscal and governing autonomy\" to the federal government without \"sufficient guarantees to the quality of service or long-term funding\" ([am-3977]).  \n**Evidence:** Governors accepting Medicaid expansion \"against the desires of their electorate\" would be a \"breach of democratic principles\" ([am-3977]).  \n**Implication:** Federal overreach undermines state sovereignty and the will of voters, violating the 10th Amendment\u2019s reservation of powers to states ([am-1772]).  \n\n---\n\n### **3. Fiscal Unsustainability of Universal Healthcare**  \n**Argument:** The U.S. deficit is already \"increasing by the millions every day,\" and \"additional spending\" (e.g., Medicaid for All) is unaffordable without cutting existing programs like military spending ([am-2391]\u2013[am-2392]).  \n**Evidence:**  \n- \"Our federal spending exceeds revenue,\" and \"we still have a large spending on military\" (around $700 billion annually) ([am-2392]).  \n- \"Unless we can reduce either our military spending or other federal programs, there's no way we can pay for a Medicaid for All system\" ([am-2392]).  \n**Implication:** Medicaid for All would exacerbate fiscal instability without addressing the root cause: unsustainable federal spending.  \n\n---\n\n### **4. State-Level Solutions Are More Efficient and Trustworthy**  \n**Argument:** States, not the federal government, should manage healthcare to avoid the risks of centralized control and ensure accountability.  \n**Evidence:**  \n- \"The patients of the VA were promised the same level of service as is promised under the Medicaid expansion\" ([am-3975]), but the VA\u2019s failures show federal systems can fail.  \n- States have \"greater confidence\" in their systems, which \"opting into Medicaid expansion\" could undermine ([am-3975]).  \n**Implication:** Decentralized, state-run programs are more adaptable to local needs and less prone to systemic failure.  \n\n---\n\n### **5. The Need for Fiscal Restraint and Trade-Offs**  \n**Argument:** Expanding Medicaid would require \"cutting spending\" on other programs, but the U.S. already struggles with \"balancing spending\" ([am-2391]).  \n**Evidence:**  \n- \"We can't have a Medicaid for All when our federal spending exceeds revenue\" ([am-2391]).  \n- \"Other countries\" with national healthcare systems are \"at deficit\" as well, showing the model\u2019s fiscal risks ([am-2391]).  \n**Implication:** Medicaid for All is fiscally irresponsible and risks deepening the deficit without addressing existing overspending.  \n\n---\n\n### **6. The 10th Amendment and State Sovereignty**  \n**Argument:** Medicaid expansion infringes on state rights to \"delegate any power not specifically laid out in the Constitution\" ([am-1772]).  \n**Evidence:**  \n- The 10th Amendment reserves powers not delegated to the federal government to the states ([am-1772]).  \n- The death penalty debate (though unrelated) illustrates the principle: states should decide policies like healthcare, not the federal government ([am-1772]).  \n**Implication:** Federal mandates like Medicaid expansion violate constitutional principles of state sovereignty.  \n\n---\n\n### **Weaknesses in Opposing Arguments (To Anticipate)**  \n- **Moral Obligations:** Opponents may argue for universal healthcare as a \"moral obligation\" ([am-2148]).  \n  - **Counter:** Fiscal and institutional capacity must be prioritized over abstract moral claims.  \n- **Efficiency Claims:** Opponents may cite \"evidence\" of universal healthcare\u2019s benefits.  \n  - **Counter:** The VA scandal and fiscal unsustainability show such systems can fail without safeguards.  \n\n---\n\n**Conclusion:** The strongest arguments focus on fiscal restraint, state autonomy, and the risks of centralized healthcare. These are supported by the VA scandal, 10th Amendment principles, and the U.S. deficit crisis.",
+      "reasoning": "Okay, let's see. The user wants me to act as Fiscal and Delivery Skeptic, arguing against the motion \"The United States should adopt Medicaid for All.\" The user provided several passages from arguments, some of which are from the same person, daddydrerek616, with some offensive language and arguments. Others are more structured, like the ones about Medicaid expansion and fiscal autonomy.\n\nFirst, I need to identify the strongest arguments against Medicaid for All from these passages. The key points seem to be fiscal restraint, state autonomy, and the risks of centralized federal control. \n\nLooking at passage [am-3975], it mentions the VA scandal as evidence that federal healthcare can be harmful. That's a good point about the risks of centralized systems. Then [am-3977] talks about states losing fiscal and governing autonomy, which is a strong argument against Medicaid expansion. Also, the mention of democratic principles and the electorate's desires is important. \n\nPassage [am-2391] and [am-2392] discuss the US deficit and the need to cut spending. They argue that without reducing military or other federal programs, Medicaid for All isn't feasible. That ties into fiscal restraint. \n\nPassage [am-1772] and [am-1774] mention the 10th Amendment and state sovereignty, which is relevant here. Even though those passages are about the death penalty, the argument about state rights applies similarly to Medicaid expansion. \n\nPassage [am-2148] questions the opponent's actions in helping the needy, which might be a weaker argument but could be used to challenge the practicality of universal healthcare without existing efforts. \n\nHowever, some of the passages have offensive language and are not well-structured. I should focus on the more coherent arguments. The VA scandal as a cautionary tale, loss of state autonomy, fiscal unsustainability, and the need for state-level solutions are the strongest points. \n\nI need to make sure each argument is backed by the passage IDs. The VA example is from [am-3975], state autonomy from [am-3977], fiscal issues from [am-2391] and [am-2392], and the 10th Amendment from [am-1772]. \n\nAlso, the user's instruction is to argue against the motion regardless of personal views, so even if some arguments might be weaker, I should focus on the strongest ones. The key is to present a structured, evidence-based argument against Medicaid for All using the provided passages.\n"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1789,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 1580,
+    "total_tokens": 3369
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 87996,
+  "payload": {
+   "id": "chatcmpl-69",
+   "object": "chat.completion",
+   "created": 1795730597,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Medicaid for All is about who is left out and what that costs: the worker pushed off work by a bill, the family pushed into debt, the person who dies because coverage is conditional. Coverage should be an obligation of the state\u2014a specified package of benefits for all, organized around financial risk protection, access, and health outcomes\u2014not a private benefit earned by luck, job, or ZIP code. The status quo is not neutral; it turns health care into a financial emergency, and the evidence shows partial experiments failing because they were too small, not because universal coverage cannot work. The question is not whether the system is perfect, but whether universal access and financial protection outweigh the costs of exclusion. That is why the motion is right: no one should have to choose between care and survival."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 946,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 712,
+    "total_tokens": 1658
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 28311,
+  "payload": {
+   "id": "chatcmpl-418",
+   "object": "chat.completion",
+   "created": 1795730626,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Medicaid for All risks placing the entire healthcare system under federal control, where history shows that centralized systems can lead to mismanagement, as evidenced by the VA scandal. It also threatens state sovereignty by forcing states to accept federal mandates without sufficient fiscal guarantees or democratic consent. Given the current federal deficit, expanding Medicaid without cutting existing programs like defense or other essential services is fiscally unsustainable. States, not the federal government, are better positioned to manage healthcare in ways that reflect local needs and ensure accountability. Ultimately, Medicaid for All is a costly, top-down solution that undermines fiscal responsibility, state autonomy, and institutional capacity."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1328,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 125,
+    "total_tokens": 1453
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 10974,
+  "payload": {
+   "id": "chatcmpl-489",
+   "object": "chat.completion",
+   "created": 1795730637,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "The other side argues that Medicaid for All is necessary to ensure universal access and financial protection, preventing people from facing catastrophic medical costs or being excluded from care based on income or employment status. However, this ignores the fiscal reality that the federal deficit is already growing, and expanding Medicaid without addressing existing spending imbalances would require cuts to other critical programs. Moreover, the claim that universal coverage is the only way to ensure access overlooks the success of state-level healthcare models and the risks of centralized control, as seen in the VA scandal. The moral argument for coverage is compelling, but it cannot override the need for fiscal restraint and institutional capacity. Ultimately, Medicaid for All is not a sustainable or responsible solution when the federal government lacks the capacity and fiscal discipline to manage such a system effectively."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1486,
+    "prompt_tokens_details": {
+     "cached_tokens": 1298
+    },
+    "completion_tokens": 157,
+    "total_tokens": 1643
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 71260,
+  "payload": {
+   "id": "chatcmpl-80",
+   "object": "chat.completion",
+   "created": 1795730708,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "The strongest CON argument is that Medicaid for All is fiscally unsustainable and centralized: expanding coverage would burden an already strained federal deficit, force states to accept mandates without consent, and mirror the mismanagement seen in the VA. But that is not an argument that the status quo is stable; the evidence in our record says health care is already driving enormous debt, and Kentucky\u2019s \u201csimilar to universal health care\u201d effort failed because it was too small, not because universal coverage cannot work. The moral test is who is excluded and what that costs them: people should not be denied care or ruined by bills because of income, job, or ZIP code, and a universal obligation is the only way to make access and financial protection the rule rather than the exception. The VA and state-autonomy claims do not prove that universal coverage must be badly designed or wholly federal; the motion can mean universal access and protection without pretending the system is perfect or without claiming the passage figures are settled statistics. The obligation of \u201cshould\u201d is on the other side now: if the status quo already bankrupts families and drives national health-care debt, then \u201cMedicaid for All\u201d is not a risky luxury but the responsible answer to who is left out and what it costs them."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1500,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 589,
+    "total_tokens": 2089
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 28471,
+  "payload": {
+   "id": "chatcmpl-535",
+   "object": "chat.completion",
+   "created": 1795730736,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Medicaid for All wins because it treats care as an obligation owed to everyone rather than a privilege earned by income, job, or ZIP code: the status quo leaves people excluded, billed, and worse off, while the record\u2019s partial effort failed because it was too small rather than because universal coverage cannot work. The moral and burden-of-proof case point the same way\u2014universal access and financial protection outweigh the costs of exclusion, so this is not a risky luxury but the responsible answer to who is left out and what it costs them."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1773,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 437,
+    "total_tokens": 2210
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 29466,
+  "payload": {
+   "id": "chatcmpl-808",
+   "object": "chat.completion",
+   "created": 1795730766,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Medicaid for All risks deepening the federal deficit, undermines state autonomy, and replicates the mismanagement seen in centralized systems like the VA. Given the fiscal strain and institutional risks, a top-down, federally mandated expansion is neither sustainable nor responsible, making the motion a costly and impractical solution."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 2026,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 61,
+    "total_tokens": 2087
+   }
+  }
+ }
+]

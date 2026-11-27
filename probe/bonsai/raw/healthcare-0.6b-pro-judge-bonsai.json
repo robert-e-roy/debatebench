@@ -1,0 +1,82 @@
+[
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 127132,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"sides\": [\n    {\n      \"side_index\": 0,\n      \"argument_quality\": {\"score\": 22, \"justification\": \"The pro side presents a coherent argument linking universal coverage to reduced administrative burden and improved health outcomes through centralized systems. However, it occasionally conflates different models (e.g., single-payer vs. subsidized universal coverage) and underdeveloped the economic impact of potential job losses in the insurance sector.\"},\n      \"evidence_grounding\": {\"score\": 18, \"justification\": \"The pro side traces claims to its evidence, such as the national database and cost-driven model. However, some arguments about privacy concerns and employer benefits are not clearly tied to specific passages, leading to weak grounding for these points.\"},\n      \"steelman_fidelity\": {\"score\": 14, \"justification\": \"The pro side acknowledges fiscal costs and privacy issues but does not fully engage with the CON side\u2019s strongest arguments, particularly regarding government inefficiency, loss of competition, and job losses in the insurance industry.\"},\n      \"clarity\": {\"score\": 7, \"justification\": \"The pro side\u2019s argument is generally clear but occasionally lacks precision in defining the proposed model, making it harder to follow the logical flow of how universal coverage would be implemented and funded.\"},\n      \"rebuttal_effectiveness\": {\"score\": 12, \"justification\": \"The pro side responds to the CON side\u2019s claims about fiscal costs and job losses but does not fully rebut the CON side\u2019s arguments about government inefficiency and the loss of innovation. The rebuttal is somewhat generic and fails to address the specific points raised by the CON side.\", \"hit_ledger\": [\n        {\"point\": \"Government inefficiency and loss of competition\", \"status\": \"rebutted\"},\n        {\"point\": \"Exorbitant tax burden on citizens\", \"status\": \"rebutted\"},\n        {\"point\": \"Economic disruption and job losses\", \"status\": \"rebutted\"},\n        {\"point\": \"Overwhelmed healthcare providers and degraded care\", \"status\": \"rebutted\"},\n        {\"point\": \"Fiscal responsibility and existing debt\", \"status\": \"rebutted\"}\n      ]}\n    },\n    {\n      \"side_index\": 1,\n      \"argument_quality\": {\"score\": 24, \"justification\": \"The CON side presents a well-reasoned argument against universal healthcare, focusing on government inefficiency, loss of competition, and fiscal unsustainability. The arguments are logically connected and effectively address the core issues raised by the pro side.\"},\n      \"evidence_grounding\": {\"score\": 22, \"justification\": \"The CON side traces its claims to specific evidence, such as the tax burden and job losses in the insurance industry. The evidence is relevant and supports the arguments effectively.\"},\n      \"steelman_fidelity\": {\"score\": 16, \"justification\": \"The CON side accurately states the pro side\u2019s strongest arguments, including the benefits of universal coverage and the potential for cost control. However, it could have engaged more deeply with the pro side\u2019s claims about dignity and progressive progress.\"},\n      \"clarity\": {\"score\": 8, \"justification\": \"The CON side\u2019s argument is clear and well-structured, making it easy to follow the logical flow of the arguments against universal healthcare.\"},\n      \"rebuttal_effectiveness\": {\"score\": 14, \"justification\": \"The CON side effectively rebuts the pro side\u2019s claims about cost-control and dignity by highlighting systemic inefficiencies and economic costs. The rebuttal is direct and addresses the core issues raised by the pro side, though it could have engaged more deeply with the pro side\u2019s claims about dignity and progressive progress.\",\"hit_ledger\": [\n        {\"point\": \"Centralized national database for doctors\", \"status\": \"rebutted\"},\n        {\"point\": \"Cost-driven system\", \"status\": \"rebutted\"},\n        {\"point\": \"Privacy concerns\", \"status\": \"rebutted\"},\n        {\"point\": \"Dignity and progressive progress\", \"status\": \"rebutted\"}\n      ]}\n    }\n  ]\n}"
+     }
+    }
+   ],
+   "created": 1793985599,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 896,
+    "prompt_tokens": 5563,
+    "total_tokens": 6459,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "id": "chatcmpl-cLEni14FWSXBaKMjXtX5ksCxuOcW09c3",
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 5563,
+    "prompt_ms": 65459.571,
+    "prompt_per_token_ms": 11.766955060219306,
+    "prompt_per_second": 84.98375279605789,
+    "predicted_n": 896,
+    "predicted_ms": 61644.169,
+    "predicted_per_token_ms": 68.87616648044693,
+    "predicted_per_second": 14.518810367936016
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:8090/v1/chat/completions",
+  "latency_ms": 150650,
+  "payload": {
+   "choices": [
+    {
+     "finish_reason": "stop",
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\n  \"claims\": [\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal health care would help small businesses provide full insurances for its employers.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"A centralized national database would allow doctors to better track an individual's past medical history.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4723\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Centralized national database would allow better data analysis that could possibly lead to medical advances.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-1839\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal health care is a system that provides quality medical services to all citizens.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4728\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Health costs are rising and people have health care bills larger than their mortgage.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4728\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"In countries such as Australia and Canada, the government pays for health care provided by private companies.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4728\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Government-controlled health care would lead to a decrease in patient flexibility.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4684\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The universal system in Canada forces patients to wait over 6 months for a routine pap smear.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4728\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Malpractice lawsuit costs could further explode since universal care may expose the government to legal liability.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4711\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"A long, painful transition would have to take place involving lost insurance industry jobs, business closures, and new patient record creation.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4709\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"A single-payer health plan would eliminate the option to maintain medical privacy.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4711\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"The number of uninsured citizens has grown to over 40 million.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Health care premiums continue to grow at several times the rate of inflation.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-4715\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal health care is a system that provides coverage to all of its citizens.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3743\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal health care reduces costs via decreased emergency procedures.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3020\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"No industrialized nation except for us lacks some sort of universal health care system.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3325\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"No industrialized nation in the world spends more of its GDP per capita on health care than we do.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3325\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal health care is not actually 'free'.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3910\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal health care is the right to health care.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3910\"]\n    },\n    {\n      \"turn\": 1,\n      \"claim\": \"Universal health care provides coverage to all of its citizens.\",\n      \"verdict\": \"supported\",\n      \"evidence_ids\": [\"am-3743\"]\n    }\n  ]\n}"
+     }
+    }
+   ],
+   "created": 1793985749,
+   "model": "bonsai-27b-q1",
+   "system_fingerprint": "b10566-bb4caa754",
+   "object": "chat.completion",
+   "usage": {
+    "completion_tokens": 1202,
+    "prompt_tokens": 5793,
+    "total_tokens": 6995,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "id": "chatcmpl-t9GBUSZErbKaiGlXKW66JgNInBj5D2Bx",
+   "timings": {
+    "cache_n": 0,
+    "prompt_n": 5793,
+    "prompt_ms": 68141.161,
+    "prompt_per_token_ms": 11.76267236319696,
+    "prompt_per_second": 85.01469471587079,
+    "predicted_n": 1202,
+    "predicted_ms": 82483.358,
+    "predicted_per_token_ms": 68.67889925062447,
+    "predicted_per_second": 14.560512921891469
+   }
+  }
+ }
+]

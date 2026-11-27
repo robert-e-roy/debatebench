@@ -1,0 +1,16 @@
+judge: judging 8 turns on qwen3:8b: "Government should provide universal health care."
+judge: side 0 (pro): 93 of 100
+judge:     argument_quality: 28 of 30
+judge:     evidence_grounding: 24 of 25
+judge:     steelman_fidelity: 19 of 20
+judge:     rebuttal_effectiveness: 13 of 15
+judge:     clarity: 9 of 10
+judge: side 1 (con): 89 of 100
+judge:     argument_quality: 27 of 30
+judge:     evidence_grounding: 23 of 25
+judge:     steelman_fidelity: 17 of 20
+judge:     rebuttal_effectiveness: 14 of 15
+judge:     clarity: 8 of 10
+judge: pro wins (total)
+judge: fact-check: 10 claims — 10 supported
+judge: wrote the score file to ~/debates/bonsai/healthcare-bonsai-pro/scores-q8.json

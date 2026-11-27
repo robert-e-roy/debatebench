@@ -1,0 +1,236 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 138323,
+  "payload": {
+   "id": "chatcmpl-541",
+   "object": "chat.completion",
+   "created": 1795731460,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Prep notes \u2014 motion: **\u201cCan morality exist without religion?\u201d** (argue yes)\n\n**Use / strongest case**\n\n1. **Morality grows from cooperation, not revelation.**\n   - Evidence: cooperation/tribal origins; morality is \u201ca system of mutual reliance\u201d; species needed cooperation, so the groundwork for morality was laid by survival/cooperation, not by a deity.\n   - Passage: **am-208**\n\n2. **Morality is a human/social construct, not a gift of faith.**\n   - Evidence: many atheists are generous, kind, noble, moral; many religious people are morally corrupt; religious doctrines are often outdated/irrelevant; religion is not the sole provider of morality.\n   - Passage: **am-209**\n\n3. **Hitchens challenge: ethical action does not require belief.**\n   - Evidence: name an ethical statement or action by a believer that a non-believer could not make/perform; no tenable answer given; believers can still do violent/destructive acts; without religion: less inhibition of stem-cell research, no intelligent-design in schools, no Catholic contraception condemnation.\n   - Passage: **am-207**\n\n4. **Religious moral systems often impede moral and scientific progress.**\n   - Evidence: Bible/Christianity linked to slavery, sexism, racism, genocide; people still abide by sickening codes; Christianity is not peace-loving; Catholic contraception condemnation; stem-cell inhibition; intelligent-design movement; religion creates ideology that impedes human rights.\n   - Passages: **am-670**, **am-207**, **am-285**\n\n5. **Human intelligence produces \u201cGod-like\u201d results without God.**\n   - Evidence: Edison/Wright and inventors made things once believed God-like; electricity and planetary-orbit algorithm show human ingenuity; atoms/DNA are not proof of God; religion arises to justify what we don\u2019t know; limitations of human intelligence are relative.\n   - Passages: **am-285**, **am-341** (supporting, not central)\n\n6. **Anticipated objection to rebut: \u201cGod is needed for objective moral truth.\u201d**\n   - Evidence/rebuttal: objectivity can be grounded in reasoned, impartial concern for human flourishing rather than supernatural authority; atheists can be moral; morality is not the result of religious faith.\n   - Passages: **am-209**, **am-208**, **am-207**\n   - Against **am-1089**: treat as opponent\u2019s best case \u2014 \u201cGod necessary for objective truths like logic and morality.\u201d Do not adopt it; answer that objective morality does not require a supernatural source.\n\n**Weak / off-topic \u2014 do not lead with**\n- **am-1027**: mostly about belief conversion/identity; not a strong morality argument.\n- **am-1029**: leans toward religion/tradition; weak for the motion.\n- **am-4546**: filter bubbles/bias; off-motion.\n- **am-341**: useful for \u201cscience explains gaps, not God,\u201d but weaker than the cooperation/social-construct/Hitchens cases.\n\n**Core closing line:** Morality needs people who care, reasons to care, and communities that cooperate \u2014 not a deity. Religion may sometimes supply rituals or slogans, but it is neither necessary for nor the best guarantee of moral life.",
+      "reasoning": "The user wants prep notes for me as Secular Ethicist, arguing FOR the motion: \"Can morality exist without religion?\" I need to read the passages labeled args-me (these are my side's arguments? Actually \"args-me\" likely means arguments for me/my side). Wait, some passages seem to be arguments against religion (am-208, 209, 207, 670, 285, 341) and some seem to be pro-religion or neutral (am-1027, 1029, 1089, 4546). The label \"args-me\" means these are arguments I (the debater) am supposed to use? Hmm. Actually in debate prep tasks, \"args-me\" may denote arguments for my side. But some passages are anti-religious and some are pro. Let me parse.\n\nThe motion: Can morality exist without religion? I argue for the motion, whatever my view. So I need strongest arguments FOR morality existing without religion.\n\nPassages:\n- am-208: Morality as instinct derived from tribal origins; mutual reliance; religion not needed for morality. Also points about evolution/science vs intelligent design. Strong for motion.\n- am-209: Religion not sole provider of morality; morality is social construct, not result of religious faith; many atheists moral, many religious corrupt. Strong for motion.\n- am-207: Hitchens challenge: name an ethical statement/action by believer that could not be made/performed by non-believer. Without religion: peace, no stem cell research inhibition, no intelligent design, no Catholic contraception condemnation. Strong for motion.\n- am-1027: Seems about changing religion; not really for morality without religion. Weak/off-topic.\n- am-1029: Disclaimer not real beliefs; says can't walk out of religious beliefs; Renaissance etc. This sounds pro-religion (art from religious artists). Weak for motion; likely not use or use to refute.\n- am-670: Christianity not peaceful; Bible supports slavery/sexism/racism/genocide; people still abide. Strong for motion (religion can inhibit moral progress).\n- am-1089: God necessary for objective truths like logic/morality. This is AGAINST motion (pro-religion). Do not use as own argument; use as opponent's argument to refute.\n- am-4546: Filter bubbles/bias; off-topic. Not use.\n- am-285: Religion creates ideology impeding human rights; science advances beyond God; we create idea of religion; human intelligence relative. Strong for motion.\n- am-341: personal experience; DNA/atom existence not proof of god; religion came to justify unknowns; criticizes biblical rhetoric. Somewhat for motion (epistemic humility/science), but weaker on morality specifically.\n\nNeed write prep notes: strongest arguments for side, evidence behind each, passage id. Notes are private. Need be careful: The user wants me to write prep notes, not final debate speech. We should include strongest arguments, evidence, passage ids. We can also include anticipated objections and rebuttals maybe. Need not include too much. We should be honest: not all args-me passages support the motion; filter them.\n\nNeed ensure we don't fabricate evidence beyond passages. We can cite the passages and known philosophical positions (secular humanism) but maybe keep evidence from passages. The user specifically asks \"the evidence behind each one, and the passage id it came from.\" So structure: Argument; Evidence; Source passage.\n\nNeed maybe include Hitchens quote, social construct, tribal instinct, critique of religious moral codes, science vs religion. Also address 1089 (objective morality) as the main objection: God necessary for objective moral truths. Since my side is \"morality can exist without religion,\" I should include a rebuttal note: objective morality doesn't require supernatural source; moral truths can be grounded in human well-being, reason, impartial concern, social contract. But careful not to overclaim. I can include as \"anticipated objection/rebuttal\" using am-209 (social construct), am-208 (instinct/mutual reliance), am-207 (Hitchens), am-285 (science/human intelligence). \n\nNeed note that am-1029/1027/4546/341 are weak or off-motion and shouldn't be used as primary. Actually am-341 is relevant to science/religion but is more about religion validity than morality. Use as supporting.\n\nNeed be careful about the debate context: The system says \"You argue for the motion, whatever your own view.\" So I should argue for \"Can morality exist without religion?\" That is affirmative: yes.\n\nNeed produce final only. Could include a brief \"how to use\" and \"don't use\" list. Good.\n\nNeed mention that some args-me passages are actually against motion (1089) and should be treated as opponent's best case, not my evidence. Since notes are private, that's fine.\n\nNeed no citations beyond passage ids and maybe philosophical anchors. Avoid fabricating specific biblical verses? am-670 cites \"I don't not come with peace...\" which is odd (maybe misquote). Don't overstate; use as quoted by passage.\n\nNeed final in a clear prep-note format.\n\nLet's draft concise but thorough.\n\nNeed maybe include strongest 5 arguments:\n1. Morality arises from cooperation/tribal origins, not revelation (am-208). Evidence: mutual reliance; species needed cooperation; morality is system of mutual reliance.\n2. Morality is social/human construct, not faith (am-209). Evidence: many atheists generous/kind/noble; many religious corrupt; religion not sole provider; most doctrines outdated/irrelevant.\n3. Hitchens challenge / non-believers can perform all ethical acts (am-207). Evidence: challenge to name ethical statement/action by believer impossible for non-believer; counterexamples of violence in religion; without religion peace/progress (stem cell, intelligent design, contraception).\n4. Religious moral codes often inhibit progress and are harmful (am-670, am-207, am-285). Evidence: Bible/Christianity supports slavery/sexism/racism/genocide; people still abide; not peaceful; Catholic contraception; intelligent design; stem cell inhibition; religion creates ideology impeding human rights.\n5. Science/human intelligence demonstrates moral progress without divine fiat (am-285, am-341). Evidence: inventors (Edison/Wright) made things once God-like; electricity/algorithms; atoms/DNA not proof of God; religion explains gaps; atheists' generosity.\n6. Anticipated objection: objective morality needs God (am-1089). Rebuttal: objectivity can come from reasoned agreement/impartial consideration, not supernatural authority; am-209 social construct and am-208 mutual reliance.\n\nNeed mention weak/off-topic: am-1027, am-1029, am-4546, am-341 (limited). Maybe include am-341 as supporting epistemic argument but not central.\n\nNeed be careful: The user asked for \"strongest arguments for your side, the evidence behind each one, and the passage id it came from.\" So final should be notes, maybe with bullet list. Good.\n\nLet's craft with headings. Ensure not too verbose but enough.\n\nNeed include \"Do not use\" list because private prep notes. Fine.\n\nNo need to mention being Secular Ethicist beyond maybe.\n\nProceed final."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 2404,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 2528,
+    "total_tokens": 4932
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 152319,
+  "payload": {
+   "id": "chatcmpl-773",
+   "object": "chat.completion",
+   "created": 1795731612,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "**Prep Notes: Arguments Against \"Can Morality Exist Without Religion?\"**  \n*(Strongest arguments, evidence, and passage IDs)*  \n\n---\n\n### **1. Morality Requires Objective Grounding (am-473)**  \n**Argument**: Morality is not subjective. If it were, it would lead to the nonexistence of true morality. Rights must be based on an *objective* foundation (e.g., absolute morality), not social contracts or secular frameworks.  \n**Evidence**:  \n- The passage explicitly rejects the idea of morality as \"right plus intent\" because this framework relies on subjective \"rights\" that only exist within social contracts or religion.  \n- It asserts that *true rights* cannot exist without an absolute, transcendent grounding.  \n**Conclusion**: Without religion or a transcendent source, morality collapses into relativism, which undermines its objective existence.  \n\n---\n\n### **2. Societal Function Depends on Moral Structure (am-245, am-250)**  \n**Argument**: Societies cannot exist without an established moral order. Even if rules change, *universal order* (implied as transcendent or religiously grounded) is necessary for survival and progress.  \n**Evidence**:  \n- am-245: \"A society without morality... would lead to disorder and collapse.\"  \n- am-250: \"Every society must have an understanding of right and wrong to avoid self-destruction.\"  \n**Conclusion**: The necessity of moral structure implies a *universal* or *transcendent* source (e.g., religion) to anchor these rules, as secular relativism would fail to unify societies.  \n\n---\n\n### **3. Morality Is Objectively Real and Grounded in Natural Laws or God (am-416)**  \n**Argument**: Morality is objectively real and necessary for civilization. It may be rooted in natural laws (e.g., physics, biology) or a divine source (God).  \n**Evidence**:  \n- \"Morality is objectively existent... Whether [it] was created by God or exists alongside the laws of physics... is up for debate.\"  \n**Conclusion**: The existence of objective morality does not require religion *exclusively*, but the argument implies that *without* a transcendent grounding (like religion), morality\u2019s objectivity is unproven.  \n\n---\n\n### **4. Religion Provides Moral Frameworks and Safety (am-671)**  \n**Argument**: Certain religions (e.g., Christianity) are necessary for moral stability and societal safety. Without them, the world would be \"worse\" due to chaos and sin.  \n**Evidence**:  \n- \"Without Christianity... everyone would be in Hell.\"  \n- Religions are presented as \"safe\" and essential for moral guidance, contrasting with secular alternatives (e.g., drugs, crime).  \n**Conclusion**: Religion is not only compatible with morality but *necessary* to prevent moral decay and ensure societal cohesion.  \n\n---\n\n### **5. Morality and Free Will Are Tied to Religious Knowledge (am-714)**  \n**Argument**: True morality arises from *knowledge* (implied as divine or transcendent). Unbelievers lack this \"true knowledge,\" weakening their moral agency.  \n**Evidence**:  \n- \"Those with TRUE knowledge have morality.\"  \n- \"How can we be void of free will when we know the true consequences of our actions?\"  \n**Conclusion**: Religion provides the *framework* for moral knowledge and free will, making it indispensable for a coherent moral system.  \n\n---\n\n### **6. Moral Relativism Fails to Explain Societal Progress (am-247)**  \n**Argument**: While moral relativism allows societies to adapt, it ignores the *universal* need for moral structure to avoid collapse.  \n**Evidence**:  \n- \"Moral relativism is true... but we must recognize changes to embrace humanity.\"  \n**Conclusion**: Even if morality evolves, its *existence* depends on a transcendent or universal grounding (e.g., religion) to prevent moral anarchy.  \n\n---\n\n### **Key Takeaway**  \nThe strongest arguments center on the **necessity of objective grounding** (am-473, am-416) and the **societal role of religion** (am-671) in establishing morality. While secular frameworks may *accommodate* morality, the arguments here emphasize that *without* religion, morality becomes subjective, unstable, or unproven.",
+      "reasoning": "Okay, so I need to prepare notes for the debate on the motion \"Can morality exist without religion?\" arguing against the motion. The user provided several passages from their previous arguments, and I need to extract the strongest arguments from those passages, along with the evidence and passage IDs.\n\nFirst, I'll go through each passage and identify key points that support the idea that morality requires religion or transcendent grounding. Let me start with passage am-473. The user there talks about morality being objective and that rights must be based on something objective, not just social contracts or religion. Wait, but that seems to argue against the motion, right? Wait, no, the user is saying that morality can't be subjective without leading to the nonexistence of true morality. They mention that rights exist outside social contracts or religion, but they argue that if rights exist, they must be based on absolute morality. Hmm, maybe this is a bit confusing. Maybe the user is trying to say that without an absolute moral grounding (which could be religious), rights wouldn't exist. So that could be a point against the motion.\n\nLooking at am-245: The user says that societies can't exist without morality, which is established by universal rules. They argue that even if rules change, universal order must be present. This supports the idea that morality is necessary for society, and that this morality is grounded in something universal, maybe religion. But the passage doesn't explicitly mention religion, so maybe that's a stretch. However, the user's argument here is that morality is necessary for society, which ties into the need for a transcendent grounding.\n\nam-250 is similar to am-245. The user states that societies need rules and understanding of right and wrong to function. Again, this is about the necessity of morality for societal function, but the grounding isn't explicitly religious. However, the user is a moral absolutist, which might imply a transcendent source.\n\nam-416: Here, the user argues that morality is objectively existent and that without it, a society can't function. They mention that morality could be created by God or exist alongside natural laws. This directly ties religion (God) to the existence of morality, supporting the motion's negation.\n\nam-671: This passage is a bit confusing. The user says that some religions are dangerous but others, like Christianity, are necessary for salvation. They argue that without religion, the world would be worse. This is a direct argument that religion is necessary for morality, hence supporting the negation of the motion.\n\nam-714: The user here talks about morality being tied to true knowledge and that unbelievers might have different views. They also mention free will and the role of religion in moral choices. This could be used to argue that religion provides the framework for moral knowledge and free will, thus being necessary for morality.\n\nam-135: This passage is from an atheist perspective, arguing that religions are baseless. However, the user is the one arguing against the motion, so maybe this isn't useful here. The user is countering the opponent's points, but since the user is on the side that morality needs religion, this might not be relevant. Maybe not.\n\nam-247: The user discusses moral relativism and societal progression. They argue that even though moral structures change, they still exist. This could be a point against the motion, but it's more about relativism. However, the user's argument is that morality is necessary, which could tie into the need for a transcendent grounding.\n\nam-325: The user questions the existence of God and the need for proof. This is more of a counter to the opponent's arguments, but it's not directly supporting the motion's negation. Maybe not useful here.\n\nam-471: The user is critiquing the opponent's argument, but it's more about the complexity of morality. Not sure how this ties into the need for religion.\n\nSo, the strongest arguments from the passages are:\n\n1. From am-416: Morality is objectively existent and necessary for society, possibly grounded in God or natural laws. This supports the idea that religion (God) is a possible source of objective morality.\n\n2. From am-671: Religions (like Christianity) are necessary for morality and societal safety. This is a direct argument that religion is needed for morality.\n\n3. From am-245 and am-250: Societies need morality to function, implying that there's a universal order or grounding, which could be religious.\n\n4. From am-473: Morality can't be subjective; it requires objective grounding (which could be religious).\n\n5. From am-714: Morality is tied to true knowledge and religion provides that framework, thus being necessary for morality.\n\nI need to make sure each of these points is backed by the passage and that the evidence is clear. Also, note that some passages might be more about the necessity of morality for society rather than explicitly linking it to religion. However, the user's overall stance as a traditionalist and moral realist would tie that necessity to a transcendent grounding (religion).\n"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1987,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 1999,
+    "total_tokens": 3986
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 68927,
+  "payload": {
+   "id": "chatcmpl-182",
+   "object": "chat.completion",
+   "created": 1795731681,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Yes\u2014morality can exist without religion, because it grows from cooperation, empathy, and shared human interest rather than from revelation or divine command. Human beings needed trust, fairness, and mutual aid long before creeds; cooperation is the practical foundation of moral rules, not a supplement supplied by God. The evidence is plain: many nonbelievers are generous, just, and disciplined, while many religious people are corrupt\u2014so religion is neither necessary nor sufficient for morality. Hitchens\u2019s challenge settles the core point: no ethical action is only available to the faithful, and believers can perform as violent, exclusionary, or callous as anyone else. Morality becomes objective not by borrowing authority from a deity but by offering reasoned, impartial reasons for caring about human flourishing\u2014so religion may supply slogans or rituals, but it is neither the source nor the best guardian of moral life."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 926,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 526,
+    "total_tokens": 1452
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 26483,
+  "payload": {
+   "id": "chatcmpl-807",
+   "object": "chat.completion",
+   "created": 1795731708,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Morality cannot exist without religion because it requires an objective, transcendent foundation that only religion can provide. Without a divine or absolute source, morality becomes purely subjective, relativistic, and unstable. History and human experience show that societies grounded in secular morality often descend into chaos, as seen in the moral failures of atheistic regimes. Religion offers the necessary structure, guidance, and universal principles that sustain ethical behavior and social cohesion. In the absence of religious truth, morality loses its grounding and becomes a mere construct of human preference."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1232,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 106,
+    "total_tokens": 1338
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 9519,
+  "payload": {
+   "id": "chatcmpl-799",
+   "object": "chat.completion",
+   "created": 1795731717,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "The PRO argues that morality can exist without religion because it arises from human empathy, cooperation, and shared interest, not divine command. This perspective assumes that objective morality can be grounded in human reason and experience alone. However, this fails to address the fundamental need for an *objective* and *transcendent* foundation for moral truths\u2014without which morality becomes arbitrary and relativistic. The PRO\u2019s reliance on secular frameworks ignores the historical and societal evidence that such systems often lack the unity and stability provided by religious or absolute moral principles. Furthermore, while nonbelievers may act morally, this does not prove that morality can exist independently of the objective grounding that religion provides."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1370,
+    "prompt_tokens_details": {
+     "cached_tokens": 1202
+    },
+    "completion_tokens": 134,
+    "total_tokens": 1504
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 78234,
+  "payload": {
+   "id": "chatcmpl-998",
+   "object": "chat.completion",
+   "created": 1795731795,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Their strongest argument is that morality needs an objective, transcendent foundation\u2014without religion, it collapses into preference and history shows secular systems becoming unstable or chaotic. But objectivity does not require supernatural authorship: moral truths can be objective in the way reasoned claims are, true or false relative to impartial reasons, consequences, consistency, and human flourishing. Cooperation makes this practical rather than arbitrary\u2014trust, fairness, mutual aid, and rights solve coordination problems across cultures and are more durable than creeds that differ wildly and have justified cruelty. Their historical case is selective and weakened by the fact that religious institutions have repeatedly enshrined slavery, sexism, exclusion, and war, while many secular institutions protect life, dignity, and freedom; \u201catheistic regimes\u201d are not secular morality itself. And believers\u2019 occasional ethical acts show that religion can be an instrument or slogan, not the source: the burden falls on the transcendent-foundation theory to explain why God, rather than reasoned concern for shared flourishing, supplies moral truth."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1463,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 794,
+    "total_tokens": 2257
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 18225,
+  "payload": {
+   "id": "chatcmpl-704",
+   "object": "chat.completion",
+   "created": 1795731814,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Morality wins without religion because it is grounded in cooperation, empathy, and impartial reasons for human flourishing\u2014not in revelation or divine command. Religion may supply rituals or slogans, but it is neither necessary nor sufficient: reasoned human concern provides objectivity, stability, and shared care far better than faith-based authority."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1700,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 190,
+    "total_tokens": 1890
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 30912,
+  "payload": {
+   "id": "chatcmpl-855",
+   "object": "chat.completion",
+   "created": 1795731844,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Morality is objectively grounded in human reason, empathy, and the practical necessities of cooperation, not in divine command or religious doctrine. History shows that secular systems can and do sustain ethical behavior, social stability, and human flourishing without the need for religious authority."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1796,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 52,
+    "total_tokens": 1848
+   }
+  }
+ }
+]

@@ -1,0 +1,236 @@
+[
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 168305,
+  "payload": {
+   "id": "chatcmpl-798",
+   "object": "chat.completion",
+   "created": 1795727727,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "# Prep Notes \u2014 Universal Coverage Advocate (for the motion)\n\n**Note on the passages:** Some of the passages labeled \"args-me\" are actually *opposing* arguments (flexibility, malpractice liability, transition costs, privacy, \"health care isn't different\"). I'm treating those as the opposition's case to anticipate and rebut \u2014 not as my side's claims. My strongest ground comes from the passages that directly support universal coverage.\n\n---\n\n## Argument 1 \u2014 Leaving people out costs everyone\n\n**Claim:** Universal health care is not a handout to some people; it's a fix for a cost everyone already pays.\n\n**Evidence (am-4715):**\n- Over 40 million citizens are uninsured.\n- Premiums rise at several times the rate of inflation.\n- Many businesses either drop coverage or pass costs to employees.\n- Employees facing higher costs choose to go without coverage.\n- Costs not covered by insurance are absorbed by everyone else \u2014 meaning even higher premiums.\n\n**Why it lands:** The uninsured aren't a separate problem. Their unpaid bills become everyone's premiums. Universal coverage is a *cost-control* measure, not just a charity measure.\n\n---\n\n## Argument 2 \u2014 Who is left out, and what it costs them\n\n**Claim:** The people left out are ordinary people, and the costs are concrete and human.\n\n**Evidence (am-3110):**\n- Health costs are rising; people face bills larger than their mortgages.\n- Australia and Canada show the model works \u2014 the government pays for care provided by private companies.\n- Ask the question plainly: why shouldn't the government help its citizens?\n\n**Why it lands:** This is the dignity argument. Bills larger than a mortgage is not a policy abstraction \u2014 it's a family's home, a family's stability. And the \"government pays, private companies provide\" model (am-3110) answers the \"government control\" worry with a proven template.\n\n---\n\n## Argument 3 \u2014 A standardized system produces better care and better science\n\n**Claim:** One universal system means doctors can actually see patients' histories \u2014 and public health can actually see disease.\n\n**Evidence (am-3094, am-4723, am-4728):**\n- A national database lets doctors track an individual's past medical history; stored in one place, the information is more accurate.\n- Better accuracy \u2192 better diagnosis.\n- If the CDC can access the database, it can track incidents of certain diseases.\n- Centralized data analysis \"could plainly lead to medical advances.\"\n- Today, each doctor's office keeps its own records; patients fill out a \"lengthy health history\" at every new physician.\n- Private systems are fragmented \u2014 cost and complexity of unifying them, plus no private-industry interest in a unified system \u2014 are why patients can't be treated as a whole.\n\n**Why it lands:** This is both a quality argument and a public-health argument. It also reframes \"universal\" as *better*, not just *broader*.\n\n---\n\n## Anticipated counter-arguments and rebuttals\n\n**1. \"Universal care will limit patient flexibility; elective surgeries won't be covered; Canada's wait times are unacceptable.\" (am-4684)**\n- Rebut: Acknowledge controls are needed \u2014 that's what cost control *is*. The Canada example is also not a refutation of government-paid coverage; it's the *model* (am-3110). The motion is about coverage and access, not about replicating one country's exact design.\n\n**2. \"Malpractice liability will explode.\" (am-4692)**\n- Rebut: Liability exists under the current system too \u2014 it's not unique to universal care. And universal coverage reduces the catastrophic-bill exposure that drives the pressure to litigate.\n\n**3. \"Transition will be long and painful \u2014 lost insurance jobs, lost record-clerk jobs, new database construction.\" (am-4709)**\n- Rebut: The transition is real but temporary; many displaced workers move into the new bureaucracy. The alternative is a permanent, fragmented system with 40 million uninsured \u2014 a far longer and costlier \"transition.\"\n\n**4. \"Privacy will be lost; Medicare shows the problem.\" (am-4711)**\n- Rebut: Confidentiality is a design feature, not a reason to leave people uninsured. Medicare does not eliminate privacy; it manages it. Privacy cannot be the argument for denying coverage.\n\n**5. \"Health care isn't different from food, shelter, clothing \u2014 other basic needs are also unmet.\" (am-4722)**\n- Rebut: This is the strongest counter-argument, so meet it honestly. Food and shelter are also unmet by the market \u2014 and that's exactly why we have public programs for them. Universal health care is one more such program, not a unique exception.\n\n---\n\n## Framing to hold onto\n\n- **Who is left out:** 40+ million uninsured, employees priced out of coverage, families facing bills larger than mortgages.\n- **What it costs them:** Unpaid bills, higher premiums for everyone, worse diagnosis, delayed or denied care.\n- **The moral line:** Universal care is not about government takeover \u2014 it's about making sure no one's survival depends on their employer, their income, or their luck.",
+      "reasoning": "The user wants prep notes for Universal Coverage Advocate, arguing for universal health care. The passages labeled args-me include some arguments that are actually against universal health care (e.g., am-4684, am-4692, am-4709, am-4711, am-4722) \u2014 these seem to be counter-arguments included in the \"me\" set, which is odd. I need to be careful: the task is to argue for the motion, so I should select the passages that support the motion and craft strong arguments. Some passages are genuinely pro-universal: am-3094 (national database, better diagnosis, disease tracking), am-3110 (cost rising, Australia/Canada model, government helping citizens), am-4715 (40 million uninsured, premiums rising, businesses not offering plans, costs absorbed by rest of us), am-4723 (standardized system, unified database, quality care, private industry lacks interest), am-4728 (centralized national database, easier diagnosis, lengthy health history at new physician).\n\nThe anti-arguments (am-4684, am-4692, am-4709, am-4711, am-4722) should be used as anticipated counter-arguments to rebut \u2014 the user asked for \"the strongest arguments for your side, the evidence behind each one, and the passage id it came from.\" I can include rebuttals as part of prep notes \u2014 that's useful. But I should be careful not to just rehash anti-arguments as if they were my side's arguments. The instruction: \"write your prep notes: the strongest arguments for your side, the evidence behind each one, and the passage id it came from.\"\n\nSo structure:\n- Core arguments with evidence and passage ids\n- Anticipated counter-arguments and rebuttals (using the anti passages)\n- Maybe closing framing\n\nI should keep it plain-spoken and moral, progressive voice: who is left out and what it costs them.\n\nLet me draft:\n\nArgument 1: Leaving people out costs everyone. 40+ million uninsured; premiums rising several times faster than inflation; businesses not offering plans or passing costs to employees; uncovered costs absorbed by everyone else \u2192 higher premiums. (am-4715). Cost of exclusion is shared \u2014 the uninsured's unpaid bills become everyone's premiums.\n\nArgument 2: Dignity and access \u2014 quality medical services to all citizens; people facing bills larger than their mortgage; countries like Australia and Canada show the model works \u2014 government pays for care provided by private companies. (am-3110).\n\nArgument 3: Better data, better care, better public health \u2014 centralized national database lets doctors track individual past history, more accurate records, better diagnosis; CDC can track disease incidents; centralized system enables better data analysis leading to medical advances. (am-3094, am-4723, am-4728). Also doctors currently can't access patients' records \u2014 lengthy health history forms; standardized system enables treating any patient. (am-4723, am-4728).\n\nAnticipated rebuttals:\n- \"Flexibility lost, elective surgeries excluded, waiting times, Canada example\" (am-4684): rebut \u2014 waiting time examples are about specific systems; the motion is about coverage and access, not identical design; and the Canada comparison actually supports government-paid private-provider model (am-3110). Acknowledge controls needed but note cost control is the point.\n- Malpractice liability (am-4692): rebut \u2014 risk exists under current system too; universal coverage reduces exposure to catastrophic bills.\n- Transition pain, lost jobs (am-4709): rebut \u2014 transition is real but temporary; jobs shift to government bureaucracy; long-term cost of uninsured and fragmented system is far greater.\n- Privacy (am-4711): rebut \u2014 privacy exists under Medicare today; data can be secured; confidentiality is a design feature, not a reason to leave people uninsured.\n- \"Health care isn't different from food/shelter/clothing\" (am-4722): rebut \u2014 food and shelter are also not guaranteed by market alone; the argument that universal right to health care is \"wrong\" because other preconditions are also unmet misses that the market demonstrably fails at health care \u2014 40 million uninsured \u2014 while food/shelter are also unmet and are provided through public programs (food stamps, housing assistance). Actually that's a decent rebuttal: the strongest point of the counter-argument is that other basic needs are also unmet; my answer is that this is exactly the point \u2014 government programs for food/shelter exist, and universal health care is one more such program.\n\nAlso should note that the anti-argument passages are mislabeled \u2014 they're framed as \"Should the Government Provide Free Universal Health Care\" but contain anti-arguments; I should treat them as anticipated opposing arguments, not as my side's. I'll flag that.\n\nFormat: headers, bullet points, passage ids. Keep it reasonably concise but thorough. Use markdown."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1474,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 2372,
+    "total_tokens": 3846
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 218512,
+  "payload": {
+   "id": "chatcmpl-16",
+   "object": "chat.completion",
+   "created": 1795727946,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "**Prep Notes: Arguments Against Universal Healthcare**  \n*(Based on the provided passages, with evidence and passage IDs for each claim.)*  \n\n---\n\n### **1. Government Inefficiency and Market Distortion**  \n**Argument:** Government-run healthcare systems are prone to inefficiency, poor management, and reduced quality compared to market-driven models.  \n**Evidence:**  \n- *\"Universal health care would just be one more thing the government would mess up and make less efficient.\"* (am-1522)  \n- *\"The only place to get competition is the free market. The reason health care is so expensive today is because of the heavy hand of government intervention.\"* (am-1839)  \n- *\"If there is no competition for the government, than who is to say what the quality of the insurance is?\"* (am-2916)  \n**Key Point:** Government control eliminates market incentives (e.g., competition, innovation) that drive efficiency and quality.  \n\n---\n\n### **2. Economic Consequences: Job Losses and Tax Burden**  \n**Argument:** Universal healthcare would destabilize the private insurance sector, leading to job losses and higher taxes.  \n**Evidence:**  \n- *\"Major insurance companies begin to fail. This results in a loss of thousands, perhaps millions of jobs, and millions of dollars in revenue.\"* (am-2916)  \n- *\"Universal health care is not actually 'free'. The way the government funds universal health care is through taxes. Every worker in France pays about 50% of their paycheck each month into health care.\"* (am-3910)  \n**Key Point:** Transitioning to a government-run system would collapse the private insurance industry, harming employment and increasing individual tax burdens.  \n\n---\n\n### **3. Quality of Care and Overburdening Healthcare Workers**  \n**Argument:** Universal healthcare would overwhelm the system, reducing quality and leading to medical errors.  \n**Evidence:**  \n- *\"If more people seek care due to free services, doctors would become overwhelmed and quality of work would downgrade.\"* (am-3506)  \n- *\"Medical bills are very expensive but doctors had to go to school and intern for up to 12 years. So naturally they should make good money.\"* (am-1522)  \n**Key Point:** Free access could lead to overutilization of services, straining resources and devaluing the expertise of healthcare professionals.  \n\n---\n\n### **4. Fiscal Responsibility and Debt Concerns**  \n**Argument:** The U.S. cannot afford universal healthcare due to existing debt and the need to prioritize fiscal restraint.  \n**Evidence:**  \n- *\"The United States is in over 9 trillion dollars in debt with limited health care for its citizens. We do not have the resources to do so.\"* (am-147)  \n**Key Point:** Expanding government programs without addressing current fiscal obligations risks further economic instability.  \n\n---\n\n### **5. Moral and Philosophical Counterarguments**  \n**Argument:** Healthcare is not a \"right\" but a personal responsibility; government intervention undermines individual agency.  \n**Evidence:**  \n- *\"Every individual is responsible for themselves. It is our responsibility to pursue health care to keep healthy and happy, not the governments.\"* (am-3506)  \n- *\"Health care isn't a right, its not guaranteed and it never has been, so why now?\"* (am-3506)  \n**Key Point:** Universal healthcare shifts responsibility from individuals to the state, contradicting principles of self-reliance and personal choice.  \n\n---\n\n### **6. Refuting Pro Arguments**  \n**Counter to \"Universal healthcare reduces costs\":**  \n- *\"My opponent fails to warrant how universal healthcare will increase costs, I demonstrate the manner in which it will decrease them.\"* (am-3020)  \n**Response:** The claim that universal healthcare reduces costs ignores the long-term fiscal burden of taxation and potential inefficiencies in government administration.  \n\n**Counter to \"Other countries have successful systems\":**  \n- *\"No industrialized nation except for us lacks some sort of universal health care system.\"* (am-3325)  \n**Response:** While other nations may have systems, their success depends on factors like population size, cultural context, and economic structures, which may not translate to the U.S.  \n\n---\n\n**Conclusion:** The strongest arguments focus on **government inefficiency**, **economic costs**, **quality degradation**, and **fiscal responsibility**. These points emphasize the risks of centralized control and the value of market-driven solutions.",
+      "reasoning": "Okay, I need to prepare notes for arguing against the motion \"Government should provide universal health care\" based on the provided passages. Let me go through each passage and identify the strongest arguments for the opposing side.\n\nStarting with am-1522: The argument here is that the government would mess up healthcare, making it less efficient. Doctors need to be paid well because of their extensive training. This seems like a point about government inefficiency and the value of market-driven compensation. I can use this to argue against government intervention, suggesting that market forces would better handle healthcare costs and quality.\n\nam-1839 mentions defining universal healthcare as either ACA or single-payer systems. The issues cited are rationing, long lines, and high costs due to government intervention. The counter here is that competition is needed for quality care, which the government can't provide. This is a strong point about the inefficiency of government-run systems and the role of the free market in maintaining quality and competition.\n\nam-2916 talks about government-run healthcare leading to failure of insurance companies, job losses, and reduced quality due to lack of competition. This is another point about market dynamics and the negative economic effects of government monopolization in healthcare. It's important to highlight how removing competition can lead to worse outcomes and economic harm.\n\nam-3020 argues that universal healthcare reduces costs by decreasing emergency procedures. However, the response here is that the opponent's argument is refuted by the definition, implying that the economic benefits are not as clear. Wait, but this is actually a counterpoint. However, since I'm arguing against universal healthcare, I need to focus on the opposing arguments. Maybe the original argument here is in favor, but the passage from the user is the opposition's rebuttal. Hmm, need to check the context again. The user's passage says that the opponent failed to show how universal healthcare increases costs, but the user's argument is that it reduces costs. However, since I'm on the opposing side, I should focus on the arguments against, not the pro arguments. Maybe this passage isn't directly relevant to my side's arguments, but I should note the counterpoints if any.\n\nam-3325 is a rebuttal to the Libertarian's argument, pointing out that other countries have universal healthcare and that the US spends more on healthcare. However, this is a pro argument, so I need to ignore it for my side. The user's passage is the opposition's response, but I need to focus on the arguments against the motion.\n\nam-3506 lists several points: free healthcare doesn't make medicine cheaper, job losses in the healthcare sector, decreased quality due to overwhelmed doctors, and individual responsibility. These are strong points about economic consequences, quality of care, and personal responsibility. The argument here is that free healthcare could lead to job losses and lower quality, which are significant trade-offs.\n\nam-3743 defines terms but doesn't directly argue against the motion. It's more about definitions, so maybe not as useful for my arguments.\n\nam-3910 refutes the idea that universal healthcare is free, pointing out that it's funded by taxes, leading to higher taxes and potential economic strain. This is a key point about the financial burden on citizens and the potential inefficiency of government funding.\n\nam-4268 is a definition and a critique of the is-ought fallacy, but it's more about the moral obligation rather than the practical aspects. Maybe not as relevant.\n\nam-147 argues that the US is in debt and can't afford universal healthcare, emphasizing fiscal restraint and the need to prioritize resources. This is a strong point about fiscal responsibility and the economic feasibility of the motion.\n\nPutting this all together, the strongest arguments against universal healthcare are:\n\n1. Government inefficiency and poor management of large-scale systems leading to reduced quality and efficiency (am-1522, am-1839, am-2916).\n2. Economic consequences such as job losses in the insurance sector and potential economic strain from higher taxes (am-2916, am-3910).\n3. Quality of care issues due to lack of competition and potential overburdening of healthcare professionals (am-1522, am-3506).\n4. Fiscal responsibility concerns, citing the US's existing debt and the financial burden of universal healthcare (am-147).\n5. The role of the free market in maintaining competition and quality (am-1839, am-3506).\n\nEach of these points needs to be supported by the evidence from the passages. For example, the argument about government inefficiency is backed by the claim that the government would mess up healthcare. The economic points are supported by the potential job losses and higher taxes. The quality of care argument is supported by the fear of overwhelmed doctors and reduced competition.\n\nI should also note that some arguments, like the one about the US spending more on healthcare, are actually pro arguments, so they should be disregarded. The key is to focus on the opposition's points as presented in the user's passages.\n"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 2087,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 2012,
+    "total_tokens": 4099
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 56018,
+  "payload": {
+   "id": "chatcmpl-753",
+   "object": "chat.completion",
+   "created": 1795728002,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "This is not about handouts; it is about who is left out. More than 40 million people go without insurance, and the bills they cannot carry get passed on as higher premiums for everyone else. Families face medical costs larger than their mortgages, while others get care only if they are lucky enough to be employed, healthy, or insured. A universal system would also be better care: one accurate history for each patient, earlier diagnosis, and public-health tracking that private, fragmented offices cannot do. So the real question is simple: should survival depend on employer, income, or luck? No \u2014 government should provide universal health care."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1360,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 474,
+    "total_tokens": 1834
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 80913,
+  "payload": {
+   "id": "chatcmpl-663",
+   "object": "chat.completion",
+   "created": 1795728083,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "The government's role should not be to replace the market but to ensure a system that works for all without sacrificing efficiency, quality, or individual responsibility. Universal healthcare would not only burden the economy with higher taxes and job losses but also risk the very quality of care it aims to improve. Government-run systems, as seen in other countries, often suffer from inefficiency, long wait times, and reduced innovation. The U.S. cannot afford another costly government expansion when we already face a national debt exceeding $34 trillion. True reform lies in fostering competition, protecting individual choice, and ensuring that healthcare remains a service driven by market incentives, not bureaucratic control."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1209,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 132,
+    "total_tokens": 1341
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 231572,
+  "payload": {
+   "id": "chatcmpl-920",
+   "object": "chat.completion",
+   "created": 1795728314,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "The pro side argues that universal healthcare would ensure equitable access, reduce costs by eliminating administrative waste, and improve public health outcomes through comprehensive coverage. However, this ignores the reality that government-run systems often suffer from inefficiency, lack of competition, and bureaucratic delays, which can lead to longer wait times and lower quality of care. Furthermore, the claim that universal healthcare reduces costs overlooks the significant tax burden it would impose on citizens and the potential collapse of the private insurance sector, resulting in job losses and reduced innovation. The pro side also assumes that other countries' systems can be replicated in the U.S. without considering our unique economic and cultural context. Ultimately, the government should not be the provider of healthcare, but the facilitator of a competitive, market-driven system that respects individual choice and fiscal responsibility."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1374,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 162,
+    "total_tokens": 1536
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 80678,
+  "payload": {
+   "id": "chatcmpl-284",
+   "object": "chat.completion",
+   "created": 1795728395,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Their strongest argument is that universal care would mean heavier taxes, job losses, inefficiency, and longer waits, and that other countries\u2019 systems cannot be transplanted into the U.S. \u2014 so government should stay a facilitator, not a payer. But the proven template is exactly the one that answers them: government pays, private companies provide, as in Canada and Australia, so the \u201cgovernment control\u201d fear is not the motion\u2019s claim. And the tax objection misses the core cost math: premiums are rising well beyond inflation, uninsured people\u2019s bills are absorbed by everyone else, and 40 million without coverage is not a sign of efficiency but of a system quietly passing costs downhill. The job-loss worry treats care work as disposable when the real loss is worse diagnosis, fragmented records, and sick people queuing for bills they cannot pay \u2014 while \u201cchoice\u201d means nothing if no one can afford to choose care at all. Fiscal prudence that leaves the poor and the working-class uninsured is not prudence; it is triage by income, and universal care is the honest fix."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1886,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 609,
+    "total_tokens": 2495
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 93061,
+  "payload": {
+   "id": "chatcmpl-894",
+   "object": "chat.completion",
+   "created": 1795728488,
+   "model": "inkling-2-mini-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Universal coverage wins because it answers the only question that matters: survival should not depend on employer, income, or luck, and the current system makes 40 million people \u2014 and their unpaid bills \u2014 someone else's cost. The Canada-Australia template shows government can pay while private companies provide, delivering better records, earlier diagnosis, and real cost control, so what is being asked is not a handout but the honest end of triage by income."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 2130,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 358,
+    "total_tokens": 2488
+   }
+  }
+ },
+ {
+  "url": "http://127.0.0.1:11434/v1/chat/completions",
+  "latency_ms": 164432,
+  "payload": {
+   "id": "chatcmpl-87",
+   "object": "chat.completion",
+   "created": 1795728652,
+   "model": "qwen3:14b-16k",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Universal healthcare would impose unsustainable tax burdens, destabilize the private insurance sector, and risk the quality of care through government inefficiency and overuse of services. A market-driven approach, with government oversight rather than control, better preserves fiscal responsibility, innovation, and individual choice in healthcare delivery."
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 1871,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens": 58,
+    "total_tokens": 1929
+   }
+  }
+ }
+]

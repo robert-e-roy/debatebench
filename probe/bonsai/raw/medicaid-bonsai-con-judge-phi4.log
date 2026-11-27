@@ -1,0 +1,16 @@
+judge: judging 8 turns on phi4:14b: "The United States should adopt Medicaid for All."
+judge: side 0 (pro): 68 of 100
+judge:     argument_quality: 20 of 30
+judge:     evidence_grounding: 15 of 25
+judge:     steelman_fidelity: 15 of 20
+judge:     rebuttal_effectiveness: 9 of 15
+judge:     clarity: 9 of 10
+judge: side 1 (con): 85 of 100
+judge:     argument_quality: 24 of 30
+judge:     evidence_grounding: 21 of 25
+judge:     steelman_fidelity: 18 of 20
+judge:     rebuttal_effectiveness: 12 of 15
+judge:     clarity: 10 of 10
+judge: con wins (total)
+judge: fact-check: 25 claims — 11 supported, 1 unsupported, 13 not_checkable
+judge: wrote the score file to ~/debates/bonsai/medicaid-bonsai-con/scores.json
