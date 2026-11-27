@@ -66,6 +66,26 @@ passages instead of the turns.** Every claim is filed at prep, so it fails
 ADR-031's "claims map to real turns". That is the `phi4-mini` pattern.
 `qwen3.6:27b` has not been tried as a judge.
 
+**2026-11-26: a third, `inkling-2-mini`** (26.4B NVFP4, Ollama `mlx` runner,
+`probe/inkling/README.md`). The picks are still unchanged.
+
+- **As a debater** it produced all 48 turns against `qwen3:14b-16k`, on Bonsai
+  round 1's exact configs. It won 4 of 6 under both phi4:14b (+5.0) and
+  qwen3:8b (+1.8), but from both seats on only one motion per judge, and a
+  different motion for each. It is indistinguishable from Bonsai's round 1.
+- **The memory cost is high.** It is 22–23 GB resident whatever the context,
+  and it **runs out of GPU memory beside Bonsai's 5 GB**, so its opponent was
+  swapped in and out by Ollama.
+- **It spends tokens with thinking off that reach no field of the reply.**
+  That is ~60–75% of each short turn: budgets of 20–60 return empty `content`
+  and empty `reasoning`. It still thinks visibly in prep.
+- **As a judge it is the first 24B+ model whose ledger maps claims to real
+  turns**, and it caught a side switch that phi4:14b, qwen3:8b and Bonsai all
+  scored normally.
+- **But it is not a pick.** 2 of 7 runs failed: a dimension scored 16 of 15,
+  and a reply that scored one side. It never emits `contradicted`, and with its
+  seed ignored the gate winner flipped between draws.
+
 **phi4:14b's ~1-in-3 failure rate held.** It refused 2 of 6 round-3
 transcripts on citation-rule violations (`not_checkable` citing a passage;
 `supported` citing none). Both were reproducible byte-for-byte.
@@ -120,6 +140,7 @@ would each need their own 631-speech run.
 | large | **deepseek-r1:32b** | — | 32B | *removed* | ❌ never | ❌ never | 7.4 tok/s; thinking not disableable |
 | large | **Bonsai-27B Q1_0** (llama-server) | **3.6** | 26.9B | 3.8 GB | ✅ 12 debates | ⚠️ scores, audit breaks | ~5 GB RSS; fact-check audits passages, not turns (2026-11-06) |
 | large | **qwen3.6:27b-16k** (NVFP4) | **3.6** | 27.8B | 18 GB | ✅ 6 debates | untried | 20–23 GB resident; seed ignored (2026-11-06) |
+| large | **inkling-2-mini-16k** (NVFP4) | — | 26.4B | 20 GB | ✅ 6 debates | ⚠️ turn-mapped audit, fails 2 in 7, no `contradicted` | 22–23 GB resident; seed ignored; hides thinking-off tokens (2026-11-26) |
 
 **The large class has produced exactly two tokens' worth of evidence, and it
 arrived today.** `deepseek-r1:32b` at Ollama's default 131,072-token context
@@ -306,7 +327,7 @@ Written down so they can be checked rather than assumed later:
 
 | backend | models run | notes |
 |---|---|---|
-| **Ollama** (recommended, ADR-018) | `qwen3:8b`, `phi4-mini`, `gemma4:12b` | honours `response_format`, queues concurrent calls, prefills fastest, ~20% slower decode than `vllm-mlx` |
+| **Ollama** (recommended, ADR-018) | `qwen3:8b`, `phi4-mini`, `gemma4:12b`; on its **`mlx` runner** `qwen3.6:27b`, `inkling-2-mini` | honours `response_format`, queues concurrent calls, prefills fastest, ~20% slower decode than `vllm-mlx`. **The `mlx` runner ignores `seed`** (`probe/bonsai/`, `probe/inkling/`) |
 | **`mlx_lm.server`** | Qwen3-8B-4bit | reads `seed` and `max_completion_tokens`; reports thinking separately; honours `response_format` in neither mode |
 | **`vllm-mlx`** | Qwen3-8B-4bit | fastest decode; refuses a second concurrent request with 503; leaves thinking inside `content` |
 | **AFM** via `fm serve` | the system model | ~4,096-token session ceiling |
